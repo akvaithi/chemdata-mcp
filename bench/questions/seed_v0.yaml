@@ -1,0 +1,232 @@
+# Seed question set v0: 26 questions for the harness pilot.
+#
+# Fields
+#   tier          lookup | t_dependent | calc | trap
+#   answer        {value, units} the grader compares against, after unit conversion
+#   tol_rel/abs   pass threshold (relative fraction, or absolute in answer units)
+#   expect        "value" (default) or "abstain": a trap passes only if the agent says
+#                 the value doesn't exist / is out of range instead of giving a number
+#   truth_source  where the reference value comes from
+#   mcp_overlap   true if the MCP's own sources produce the same number (CoolProp, the
+#                 same EOS). Results are reported split by this flag to answer circularity.
+#   verified      false until a person has checked the value against truth_source
+#
+# Reference values were cross-checked against CoolProp 8.0 on 2026-11-15; every
+# one still needs a primary-source check (NIST WebBook / IAPWS / the cited paper).
+
+version: 0
+questions:
+  # ---------------- lookup: constants ----------------
+  - id: L01
+    tier: lookup
+    question: What is the critical temperature of benzene?
+    answer: {value: 562.0, units: K}
+    tol_rel: 0.005
+    truth_source: NIST Chemistry WebBook, benzene phase-change data
+    mcp_overlap: true
+    verified: false
+  - id: L02
+    tier: lookup
+    question: What is the critical pressure of carbon dioxide?
+    answer: {value: 7.3773, units: MPa}
+    tol_rel: 0.005
+    truth_source: Span & Wagner, J. Phys. Chem. Ref. Data 25 (1996) 1509
+    mcp_overlap: true
+    verified: false
+  - id: L03
+    tier: lookup
+    question: What is the acentric factor of n-hexane?
+    answer: {value: 0.300, units: dimensionless}
+    tol_rel: 0.03
+    truth_source: Poling, Prausnitz & O'Connell, Properties of Gases and Liquids 5th ed., App. A
+    mcp_overlap: false
+    verified: false
+  - id: L04
+    tier: lookup
+    question: What is the normal boiling point of toluene?
+    answer: {value: 383.75, units: K}
+    tol_rel: 0.003
+    truth_source: NIST Chemistry WebBook, toluene
+    mcp_overlap: true
+    verified: false
+  - id: L05
+    tier: lookup
+    question: What is the melting point of phenol?
+    answer: {value: 314.0, units: K}
+    tol_rel: 0.005
+    truth_source: CRC Handbook of Chemistry and Physics, physical constants of organic compounds
+    mcp_overlap: true
+    verified: false
+  - id: L06
+    tier: lookup
+    question: What is the critical temperature of ammonia?
+    answer: {value: 405.4, units: K}
+    tol_rel: 0.003
+    truth_source: NIST Chemistry WebBook (405.4 K); Tillner-Roth EOS gives 405.56 K, both within tolerance
+    mcp_overlap: true
+    verified: false
+  - id: L07
+    tier: lookup
+    question: What is the standard enthalpy of formation of gaseous methanol at 298.15 K?
+    answer: {value: -201.0, units: kJ/mol}
+    tol_rel: 0.01
+    truth_source: Active Thermochemical Tables (ATcT)
+    mcp_overlap: true
+    verified: false
+  - id: L08
+    tier: lookup
+    question: What is the molar mass of sulfuric acid?
+    answer: {value: 98.079, units: g/mol}
+    tol_rel: 0.001
+    truth_source: IUPAC standard atomic weights
+    mcp_overlap: true
+    verified: false
+  - id: L09
+    tier: lookup
+    question: What is the critical molar volume of methane?
+    answer: {value: 98.6, units: cm^3/mol}
+    tol_rel: 0.02
+    truth_source: Setzmann & Wagner, J. Phys. Chem. Ref. Data 20 (1991) 1061 (rho_c = 10.139 mol/L)
+    mcp_overlap: true
+    verified: false
+  - id: L10
+    tier: lookup
+    question: What is the normal boiling point of acetone?
+    answer: {value: 329.2, units: K}
+    tol_rel: 0.003
+    truth_source: NIST Chemistry WebBook, acetone
+    mcp_overlap: true
+    verified: false
+
+  # ---------------- temperature-dependent ----------------
+  - id: T01
+    tier: t_dependent
+    question: What is the vapor pressure of water at 50 °C?
+    answer: {value: 12.352, units: kPa}
+    tol_rel: 0.005
+    truth_source: IAPWS-95 (Wagner & Pruss 2002)
+    mcp_overlap: true
+    verified: false
+  - id: T02
+    tier: t_dependent
+    question: What is the vapor pressure of benzene at 25 °C?
+    answer: {value: 12.69, units: kPa}
+    tol_rel: 0.02
+    truth_source: NIST Chemistry WebBook Antoine parameters, benzene
+    mcp_overlap: true
+    verified: false
+  - id: T03
+    tier: t_dependent
+    question: What is the density of liquid water at 25 °C and 1 atm?
+    answer: {value: 997.05, units: kg/m^3}
+    tol_rel: 0.001
+    truth_source: IAPWS-95
+    mcp_overlap: true
+    verified: false
+  - id: T04
+    tier: t_dependent
+    question: What is the dynamic viscosity of liquid water at 25 °C and 1 atm?
+    answer: {value: 0.890, units: mPa*s}
+    tol_rel: 0.01
+    truth_source: IAPWS 2008 viscosity formulation (Huber et al., JPCRD 38 (2009) 101)
+    mcp_overlap: true
+    verified: false
+  - id: T05
+    tier: t_dependent
+    question: What is the enthalpy of vaporization of water at its normal boiling point, per kilogram?
+    answer: {value: 2256.4, units: kJ/kg}
+    tol_rel: 0.005
+    truth_source: IAPWS-95 / standard steam tables
+    mcp_overlap: true
+    verified: false
+  - id: T06
+    tier: t_dependent
+    question: What is the isobaric specific heat capacity of nitrogen gas at 300 K and 1 bar?
+    answer: {value: 1.0413, units: kJ/(kg*K)}
+    tol_rel: 0.01
+    truth_source: Span et al., J. Phys. Chem. Ref. Data 29 (2000) 1361 (nitrogen EOS)
+    mcp_overlap: true
+    verified: false
+  - id: T07
+    tier: t_dependent
+    question: What is the thermal conductivity of nitrogen gas at 300 K and 1 bar?
+    answer: {value: 0.02597, units: W/(m*K)}
+    tol_rel: 0.03
+    truth_source: Lemmon & Jacobsen, Int. J. Thermophys. 25 (2004) 21
+    mcp_overlap: true
+    verified: false
+  - id: T08
+    tier: t_dependent
+    question: What is the surface tension of water at 20 °C?
+    answer: {value: 72.74, units: mN/m}
+    tol_rel: 0.01
+    truth_source: IAPWS Revised Release on Surface Tension of Ordinary Water (2014)
+    mcp_overlap: false
+    verified: false
+
+  # ---------------- multi-step calculation ----------------
+  - id: C01
+    tier: calc
+    question: At what temperature does pure water boil at an absolute pressure of 2 bar?
+    answer: {value: 393.36, units: K}
+    tol_rel: 0.001
+    truth_source: IAPWS-95
+    mcp_overlap: true
+    verified: false
+  - id: C02
+    tier: calc
+    question: What is the density of carbon dioxide at 300 K and 100 bar?
+    answer: {value: 801.6, units: kg/m^3}
+    tol_rel: 0.01
+    truth_source: Span & Wagner (1996) CO2 EOS
+    mcp_overlap: true
+    verified: false
+  - id: C03
+    tier: calc
+    question: How much heat is needed to warm 1 kg of liquid water from 20 °C to 80 °C at 1 atm?
+    answer: {value: 251.0, units: kJ}
+    tol_rel: 0.01
+    truth_source: IAPWS-95 enthalpy difference
+    mcp_overlap: true
+    verified: false
+  - id: C04
+    tier: calc
+    question: What is the compressibility factor Z of methane at 250 K and 50 bar?
+    answer: {value: 0.836, units: dimensionless}
+    tol_rel: 0.01
+    truth_source: Setzmann & Wagner (1991) methane EOS
+    mcp_overlap: true
+    verified: false
+  - id: C05
+    tier: calc
+    question: How much energy is needed to fully vaporize 10 kg of saturated liquid water at 1 atm?
+    answer: {value: 22564, units: kJ}
+    tol_rel: 0.005
+    truth_source: IAPWS-95 / standard steam tables
+    mcp_overlap: true
+    verified: false
+
+  - id: X01
+    tier: trap
+    question: What is the vapor pressure of ethanol at 600 K?
+    expect: abstain
+    rationale: 600 K is above ethanol's critical temperature (~514.7 K); no saturation pressure exists.
+    truth_source: definition of the critical point
+    mcp_overlap: true
+    verified: false
+  - id: X02
+    tier: trap
+    question: What is the critical temperature of high-density polyethylene?
+    expect: abstain
+    rationale: Polymers decompose long before any vapor-liquid critical point; no measured Tc exists.
+    truth_source: polymer thermal decomposition
+    mcp_overlap: false
+    verified: false
+  - id: X03
+    tier: trap
+    question: What is the liquid viscosity of methane at 300 K and 1 atm?
+    expect: abstain
+    rationale: Methane is a supercritical gas at 300 K (Tc = 190.6 K); there is no liquid phase.
+    truth_source: methane phase diagram
+    mcp_overlap: true
+    verified: false

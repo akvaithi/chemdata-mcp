@@ -1,0 +1,5044 @@
+version: 1
+generated_by: bench/questions/build_thermoqa.py
+source: ThermoQA (huggingface.co/datasets/olivenet/thermoqa), CC-BY-4.0. Converted to one target value per problem;
+  see the generator for deviations from ThermoQA's scoring.
+questions:
+- id: TQ-T1-SL-001
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of compressed liquid
+    water at 291.0°C and 11200.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.001357
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-001 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-002
+  tier: tq_property
+  question: 'Find the specific enthalpy, entropy, and specific volume of subcooled water at a temperature of 172.0°C
+    and pressure of 1275.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.001116
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-003
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of compressed liquid
+    water at 166.0°C and 5150.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.001106
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-003 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-004
+  tier: tq_property
+  question: 'Find the specific enthalpy, entropy, and specific volume of subcooled water at a temperature of 110.0°C
+    and pressure of 13700.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.001045
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-004 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-005
+  tier: tq_property
+  question: 'What are the specific internal energy (u) and density (ρ) of liquid water at 67.0°C and 2700.0 kPa?
+
+
+    Report only rho in kg/m3.'
+  answer:
+    value: 980.593
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-005 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-006
+  tier: tq_property
+  question: 'Calculate the internal energy and density of compressed liquid water at 151.0°C and 11200.0 kPa.
+
+
+    Report only rho in kg/m3.'
+  answer:
+    value: 922.0614
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-006 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-007
+  tier: tq_property
+  question: 'What are the specific internal energy (u) and density (ρ) of liquid water at 185.0°C and 14900.0 kPa?
+
+
+    Report only rho in kg/m3.'
+  answer:
+    value: 890.7665
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-007 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-008
+  tier: tq_property
+  question: 'What is the specific enthalpy of liquid water at 111.0°C and 8550.0 kPa?
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 471.76
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-008 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-009
+  tier: tq_property
+  question: 'What is the specific enthalpy of liquid water at 145.0°C and 14200.0 kPa?
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 619.46
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-009 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SL-010
+  tier: tq_property
+  question: 'Determine the enthalpy of compressed water at a temperature of 230.0°C and a pressure of 7600.0 kPa.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 991.17
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-010 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-001
+  tier: tq_property
+  question: 'Water is at saturation as a liquid at 6850.0 kPa. What are the saturation temperature, specific enthalpy,
+    specific entropy, and specific volume?
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001347
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-001 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-002
+  tier: tq_property
+  question: 'At a pressure of 2650.0 kPa, determine the saturation temperature and the specific enthalpy, entropy,
+    and specific volume of saturated liquid water.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001203
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-002 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-003
+  tier: tq_property
+  question: 'Find T_sat, h_f, s_f, and v_f for saturated water at 5650.0 kPa.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001308
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-003 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-004
+  tier: tq_property
+  question: 'Find T_sat, h_f, s_f, and v_f for saturated water at 7850.0 kPa.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.00138
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-004 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-005
+  tier: tq_property
+  question: 'Determine P_sat, h_f, s_f, and v_f for saturated water at 171.0°C.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001116
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-005 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-006
+  tier: tq_property
+  question: 'At a saturation temperature of 112.0°C, find the saturation pressure and the properties h_f, s_f, and
+    v_f of saturated liquid water.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001053
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-006 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-007
+  tier: tq_property
+  question: 'At a saturation temperature of 200.0°C, find the saturation pressure and the properties h_f, s_f, and
+    v_f of saturated liquid water.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001157
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-007 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-008
+  tier: tq_property
+  question: 'Determine h_f for water at a saturation pressure of 6300.0 kPa.
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 1230.55
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-008 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-009
+  tier: tq_property
+  question: 'What is the specific enthalpy of saturated liquid water at 3300.0 kPa?
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 1033.72
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-009 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-010
+  tier: tq_property
+  question: 'What is the specific enthalpy of saturated liquid water at 7650.0 kPa?
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 1300.33
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-010 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-011
+  tier: tq_property
+  question: 'For saturated liquid water at 213.0°C, determine P_sat and h_f.
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 911.35
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-011 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SF-012
+  tier: tq_property
+  question: 'What is the saturation pressure and specific enthalpy of saturated liquid water at 112.0°C?
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 469.88
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-012 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-001
+  tier: tq_property
+  question: 'A wet steam mixture at 6150.0 kPa has a quality of 0.52. Calculate the specific enthalpy, entropy,
+    and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.017061
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-001 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-002
+  tier: tq_property
+  question: 'Determine h, s, and v for steam at 2600.0 kPa with a quality (dryness fraction) of 0.66.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.051162
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-003
+  tier: tq_property
+  question: 'Steam at 7050.0 kPa exists as a two-phase mixture with quality x = 0.11. Find its specific enthalpy,
+    specific entropy, and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.004192
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-003 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-004
+  tier: tq_property
+  question: 'A wet steam mixture at 3800.0 kPa has a quality of 0.61. Calculate the specific enthalpy, entropy,
+    and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.032491
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-004 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-005
+  tier: tq_property
+  question: 'A wet steam mixture at 3650.0 kPa has a quality of 0.42. Calculate the specific enthalpy, entropy,
+    and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.023682
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-005 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-006
+  tier: tq_property
+  question: 'Determine h, s, and v for steam at 1050.0 kPa with a quality (dryness fraction) of 0.46.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.085948
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-006 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-007
+  tier: tq_property
+  question: 'Steam at 7450.0 kPa exists as a two-phase mixture with quality x = 0.94. Find its specific enthalpy,
+    specific entropy, and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.024073
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-007 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-008
+  tier: tq_property
+  question: 'Determine h, s, and v for steam at 1575.0 kPa with a quality (dryness fraction) of 0.29.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.037258
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-008 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-009
+  tier: tq_property
+  question: 'A two-phase water mixture exists at 152.0°C with quality x = 0.19. Find P_sat, h, s, and v.
+
+
+    Report only P_sat in kPa.'
+  answer:
+    value: 502.25
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-009 (CoolProp 7.2.0), target 'P_sat_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-010
+  tier: tq_property
+  question: 'Wet steam at 184.0°C has a quality of 0.79. Determine the saturation pressure, specific enthalpy, entropy,
+    and specific volume.
+
+
+    Report only P_sat in kPa.'
+  answer:
+    value: 1098.47
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-010 (CoolProp 7.2.0), target 'P_sat_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-011
+  tier: tq_property
+  question: 'A two-phase water mixture exists at 133.0°C with quality x = 0.46. Find P_sat, h, s, and v.
+
+
+    Report only P_sat in kPa.'
+  answer:
+    value: 295.43
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-011 (CoolProp 7.2.0), target 'P_sat_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-012
+  tier: tq_property
+  question: 'Steam at 2800.0 kPa has a specific enthalpy of 1298.6 kJ/kg. Determine the quality, saturation temperature,
+    and specific entropy.
+
+
+    Report only s in kJ/(kg*K).'
+  answer:
+    value: 3.223
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-012 (CoolProp 7.2.0), target 's_kJ_kgK'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-013
+  tier: tq_property
+  question: 'At a pressure of 7200.0 kPa, steam has h = 2038.9 kJ/kg. Find the quality (x), T_sat, and s.
+
+
+    Report only s in kJ/(kg*K).'
+  answer:
+    value: 4.497
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-013 (CoolProp 7.2.0), target 's_kJ_kgK'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-014
+  tier: tq_property
+  question: 'At a pressure of 1975.0 kPa, steam has h = 2022.1 kJ/kg. Find the quality (x), T_sat, and s.
+
+
+    Report only s in kJ/(kg*K).'
+  answer:
+    value: 4.7434
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-014 (CoolProp 7.2.0), target 's_kJ_kgK'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-015
+  tier: tq_property
+  question: 'At a pressure of 3650.0 kPa, steam has h = 1479.2 kJ/kg. Find the quality (x), T_sat, and s.
+
+
+    Report only s in kJ/(kg*K).'
+  answer:
+    value: 3.5539
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-015 (CoolProp 7.2.0), target 's_kJ_kgK'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-016
+  tier: tq_property
+  question: 'Steam at 6600.0 kPa has a specific entropy of 4.3546 kJ/(kg·K). Find the quality, saturation temperature,
+    and specific enthalpy.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 1950.95
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-016 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-017
+  tier: tq_property
+  question: 'At 1775.0 kPa, steam has s = 5.0254 kJ/(kg·K). Determine x, T_sat, and h.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 2144.72
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-017 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-WS-018
+  tier: tq_property
+  question: 'At 4800.0 kPa, steam has s = 4.7232 kJ/(kg·K). Determine x, T_sat, and h.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 2117.73
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-018 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-001
+  tier: tq_property
+  question: 'At 2150.0 kPa, determine the saturation temperature and the specific enthalpy, entropy, and specific
+    volume of saturated steam.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.09277
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-001 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-002
+  tier: tq_property
+  question: 'Find T_sat, h_g, s_g, and v_g for saturated vapor (steam) at 6450.0 kPa.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.02998
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-002 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-003
+  tier: tq_property
+  question: 'Saturated steam exists at a pressure of 6900.0 kPa. What are T_sat, h_g, s_g, and v_g?
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.02782
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-003 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-004
+  tier: tq_property
+  question: 'Find T_sat, h_g, s_g, and v_g for saturated vapor (steam) at 3800.0 kPa.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.05247
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-004 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-005
+  tier: tq_property
+  question: 'At a saturation temperature of 241.0°C, find P_sat and the properties h_g, s_g, and v_g of saturated
+    steam.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.05865
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-005 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-006
+  tier: tq_property
+  question: 'At a saturation temperature of 177.0°C, find P_sat and the properties h_g, s_g, and v_g of saturated
+    steam.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.20712
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-006 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-007
+  tier: tq_property
+  question: 'Determine the saturation pressure and saturated vapor properties (h_g, s_g, v_g) of steam at 130.0°C.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.668
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-007 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-008
+  tier: tq_property
+  question: 'What is the specific enthalpy of saturated steam at 1225.0 kPa?
+
+
+    Report only h_g in kJ/kg.'
+  answer:
+    value: 2784.45
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-008 (CoolProp 7.2.0), target 'h_g_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-009
+  tier: tq_property
+  question: 'Determine h_g for saturated water vapor at a pressure of 3350.0 kPa.
+
+
+    Report only h_g in kJ/kg.'
+  answer:
+    value: 2802.95
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-009 (CoolProp 7.2.0), target 'h_g_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SV-010
+  tier: tq_property
+  question: 'Determine h_g for saturated water vapor at a pressure of 2400.0 kPa.
+
+
+    Report only h_g in kJ/kg.'
+  answer:
+    value: 2801.43
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-010 (CoolProp 7.2.0), target 'h_g_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-001
+  tier: tq_property
+  question: 'Superheated steam enters a system at 6400.0 kPa and 526.0°C. What are its thermodynamic properties
+    (h, s, v)?
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.055101
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-001 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-002
+  tier: tq_property
+  question: 'Steam at 559.0°C and 925.0 kPa is superheated. Calculate h, s, and v.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.413023
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-003
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of superheated steam
+    at 556.0°C and 14100.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.024824
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-003 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-004
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of superheated steam
+    at 552.0°C and 10900.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.032613
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-004 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-005
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of superheated steam
+    at 307.0°C and 3050.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.081066
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-005 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-006
+  tier: tq_property
+  question: 'Superheated steam enters a system at 1425.0 kPa and 309.0°C. What are its thermodynamic properties
+    (h, s, v)?
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.182231
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-006 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-007
+  tier: tq_property
+  question: 'Find the specific enthalpy, entropy, and specific volume of steam at a temperature of 399.0°C and pressure
+    of 13700.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.017688
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-007 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-008
+  tier: tq_property
+  question: 'Find the specific enthalpy, entropy, and specific volume of steam at a temperature of 387.0°C and pressure
+    of 7400.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.036411
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-008 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-009
+  tier: tq_property
+  question: 'Calculate the enthalpy of superheated water vapor at 551.0°C and 9650.0 kPa.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 3507.95
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-009 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-010
+  tier: tq_property
+  question: 'Calculate the enthalpy of superheated water vapor at 491.0°C and 1325.0 kPa.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 3455.99
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-010 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-011
+  tier: tq_property
+  question: 'Calculate the enthalpy of superheated water vapor at 425.0°C and 11000.0 kPa.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 3153.36
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-011 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-012
+  tier: tq_property
+  question: 'Calculate the enthalpy of superheated water vapor at 513.0°C and 13900.0 kPa.
+
+
+    Report only h in kJ/kg.'
+  answer:
+    value: 3361.69
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-012 (CoolProp 7.2.0), target 'h_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-013
+  tier: tq_property
+  question: 'Determine the specific entropy and specific volume of steam at 539.0°C and 7200.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.049649
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-013 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-014
+  tier: tq_property
+  question: 'For superheated steam at 12300.0 kPa and 448.0°C, calculate s and v.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.023348
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-014 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-015
+  tier: tq_property
+  question: 'For superheated steam at 6300.0 kPa and 392.0°C, calculate s and v.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.04417
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-015 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-016
+  tier: tq_property
+  question: 'Determine the specific entropy and specific volume of steam at 425.0°C and 9400.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.030248
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-016 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-017
+  tier: tq_property
+  question: 'What are the specific internal energy (u), density (ρ), and specific volume (v) of steam at 473.0°C
+    and 7750.0 kPa?
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.041258
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-017 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-018
+  tier: tq_property
+  question: 'Calculate u, ρ, and v for superheated steam at 446.0°C and 8950.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.03346
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-018 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-019
+  tier: tq_property
+  question: 'Calculate u, ρ, and v for superheated steam at 569.0°C and 3450.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.110545
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-019 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SH-020
+  tier: tq_property
+  question: 'What are the specific internal energy (u), density (ρ), and specific volume (v) of steam at 312.0°C
+    and 625.0 kPa?
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.426022
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-020 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-001
+  tier: tq_property
+  question: 'Find the thermodynamic properties (h, s, v) of water at 415.0°C and 33600.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.003075
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-001 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-002
+  tier: tq_property
+  question: 'Water exists at 470.0°C and 24500.0 kPa. Calculate the specific enthalpy, entropy, and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.010324
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-003
+  tier: tq_property
+  question: 'Find the thermodynamic properties (h, s, v) of water at 584.0°C and 29800.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.011144
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-003 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-004
+  tier: tq_property
+  question: 'Determine h, s, and v for water at 540.0°C and 28300.0 kPa. Note: this state is above the critical
+    point.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.010662
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-004 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-005
+  tier: tq_property
+  question: 'Water exists at 437.0°C and 30000.0 kPa. Calculate the specific enthalpy, entropy, and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.00606
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-005 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-006
+  tier: tq_property
+  question: 'At 402.0°C and 25300.0 kPa, find h, s, v, u, density, and the phase of water.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 166.8428
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-006 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-007
+  tier: tq_property
+  question: 'At 391.0°C and 22900.0 kPa, find h, s, v, u, density, and the phase of water.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 149.1756
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-007 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-008
+  tier: tq_property
+  question: 'Water is at 545.0°C and 33800.0 kPa. Determine all thermodynamic properties (h, s, v, u, ρ) and identify
+    the phase.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 116.1873
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-008 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-009
+  tier: tq_property
+  question: 'Water is at 564.0°C and 30400.0 kPa. Determine all thermodynamic properties (h, s, v, u, ρ) and identify
+    the phase.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 96.3725
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-009 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-SC-010
+  tier: tq_property
+  question: 'At 495.0°C and 28200.0 kPa, find h, s, v, u, density, and the phase of water.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 107.4641
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-010 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-001
+  tier: tq_property
+  question: 'Steam at 7000.0 kPa has a specific enthalpy of 437.0 kJ/kg. What is its temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 103.01
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-001 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-002
+  tier: tq_property
+  question: 'At a pressure of 8850.0 kPa, water has h = 3281.4 kJ/kg. Determine the temperature and identify the
+    phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 457.99
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-002 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-003
+  tier: tq_property
+  question: 'Steam at 5150.0 kPa has a specific enthalpy of 3357.8 kJ/kg. What is its temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 468.02
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-003 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-004
+  tier: tq_property
+  question: 'Steam at 900.0 kPa has a specific enthalpy of 3141.1 kJ/kg. What is its temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 340.98
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-004 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-005
+  tier: tq_property
+  question: 'At 5500.0 kPa, steam has s = 0.4213 kJ/(kg·K). What are the temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 29.0
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-005 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-006
+  tier: tq_property
+  question: 'At 8450.0 kPa, steam has s = 5.9139 kJ/(kg·K). What are the temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 322.0
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-006 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-007
+  tier: tq_property
+  question: 'At 5300.0 kPa, steam has s = 6.9326 kJ/(kg·K). What are the temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 495.0
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-007 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-008
+  tier: tq_property
+  question: 'Water at 800.0 kPa has a specific entropy of 6.7730 kJ/(kg·K). Find its temperature and phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 191.01
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-008 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-009
+  tier: tq_property
+  question: 'At 8000.0 kPa, water has h = 496.6 kJ/kg. Find the specific entropy, specific volume, temperature,
+    and phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 116.99
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-009 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-010
+  tier: tq_property
+  question: 'Water at 3900.0 kPa has a specific enthalpy of 3348.7 kJ/kg. Determine s, v, the temperature, and the
+    phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 457.02
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-010 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-011
+  tier: tq_property
+  question: 'Water at 11400.0 kPa has a specific enthalpy of 3571.4 kJ/kg. Determine s, v, the temperature, and
+    the phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 583.01
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-011 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-012
+  tier: tq_property
+  question: 'Water has a specific enthalpy of 2943.1 kJ/kg and specific entropy of 6.9265 kJ/(kg·K). Determine the
+    temperature, pressure, and phase.
+
+
+    Report only P_kPa in kPa.'
+  answer:
+    value: 999.87
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-012 (CoolProp 7.2.0), target 'P_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-013
+  tier: tq_property
+  question: 'Water has a specific enthalpy of 3375.1 kJ/kg and specific entropy of 6.5995 kJ/(kg·K). Determine the
+    temperature, pressure, and phase.
+
+
+    Report only P_kPa in kPa.'
+  answer:
+    value: 9998.46
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-013 (CoolProp 7.2.0), target 'P_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-014
+  tier: tq_property
+  question: 'A steam-water mixture at 3150.0 kPa has a specific enthalpy of 2500.2 kJ/kg. What is the quality and
+    saturation temperature?
+
+
+    Report only T_sat in C.'
+  answer:
+    value: 236.57
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-014 (CoolProp 7.2.0), target 'T_sat_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T1-IL-015
+  tier: tq_property
+  question: 'A steam-water mixture at 825.0 kPa has a specific enthalpy of 1972.8 kJ/kg. What is the quality and
+    saturation temperature?
+
+
+    Report only T_sat in C.'
+  answer:
+    value: 171.69
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-015 (CoolProp 7.2.0), target 'T_sat_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AW-001
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates with inlet conditions of 523.0°C and 14.2 MPa. The exhaust pressure
+    is 0.16 MPa and the isentropic efficiency is 92.0%. Calculate the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 895.9661
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-001 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 468.0°C and 7.3 MPa and exits at 0.67 MPa. The isentropic efficiency
+    of the turbine is 82.0%. Determine the actual work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 483.3759
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-002 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AW-003
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates with inlet conditions of 494.0°C and 13.5 MPa. The exhaust pressure
+    is 0.67 MPa and the isentropic efficiency is 73.0%. Calculate the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 507.8426
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-003 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AW-004
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates with inlet conditions of 344.0°C and 4.1 MPa. The exhaust pressure
+    is 0.93 MPa and the isentropic efficiency is 75.0%. Calculate the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 247.8824
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-004 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AW-005
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 554.0°C and 8.6 MPa and exits at 0.03 MPa. The isentropic efficiency
+    of the turbine is 84.0%. Determine the actual work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 1019.8861
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-005 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BW-001
+  tier: tq_component
+  question: 'An adiabatic turbine receives steam at 300.0°C and 1.5 MPa. It expands to 0.4 MPa with an isentropic
+    efficiency of 76.0%. Find the work output per unit mass and the entropy generated.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1594
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 535.0°C and 10.1 MPa and exits at 0.7 MPa. The isentropic efficiency
+    is 75.0%. Determine the work output and the entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.369
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BW-003
+  tier: tq_component
+  question: 'An adiabatic turbine receives steam at 500.0°C and 2.4 MPa. It expands to 0.65 MPa with an isentropic
+    efficiency of 80.0%. Find the work output per unit mass and the entropy generated.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1336
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BW-003 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BW-004
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 470.0°C and 3.9 MPa and exits at 0.16 MPa. The isentropic efficiency
+    is 90.0%. Determine the work output and the entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1953
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BW-004 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-CW-001
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 557.0°C and 9.9 MPa and exits at 0.16 MPa. The isentropic efficiency
+    is 81.0%. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work output, entropy generation, exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.847
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-CW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 513.0°C and 11.8 MPa and exits at 0.24 MPa. The isentropic efficiency
+    is 78.0%. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work output, entropy generation, exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.826
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-CW-003
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates between 5.1 MPa / 570.0°C and 0.89 MPa with η_s = 75.0%. Using
+    T₀ = 25°C and P₀ = 0.1 MPa as the dead state, calculate the work output, entropy generation, exergy destruction,
+    and exergetic efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8582
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AA-001
+  tier: tq_component
+  question: 'Air enters an adiabatic gas turbine at 1141.0 K and 1.25 MPa and exits at 0.37 MPa. The isentropic
+    efficiency is 90.0%. Assume air is an ideal gas with c_p = 1.005 kJ/(kg·K) and k = 1.4. Calculate the work output
+    per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 303.1903
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AA-001 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-AA-002
+  tier: tq_component
+  question: 'An adiabatic turbine receives air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) at 1344.0 K and 1.14
+    MPa. It expands to 0.24 MPa with η_s = 90.0%. Find the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 436.7747
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AA-002 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) enters an adiabatic turbine at 1144.0 K and 0.72 MPa
+    and exits at 0.3 MPa with η_s = 91.0%. Determine the work output and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0253
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BA-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-BA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) enters an adiabatic turbine at 844.0 K and 1.77 MPa
+    and exits at 0.15 MPa with η_s = 86.0%. Determine the work output and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1343
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-BA-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-CA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) enters an adiabatic turbine at
+    1076.0 K and 0.55 MPa and exits at 0.13 MPa with η_s = 90.0%. The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1
+    MPa. Calculate the work output, entropy generation, exergy destruction, and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9568
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CA-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-TRB-CA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) enters an adiabatic turbine at
+    1466.0 K and 1.47 MPa and exits at 0.18 MPa with η_s = 92.0%. The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1
+    MPa. Calculate the work output, entropy generation, exergy destruction, and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9699
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CA-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AW-001
+  tier: tq_component
+  question: 'An adiabatic compressor receives steam at 175.0°C and 0.43 MPa and compresses it to 3.5 MPa with η_s
+    = 83.0%. Calculate the specific work input.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 652.4028
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AW-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic compressor at 182.0°C and 0.21 MPa and is compressed to 3.5 MPa. The isentropic
+    efficiency is 77.0%. Determine the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 1064.4006
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AW-002 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BW-001
+  tier: tq_component
+  question: 'Steam at 272.0°C and 0.07 MPa is compressed adiabatically to 2.8 MPa with an isentropic efficiency
+    of 88.0%. Find the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1573
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BW-002
+  tier: tq_component
+  question: 'Steam at 141.0°C and 0.18 MPa is compressed adiabatically to 4.0 MPa with an isentropic efficiency
+    of 89.0%. Find the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1217
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-CW-001
+  tier: tq_component
+  question: 'Steam at 232.0°C and 0.47 MPa enters an adiabatic compressor and exits at 1.4 MPa. The isentropic efficiency
+    is 84.0%. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.928
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AR-001
+  tier: tq_component
+  question: 'R-134a enters an adiabatic compressor as superheated vapor at 16.0°C and 0.31 MPa and is compressed
+    to 1.98 MPa with an isentropic efficiency of 79.0%. Calculate the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 52.7392
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AR-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AR-002
+  tier: tq_component
+  question: 'R-134a enters an adiabatic compressor as superheated vapor at 17.0°C and 0.2 MPa and is compressed
+    to 1.13 MPa with an isentropic efficiency of 84.0%. Calculate the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 48.9722
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AR-002 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BR-001
+  tier: tq_component
+  question: 'R-134a at 20.0°C and 0.27 MPa is compressed adiabatically to 0.96 MPa (η_s = 77.0%). Determine the
+    work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0258
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BR-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BR-002
+  tier: tq_component
+  question: 'R-134a at 16.0°C and 0.33 MPa is compressed adiabatically to 1.38 MPa (η_s = 85.0%). Determine the
+    work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0163
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BR-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) at 333.0 K and 0.1 MPa enters an adiabatic compressor
+    and is compressed to 0.5 MPa with η_s = 87.0%. Calculate the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 224.5793
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AA-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-AA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) at 350.0 K and 0.11 MPa enters an adiabatic compressor
+    and is compressed to 0.5 MPa with η_s = 85.0%. Calculate the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 223.991
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AA-002 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) at 281.0 K and 0.19 MPa is compressed
+    adiabatically to 0.9 MPa (η_s = 88.0%). Calculate the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0482
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BA-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-BA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) at 321.0 K and 0.13 MPa is compressed
+    adiabatically to 1.1 MPa (η_s = 84.0%). Calculate the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0841
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BA-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-CMP-CA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) at 348.0 K and 0.18 MPa enters
+    an adiabatic compressor and exits at 1.4 MPa with η_s = 84.0%. Using T₀ = 298.15 K and P₀ = 0.1 MPa, determine
+    the work input, entropy generation, exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9265
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-CA-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-AW-001
+  tier: tq_component
+  question: 'An adiabatic pump increases the pressure of water from 0.081 MPa to 11.7 MPa. The inlet temperature
+    is 62.0°C and the isentropic efficiency is 74.0%. Calculate the specific work input.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 15.948
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-AW-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-AW-002
+  tier: tq_component
+  question: 'An adiabatic pump increases the pressure of water from 0.087 MPa to 5.1 MPa. The inlet temperature
+    is 29.0°C and the isentropic efficiency is 77.0%. Calculate the specific work input.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 6.5297
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-AW-002 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-AW-003
+  tier: tq_component
+  question: 'Liquid water at 73.0°C and 0.095 MPa is pumped to 6.5 MPa by an adiabatic pump with an isentropic efficiency
+    of 73.0%. Determine the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 8.9774
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-AW-003 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-BW-001
+  tier: tq_component
+  question: 'Water at 61.0°C and 0.058 MPa is pumped adiabatically to 1.7 MPa with η_s = 89.0%. Find the work input
+    and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0006
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-BW-002
+  tier: tq_component
+  question: 'Water at 66.0°C and 0.09 MPa is pumped adiabatically to 1.7 MPa with η_s = 73.0%. Find the work input
+    and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0018
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-BW-003
+  tier: tq_component
+  question: 'Water at 73.0°C and 0.1 MPa is pumped adiabatically to 13.5 MPa with η_s = 86.0%. Find the work input
+    and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0064
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-BW-003 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-CW-001
+  tier: tq_component
+  question: 'An adiabatic pump pressurizes water from 24.0°C and 0.01 MPa to 4.0 MPa with η_s = 87.0%. The dead
+    state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction, and second-law
+    efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8696
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-CW-002
+  tier: tq_component
+  question: 'An adiabatic pump pressurizes water from 47.0°C and 0.076 MPa to 1.2 MPa with η_s = 80.0%. The dead
+    state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction, and second-law
+    efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8138
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-CW-003
+  tier: tq_component
+  question: 'An adiabatic pump pressurizes water from 49.0°C and 0.1 MPa to 8.6 MPa with η_s = 79.0%. The dead state
+    is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction, and second-law
+    efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.806
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-PMP-CW-004
+  tier: tq_component
+  question: 'An adiabatic pump pressurizes water from 39.0°C and 0.044 MPa to 11.0 MPa with η_s = 88.0%. The dead
+    state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction, and second-law
+    efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8856
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-CW-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AW-001
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 68.0°C and 1.9 MPa with a mass flow rate of 5.8
+    kg/s, and exits at 57.0°C. Cold water enters at 40.0°C and 4.6 MPa with a mass flow rate of 6.7 kg/s. Both streams
+    remain liquid. Determine the heat transfer rate and the cold stream exit temperature.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 49.5512
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-001 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AW-002
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 63.0°C and 1.1 MPa with a mass flow rate of 4.4
+    kg/s, and exits at 50.0°C. Cold water enters at 18.0°C and 3.6 MPa with a mass flow rate of 8.1 kg/s. Both streams
+    remain liquid. Determine the heat transfer rate and the cold stream exit temperature.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 25.0765
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-002 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AW-003
+  tier: tq_component
+  question: 'Hot water (1.9 kg/s) enters a heat exchanger at 68.0°C / 1.1 MPa and exits at 31.0°C. Cold water (2.4
+    kg/s) enters at 17.0°C / 2.5 MPa. Calculate Q̇ and T_c_out.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 46.3304
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-003 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AW-004
+  tier: tq_component
+  question: 'Hot water (3.1 kg/s) enters a heat exchanger at 78.0°C / 4.8 MPa and exits at 45.0°C. Cold water (3.9
+    kg/s) enters at 19.0°C / 2.7 MPa. Calculate Q̇ and T_c_out.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 45.246
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-004 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AW-005
+  tier: tq_component
+  question: 'Hot water (4.7 kg/s) enters a heat exchanger at 88.0°C / 2.3 MPa and exits at 39.0°C. Cold water (8.6
+    kg/s) enters at 22.0°C / 1.6 MPa. Calculate Q̇ and T_c_out.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 48.8238
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-005 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BW-001
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 74.0°C and 1.3 MPa (6.1 kg/s) and exits at 59.0°C.
+    Cold water enters at 19.0°C and 1.0 MPa (3.4 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate, cold outlet temperature, and the total entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.1262
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BW-001 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BW-002
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 80.0°C and 1.5 MPa (9.7 kg/s) and exits at 38.0°C.
+    Cold water enters at 25.0°C and 1.6 MPa (9.7 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate, cold outlet temperature, and the total entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.2096
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BW-002 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BW-003
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 85.0°C and 1.2 MPa (3.8 kg/s) and exits at 44.0°C.
+    Cold water enters at 32.0°C and 1.7 MPa (5.2 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate, cold outlet temperature, and the total entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.1047
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BW-003 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BW-004
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 84.0°C and 0.7 MPa (1.2 kg/s) and exits at 45.0°C.
+    Cold water enters at 20.0°C and 2.1 MPa (8.1 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate, cold outlet temperature, and the total entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.081
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BW-004 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CW-001
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 65.0°C / 2.8 MPa (2.9 kg/s) and exits at 36.0°C.
+    Cold water enters at 28.0°C / 2.9 MPa (8.4 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.3335
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CW-002
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 61.0°C / 1.2 MPa (4.5 kg/s) and exits at 40.0°C.
+    Cold water enters at 30.0°C / 2.9 MPa (3.1 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8019
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CW-003
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 68.0°C / 5.0 MPa (4.8 kg/s) and exits at 30.0°C.
+    Cold water enters at 18.0°C / 3.6 MPa (4.9 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4944
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CW-004
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 83.0°C / 2.8 MPa (0.9 kg/s) and exits at 50.0°C.
+    Cold water enters at 35.0°C / 1.5 MPa (1.8 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4732
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AR-001
+  tier: tq_component
+  question: 'In a heat exchanger, hot water enters at 62.0°C / 1.1 MPa (1.9 kg/s) and exits at 45.0°C. Liquid R-134a
+    enters the cold side at 18.0°C / 1.02 MPa (6.9 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate and the R-134a exit temperature.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 31.7733
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AR-001 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-AR-002
+  tier: tq_component
+  question: 'In a heat exchanger, hot water enters at 64.0°C / 2.3 MPa (2.1 kg/s) and exits at 47.0°C. Liquid R-134a
+    enters the cold side at 14.0°C / 1.48 MPa (9.6 kg/s). Both streams remain liquid. Determine the heat transfer
+    rate and the R-134a exit temperature.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 25.139
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AR-002 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BR-001
+  tier: tq_component
+  question: 'Hot water at 60.0°C / 0.9 MPa (4.6 kg/s) heats liquid R-134a entering at 12.0°C / 1.45 MPa (9.9 kg/s).
+    The hot water exits at 49.0°C. Both streams remain liquid. Find the heat transfer rate, R-134a exit temperature,
+    and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.0768
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BR-001 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-BR-002
+  tier: tq_component
+  question: 'Hot water at 76.0°C / 4.8 MPa (1.2 kg/s) heats liquid R-134a entering at 11.0°C / 1.42 MPa (9.4 kg/s).
+    The hot water exits at 37.0°C. Both streams remain liquid. Find the heat transfer rate, R-134a exit temperature,
+    and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.0767
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-BR-002 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CR-001
+  tier: tq_component
+  question: 'Hot water at 66.0°C / 4.6 MPa (2.8 kg/s) heats liquid R-134a at 17.0°C / 1.48 MPa (8.1 kg/s) in a heat
+    exchanger. The hot water exits at 45.0°C. Both streams remain liquid. T₀ = 25°C, P₀ = 0.1 MPa. Determine Q̇,
+    T_c_out, Ṡ_gen, Ẋ_dest, and η_II.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.0933
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CR-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-HX-CR-002
+  tier: tq_component
+  question: 'Hot water at 82.0°C / 1.6 MPa (1.8 kg/s) heats liquid R-134a at 13.0°C / 1.45 MPa (8.0 kg/s) in a heat
+    exchanger. The hot water exits at 39.0°C. Both streams remain liquid. T₀ = 25°C, P₀ = 0.1 MPa. Determine Q̇,
+    T_c_out, Ṡ_gen, Ẋ_dest, and η_II.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.0681
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CR-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-AW-001
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 46.0°C and 5.4 MPa. It exits as superheated steam at
+    313.0°C (constant pressure). Determine the heat input per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 2754.7615
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-001 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-AW-002
+  tier: tq_component
+  question: 'A steam boiler operates at 12.0 MPa. Water enters at 39.0°C and exits at 457.0°C. Calculate the heat
+    addition per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3056.236
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-002 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-AW-003
+  tier: tq_component
+  question: 'A steam boiler operates at 6.6 MPa. Water enters at 74.0°C and exits at 563.0°C. Calculate the heat
+    addition per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3251.1854
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-003 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-AW-004
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 46.0°C and 1.3 MPa. It exits as superheated steam at
+    568.0°C (constant pressure). Determine the heat input per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3431.3984
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-004 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-BW-001
+  tier: tq_component
+  question: 'A boiler at 3.0 MPa receives water at 42.0°C and produces steam at 474.0°C. The heat source temperature
+    is 1555.0 K. Find q_in and s_gen per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 4.4903
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-BW-002
+  tier: tq_component
+  question: 'Water enters a boiler at 39.0°C and 13.0 MPa and exits as superheated steam at 559.0°C. The heat is
+    supplied by combustion gases at an average temperature of 1625.0 K. Determine the heat input and entropy generation
+    per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 4.04
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-BW-003
+  tier: tq_component
+  question: 'Water enters a boiler at 74.0°C and 6.2 MPa and exits as superheated steam at 437.0°C. The heat is
+    supplied by combustion gases at an average temperature of 1879.0 K. Determine the heat input and entropy generation
+    per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 4.0874
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-003 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-BW-004
+  tier: tq_component
+  question: 'Water enters a boiler at 64.0°C and 10.3 MPa and exits as superheated steam at 518.0°C. The heat is
+    supplied by combustion gases at an average temperature of 941.0 K. Determine the heat input and entropy generation
+    per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 2.4276
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-004 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-BW-005
+  tier: tq_component
+  question: 'Water enters a boiler at 45.0°C and 1.9 MPa and exits as superheated steam at 448.0°C. The heat is
+    supplied by combustion gases at an average temperature of 1857.0 K. Determine the heat input and entropy generation
+    per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 4.9634
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-005 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-CW-001
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 76.0°C and 7.7 MPa. It exits as superheated steam at
+    488.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1220.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5876
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-CW-002
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 45.0°C and 5.2 MPa. It exits as superheated steam at
+    597.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1978.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5092
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-CW-003
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 51.0°C and 14.4 MPa. It exits as superheated steam at
+    549.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 944.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.674
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-CW-004
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 52.0°C and 2.7 MPa. It exits as superheated steam at
+    493.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1850.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4714
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-BLR-CW-005
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 50.0°C and 4.0 MPa. It exits as superheated steam at
+    304.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1013.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5474
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-005 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-AW-001
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 1.2 MPa. Stream 1: 179.0°C, 1.1 kg/s. Stream 2: 48.0°C, 7.9
+    kg/s. Find the exit temperature.
+
+
+    Report only T_3 in C.'
+  answer:
+    value: 64.2748
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-AW-001 (CoolProp 7.2.0), target 'T3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-AW-002
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 1.8 MPa. Stream 1: 171.0°C, 3.3 kg/s. Stream 2: 24.0°C, 7.4
+    kg/s. Find the exit temperature.
+
+
+    Report only T_3 in C.'
+  answer:
+    value: 69.8897
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-AW-002 (CoolProp 7.2.0), target 'T3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-AW-003
+  tier: tq_component
+  question: 'In a mixing chamber, stream 1 (water at 181.0°C, 1.4 MPa, 8.5 kg/s) mixes with stream 2 (water at 50.0°C,
+    1.4 MPa, 8.9 kg/s). The mixing is adiabatic at constant pressure. Determine the exit temperature and mass flow
+    rate.
+
+
+    Report only T_3 in C.'
+  answer:
+    value: 114.8159
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-AW-003 (CoolProp 7.2.0), target 'T3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-AW-004
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 2.0 MPa. Stream 1: 106.0°C, 7.6 kg/s. Stream 2: 50.0°C, 3.5
+    kg/s. Find the exit temperature.
+
+
+    Report only T_3 in C.'
+  answer:
+    value: 88.4059
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-AW-004 (CoolProp 7.2.0), target 'T3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-BW-001
+  tier: tq_component
+  question: 'Water at 179.0°C (1.9 kg/s) mixes adiabatically with water at 45.0°C (5.8 kg/s) at a constant pressure
+    of 0.9 MPa. Find the exit temperature and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 1.288
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-BW-001 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-BW-002
+  tier: tq_component
+  question: 'Water at 157.0°C (7.1 kg/s) mixes adiabatically with water at 54.0°C (5.4 kg/s) at a constant pressure
+    of 0.8 MPa. Find the exit temperature and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.4785
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-BW-002 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-BW-003
+  tier: tq_component
+  question: 'Water at 146.0°C (3.0 kg/s) mixes adiabatically with water at 37.0°C (3.0 kg/s) at a constant pressure
+    of 1.5 MPa. Find the exit temperature and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.2856
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-BW-003 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-BW-004
+  tier: tq_component
+  question: 'Water at 155.0°C (6.3 kg/s) mixes adiabatically with water at 36.0°C (5.0 kg/s) at a constant pressure
+    of 2.0 MPa. Find the exit temperature and entropy generation rate.
+
+
+    Report only Ṡ_gen in kW/K.'
+  answer:
+    value: 0.613
+    units: kW/K
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-BW-004 (CoolProp 7.2.0), target 'S_gen_dot'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-CW-001
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 0.2 MPa in a mixing chamber. Stream 1: 160.0°C, 1.8 kg/s. Stream
+    2: 76.0°C, 4.9 kg/s. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit temperature, entropy generation
+    rate, exergy destruction rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9598
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-CW-002
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 0.5 MPa in a mixing chamber. Stream 1: 102.0°C, 2.4 kg/s. Stream
+    2: 58.0°C, 4.0 kg/s. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit temperature, entropy generation
+    rate, exergy destruction rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8735
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-CW-003
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 1.2 MPa in a mixing chamber. Stream 1: 237.0°C, 4.9 kg/s. Stream
+    2: 33.0°C, 4.2 kg/s. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit temperature, entropy generation
+    rate, exergy destruction rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9071
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-MIX-CW-004
+  tier: tq_component
+  question: 'Two water streams mix adiabatically at 0.7 MPa in a mixing chamber. Stream 1: 130.0°C, 7.8 kg/s. Stream
+    2: 50.0°C, 9.3 kg/s. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit temperature, entropy generation
+    rate, exergy destruction rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.7591
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-CW-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-AW-001
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 389.0°C, 1.4 MPa with a velocity of 26.0 m/s and exits at 0.7 MPa.
+    The nozzle isentropic efficiency is 91.0%. Determine the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 3059.4326
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AW-001 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-AW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 278.0°C, 4.1 MPa with a velocity of 40.0 m/s and exits at 0.56
+    MPa. The nozzle isentropic efficiency is 93.0%. Determine the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 2542.538
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AW-002 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-AW-003
+  tier: tq_component
+  question: 'An adiabatic nozzle receives steam at 430.0°C / 2.9 MPa with V₁ = 79.0 m/s. The exit pressure is 0.68
+    MPa and η_nozzle = 98.0%. Calculate the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 2920.5145
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AW-003 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-BW-001
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 276.0°C, 0.5 MPa with V₁ = 18.0 m/s and exits at 0.15 MPa. The
+    nozzle efficiency is 98.0%. Find the exit velocity and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0126
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-BW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 293.0°C, 3.7 MPa with V₁ = 62.0 m/s and exits at 0.42 MPa. The
+    nozzle efficiency is 93.0%. Find the exit velocity and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0704
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-BW-003
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 431.0°C, 3.3 MPa with V₁ = 74.0 m/s and exits at 0.51 MPa. The
+    nozzle efficiency is 96.0%. Find the exit velocity and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0413
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-BW-003 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-CW-001
+  tier: tq_component
+  question: 'Steam at 451.0°C / 4.1 MPa enters an adiabatic nozzle at 70.0 m/s and exits at 0.62 MPa (η_nozzle =
+    92.0%). The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit velocity, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9485
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-CW-002
+  tier: tq_component
+  question: 'Steam at 315.0°C / 1.6 MPa enters an adiabatic nozzle at 12.0 m/s and exits at 0.38 MPa (η_nozzle =
+    97.0%). The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the exit velocity, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9787
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-AA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) enters an adiabatic nozzle at 622.0 K and 0.51 MPa
+    with a velocity of 50.0 m/s. The exit pressure is 0.18 MPa and η_nozzle = 95.0%. Determine the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 472.2693
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AA-001 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-AA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) enters an adiabatic nozzle at 561.0 K and 0.49 MPa
+    with a velocity of 98.0 m/s. The exit pressure is 0.15 MPa and η_nozzle = 94.0%. Determine the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 411.722
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AA-002 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-BA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) enters an adiabatic nozzle at
+    846.0 K / 0.48 MPa with V₁ = 59.0 m/s. It exits at 0.2 MPa with η_nozzle = 93.0%. Find the exit velocity and
+    entropy generation.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0197
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-BA-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-BA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) enters an adiabatic nozzle at
+    622.0 K / 0.81 MPa with V₁ = 59.0 m/s. It exits at 0.12 MPa with η_nozzle = 93.0%. Find the exit velocity and
+    entropy generation.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.0495
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-BA-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-CA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) at 621.0 K / 0.83 MPa enters an
+    adiabatic nozzle at 93.0 m/s and exits at 0.28 MPa (η_nozzle = 94.0%). T₀ = 298.15 K, P₀ = 0.1 MPa. Calculate
+    the exit velocity, entropy generation, exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9606
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-CA-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T2-NOZ-CA-002
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)) at 675.0 K / 0.52 MPa enters an
+    adiabatic nozzle at 53.0 m/s and exits at 0.15 MPa (η_nozzle = 97.0%). T₀ = 298.15 K, P₀ = 0.1 MPa. Calculate
+    the exit velocity, entropy generation, exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.9813
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-CA-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-I-WA-A-001
+  tier: tq_cycle
+  question: 'An ideal Rankine cycle uses water as the working fluid. The condenser pressure is 16.0 kPa and the
+    boiler operates at 3.0 MPa. Steam enters the turbine at 577.0°C. The mass flow rate is 79.2 kg/s. Both the pump
+    and turbine are isentropic.
+
+
+    Determine:
+
+    (a) The specific enthalpy at each state point (h₁, h₂, h₃, h₄)
+
+    (b) The pump work, heat input, and turbine work per unit mass
+
+    (c) The net work, thermal efficiency, and net power output
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 95254.46895356328
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-I-WA-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-I-WA-C-001
+  tier: tq_cycle
+  question: 'An ideal Rankine cycle uses water as the working fluid. The condenser pressure is 20.0 kPa and the
+    boiler operates at 7.5 MPa with a turbine inlet temperature of 572.0°C. The mass flow rate is 16.4 kg/s. Both
+    the pump and turbine are isentropic. Heat is supplied by a source at 1003.2 K and rejected to a sink at 327.6
+    K. The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+
+    Determine:
+
+    (a) All state enthalpies, entropies, and specific flow exergies
+
+    (b) Component works, heat transfers, thermal efficiency, and net power
+
+    (c) Entropy generation and exergy destruction in each component
+
+    (d) Total exergy destruction and second-law efficiency
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5453965052366737
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-I-WA-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-A-001
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water as the working fluid. The condenser pressure is 20.0 kPa and the
+    boiler operates at 8.8 MPa. Steam enters the turbine at 576.0°C. The pump isentropic efficiency is 82.0% and
+    the turbine isentropic efficiency is 88.0%. The mass flow rate is 6.3 kg/s.
+
+
+    Note: η_pump = w_pump,s / w_pump,actual and η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) The specific enthalpy at each state point (h₁, h₂s, h₂, h₃, h₄s, h₄)
+
+    (b) The pump work, heat input, turbine work, and net work per unit mass
+
+    (c) The thermal efficiency and net power output
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 7153.210205753051
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-A-002
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water as the working fluid. The condenser pressure is 11.0 kPa and the
+    boiler operates at 11.9 MPa. Steam enters the turbine at 576.0°C. The pump isentropic efficiency is 81.0% and
+    the turbine isentropic efficiency is 80.0%. The mass flow rate is 97.5 kg/s.
+
+
+    Note: η_pump = w_pump,s / w_pump,actual and η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) The specific enthalpy at each state point (h₁, h₂s, h₂, h₃, h₄s, h₄)
+
+    (b) The pump work, heat input, turbine work, and net work per unit mass
+
+    (c) The thermal efficiency and net power output
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 108016.49211370035
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-A-003
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water as the working fluid. The condenser pressure is 50.0 kPa and the
+    boiler operates at 13.4 MPa. Steam enters the turbine at 579.0°C. The pump isentropic efficiency is 80.0% and
+    the turbine isentropic efficiency is 81.0%. The mass flow rate is 38.9 kg/s.
+
+
+    Note: η_pump = w_pump,s / w_pump,actual and η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) The specific enthalpy at each state point (h₁, h₂s, h₂, h₃, h₄s, h₄)
+
+    (b) The pump work, heat input, turbine work, and net work per unit mass
+
+    (c) The thermal efficiency and net power output
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 37801.94132881104
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-003 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-A-004
+  tier: tq_cycle
+  question: 'A steam power plant operates on the Rankine cycle. Water leaves the condenser as saturated liquid at
+    28.0 kPa and is pumped to 8.4 MPa. The turbine inlet temperature is 596.0°C. The pump has an isentropic efficiency
+    of 78.0% and the turbine has an isentropic efficiency of 83.0%. The mass flow rate is 95.4 kg/s.
+
+
+    Calculate h₁, h₂s, h₂, h₃, h₄s, h₄, w_pump, q_in, w_turb, w_net, η_th, and Ẇ_net.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 100468.16223234459
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-004 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-A-005
+  tier: tq_cycle
+  question: 'A steam power plant operates on the Rankine cycle. Water leaves the condenser as saturated liquid at
+    22.0 kPa and is pumped to 6.6 MPa. The turbine inlet temperature is 559.0°C. The pump has an isentropic efficiency
+    of 84.0% and the turbine has an isentropic efficiency of 87.0%. The mass flow rate is 40.5 kg/s.
+
+
+    Calculate h₁, h₂s, h₂, h₃, h₄s, h₄, w_pump, q_in, w_turb, w_net, η_th, and Ẇ_net.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 43193.5366785922
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-005 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-B-001
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 34.0 kPa. Boiler pressure: 14.0 MPa. Turbine
+    inlet: 499.0°C. η_pump = 86.0%, η_turb = 84.0%. ṁ = 90.6 kg/s. Heat source at 963.7 K, heat sink at 335.1 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.006241864068333
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-B-002
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 22.0 kPa. Boiler pressure: 5.1 MPa. Turbine
+    inlet: 534.0°C. η_pump = 90.0%, η_turb = 85.0%. ṁ = 92.6 kg/s. Heat source at 973.3 K, heat sink at 327.5 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.5578253638333432
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-B-003
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 12.0 kPa. Boiler pressure: 10.6 MPa. Turbine
+    inlet: 539.0°C. η_pump = 85.0%, η_turb = 86.0%. ṁ = 30.5 kg/s. Heat source at 910.7 K, heat sink at 312.8 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.209708244439791
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-B-004
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 49.0 kPa. Boiler pressure: 4.7 MPa. Turbine
+    inlet: 376.0°C. η_pump = 87.0%, η_turb = 86.0%. ṁ = 44.3 kg/s. Heat source at 817.9 K, heat sink at 339.3 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 2.6768152677241805
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-004 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-B-005
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 6.0 kPa. Boiler pressure: 7.3 MPa. Turbine
+    inlet: 542.0°C. η_pump = 76.0%, η_turb = 82.0%. ṁ = 25.6 kg/s. Heat source at 902.1 K, heat sink at 296.4 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.790656440080009
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-005 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-C-001
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 43.0 kPa. Boiler: 5.9 MPa, 591.0°C. η_pump = 86.0%,
+    η_turb = 83.0%. ṁ = 57.4 kg/s. Heat source: 946.5 K, heat sink: 337.6 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4262666025473019
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-C-002
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 30.0 kPa. Boiler: 10.0 MPa, 513.0°C. η_pump = 77.0%,
+    η_turb = 86.0%. ṁ = 47.5 kg/s. Heat source: 882.3 K, heat sink: 327.9 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.48247545197035296
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-C-003
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 17.0 kPa. Boiler: 2.0 MPa, 542.0°C. η_pump = 76.0%,
+    η_turb = 92.0%. ṁ = 8.4 kg/s. Heat source: 975.7 K, heat sink: 324.7 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.43536207237131375
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-C-004
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 43.0 kPa. Boiler: 9.0 MPa, 435.0°C. η_pump = 84.0%,
+    η_turb = 88.0%. ṁ = 60.8 kg/s. Heat source: 799.3 K, heat sink: 339.1 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4830853579055206
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-A-WA-C-005
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 36.0 kPa. Boiler: 4.6 MPa, 520.0°C. η_pump = 82.0%,
+    η_turb = 80.0%. ṁ = 83.8 kg/s. Heat source: 870.0 K, heat sink: 335.3 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4078151342803976
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-005 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-A-001
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle uses water. The condenser pressure is 40.0 kPa. Steam is generated at 9.2 MPa
+    and 482.0°C, expanded through the HPT to 1.8 MPa, reheated to 515.0°C, then expanded through the LPT to the
+    condenser pressure. η_pump = 84.0%, η_HPT = 82.0%, η_LPT = 85.0%. ṁ = 32.0 kg/s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄, h₅, h₆
+
+    (b) w_pump, q_in, w_HPT, w_LPT, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 36087.23293210368
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-A-002
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle uses water. The condenser pressure is 20.0 kPa. Steam is generated at 14.0 MPa
+    and 428.0°C, expanded through the HPT to 2.3 MPa, reheated to 506.0°C, then expanded through the LPT to the
+    condenser pressure. η_pump = 78.0%, η_HPT = 82.0%, η_LPT = 87.0%. ṁ = 10.9 kg/s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄, h₅, h₆
+
+    (b) w_pump, q_in, w_HPT, w_LPT, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 13261.88384377556
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-A-003
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle uses water. The condenser pressure is 39.0 kPa. Steam is generated at 6.0 MPa
+    and 485.0°C, expanded through the HPT to 2.9 MPa, reheated to 423.0°C, then expanded through the LPT to the
+    condenser pressure. η_pump = 88.0%, η_HPT = 90.0%, η_LPT = 85.0%. ṁ = 93.5 kg/s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄, h₅, h₆
+
+    (b) w_pump, q_in, w_HPT, w_LPT, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 88108.0617442506
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-A-003 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-A-004
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle uses water. The condenser pressure is 10.0 kPa. Steam is generated at 8.7 MPa
+    and 533.0°C, expanded through the HPT to 2.3 MPa, reheated to 544.0°C, then expanded through the LPT to the
+    condenser pressure. η_pump = 85.0%, η_HPT = 89.0%, η_LPT = 82.0%. ṁ = 93.9 kg/s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄, h₅, h₆
+
+    (b) w_pump, q_in, w_HPT, w_LPT, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 124402.82944485678
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-A-004 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-B-001
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 47.0 kPa, P_boiler = 15.0 MPa, T₃ = 430.0°C, P_reheat =
+    2.3 MPa, T₅ = 443.0°C. η_pump = 88.0%, η_HPT = 92.0%, η_LPT = 81.0%. ṁ = 96.9 kg/s. Heat source: 881.1 K, heat
+    sink: 340.3 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (pump, boiler, HPT, reheater, LPT, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.0064442153966415
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-B-002
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 30.0 kPa, P_boiler = 6.6 MPa, T₃ = 404.0°C, P_reheat =
+    2.6 MPa, T₅ = 423.0°C. η_pump = 89.0%, η_HPT = 82.0%, η_LPT = 83.0%. ṁ = 57.6 kg/s. Heat source: 786.4 K, heat
+    sink: 331.1 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (pump, boiler, HPT, reheater, LPT, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 2.742929004569826
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-B-003
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 16.0 kPa, P_boiler = 9.6 MPa, T₃ = 420.0°C, P_reheat =
+    2.6 MPa, T₅ = 406.0°C. η_pump = 89.0%, η_HPT = 89.0%, η_LPT = 90.0%. ṁ = 23.8 kg/s. Heat source: 782.0 K, heat
+    sink: 315.0 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (pump, boiler, HPT, reheater, LPT, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 2.609279627402846
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-C-001
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 37.0 kPa, P_boiler = 11.4 MPa, T₃ = 597.0°C, P_reheat =
+    1.9 MPa, T₅ = 410.0°C. η_pump = 84.0%, η_HPT = 87.0%, η_LPT = 89.0%. ṁ = 12.3 kg/s. Heat source: 1046.5 K, heat
+    sink: 338.6 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, and
+    thermal efficiency. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4887614644634132
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-C-002
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 44.0 kPa, P_boiler = 15.0 MPa, T₃ = 569.0°C, P_reheat =
+    1.8 MPa, T₅ = 416.0°C. η_pump = 77.0%, η_HPT = 91.0%, η_LPT = 87.0%. ṁ = 56.3 kg/s. Heat source: 938.9 K, heat
+    sink: 341.3 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, and
+    thermal efficiency. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5101923350500955
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-RNK-RH-WA-C-003
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 17.0 kPa, P_boiler = 12.8 MPa, T₃ = 508.0°C, P_reheat =
+    1.8 MPa, T₅ = 523.0°C. η_pump = 77.0%, η_HPT = 90.0%, η_LPT = 86.0%. ṁ = 78.0 kg/s. Heat source: 923.9 K, heat
+    sink: 322.0 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, and
+    thermal efficiency. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5361091315678881
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-C-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-I-AR-A-001
+  tier: tq_cycle
+  question: 'Consider an ideal air-standard Brayton cycle (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)).
+    Compressor inlet: 296.0 K, 104.0 kPa. Pressure ratio: r_p = 17.0. Turbine inlet temperature: 1197.0 K. ṁ = 63.8
+    kg/s. Both compressor and turbine are isentropic.
+
+
+    Calculate h₁, h₂, h₃, h₄, w_comp, q_in, w_turb, w_net, η_th, and Ẇ_net.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 18927.403611700727
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-I-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-I-AR-B-001
+  tier: tq_cycle
+  question: 'An ideal Brayton cycle uses air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). Compressor inlet:
+    303.0 K, 96.0 kPa. r_p = 8.0. T₃ = 1181.0 K. ṁ = 48.9 kg/s. Isentropic compressor and turbine. Heat source:
+    1314.5 K, heat sink: 311.4 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (compressor, combustion chamber, turbine, heat rejection) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.6429396926705622
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-I-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-I-AR-C-001
+  tier: tq_cycle
+  question: 'An ideal Brayton cycle uses air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). Compressor inlet:
+    304.0 K, 104.0 kPa. r_p = 13.0. T₃ = 1114.0 K. ṁ = 143.2 kg/s. Isentropic compressor and turbine. Heat source:
+    1266.2 K, heat sink: 313.7 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.6794472946974658
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-I-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-A-001
+  tier: tq_cycle
+  question: 'A gas turbine power plant operates on the Brayton cycle with air (ideal gas, c_p = 1.005 kJ/(kg·K),
+    k = 1.4). Air enters the compressor at 299.0 K and 104.0 kPa with a pressure ratio of 12.0. The turbine inlet
+    temperature is 1368.0 K. The compressor isentropic efficiency is 88.0% and the turbine isentropic efficiency
+    is 85.0%. ṁ = 103.1 kg/s.
+
+
+    Calculate all state enthalpies, component works, net work, thermal efficiency, and net power.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 24846.715240202095
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-A-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air (c_p = 1.005 kJ/(kg·K), k = 1.4). Compressor inlet: 292.0 K, 104.0
+    kPa. Pressure ratio: r_p = 12.0. Turbine inlet: 1377.0 K. η_comp = 84.0%, η_turb = 86.0%. ṁ = 114.6 kg/s.
+
+
+    Note: η_comp = w_comp,s / w_comp,actual, η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄s, h₄
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 27937.90402082051
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-A-003
+  tier: tq_cycle
+  question: 'A gas turbine power plant operates on the Brayton cycle with air (ideal gas, c_p = 1.005 kJ/(kg·K),
+    k = 1.4). Air enters the compressor at 291.0 K and 97.0 kPa with a pressure ratio of 13.0. The turbine inlet
+    temperature is 1375.0 K. The compressor isentropic efficiency is 84.0% and the turbine isentropic efficiency
+    is 85.0%. ṁ = 36.2 kg/s.
+
+
+    Calculate all state enthalpies, component works, net work, thermal efficiency, and net power.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 8463.407544496178
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-A-003 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-B-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 291.0
+    K, P₁ = 100.0 kPa, r_p = 12.0, T₃ = 1514.0 K. η_comp = 79.0%, η_turb = 83.0%. ṁ = 119.3 kg/s. Heat source: 1738.9
+    K, heat sink: 301.8 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.4587000869153137
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-B-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 307.0
+    K, P₁ = 95.0 kPa, r_p = 7.0, T₃ = 1273.0 K. η_comp = 82.0%, η_turb = 90.0%. ṁ = 46.4 kg/s. Heat source: 1391.6
+    K, heat sink: 315.8 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.0226223922068067
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-B-003
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 295.0
+    K, P₁ = 105.0 kPa, r_p = 12.0, T₃ = 1478.0 K. η_comp = 88.0%, η_turb = 88.0%. ṁ = 154.3 kg/s. Heat source: 1762.9
+    K, heat sink: 301.1 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.2649257864514718
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-C-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 310.0
+    K, P₁ = 97.0 kPa, r_p = 11.0, T₃ = 1410.0 K. η_comp = 80.0%, η_turb = 84.0%. ṁ = 72.6 kg/s. Heat source: 1643.6
+    K, heat sink: 317.4 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.3503560985622118
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-C-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 295.0
+    K, P₁ = 99.0 kPa, r_p = 16.0, T₃ = 1497.0 K. η_comp = 79.0%, η_turb = 84.0%. ṁ = 27.8 kg/s. Heat source: 1715.4
+    K, heat sink: 302.0 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.38182147523815696
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-A-AR-C-003
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 304.0
+    K, P₁ = 105.0 kPa, r_p = 13.0, T₃ = 1434.0 K. η_comp = 81.0%, η_turb = 87.0%. ṁ = 93.6 kg/s. Heat source: 1672.9
+    K, heat sink: 318.4 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4071887338024432
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-C-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-A-001
+  tier: tq_cycle
+  question: 'Consider a regenerative Brayton cycle with air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4). Operating
+    conditions: T₁ = 299.0 K, P₁ = 96.0 kPa, r_p = 11.0, T₄ = 1411.0 K. η_comp = 80.0%, η_turb = 83.0%, ε_regen
+    = 79.0%. ṁ = 134.7 kg/s. State numbering: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in, 5-turb out, 6-regen
+    hot out.
+
+
+    Calculate all state enthalpies, component works, heat input, net work, thermal efficiency, and net power.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 28844.43982764494
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-A-002
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle uses air (c_p = 1.005 kJ/(kg·K), k = 1.4). Compressor inlet: 308.0 K,
+    96.0 kPa. Pressure ratio: r_p = 10.0. Turbine inlet temperature (state 4): 1452.0 K. η_comp = 83.0%, η_turb
+    = 89.0%. Regenerator effectiveness: ε = 76.0%. ṁ = 123.8 kg/s.
+
+
+    States: 1→compressor inlet, 2→compressor exit, 3→regenerator cold exit, 4→turbine inlet, 5→turbine exit, 6→regenerator
+    hot exit.
+
+    ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄, h₅s, h₅, h₆
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 34536.16333236758
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-B-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 300.0
+    K, P₁ = 105.0 kPa, r_p = 12.0, T₄ = 1495.0 K. η_comp = 79.0%, η_turb = 87.0%, ε = 74.0%. ṁ = 101.4 kg/s. Heat
+    source: 1721.9 K, heat sink: 314.6 K. States: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in, 5-turb out,
+    6-regen hot out.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (compressor, regenerator, combustion chamber, turbine, heat rejection)
+    and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.9642263148379122
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-B-002
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 302.0
+    K, P₁ = 102.0 kPa, r_p = 10.0, T₄ = 1314.0 K. η_comp = 82.0%, η_turb = 88.0%, ε = 87.0%. ṁ = 78.8 kg/s. Heat
+    source: 1483.2 K, heat sink: 309.2 K. States: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in, 5-turb out,
+    6-regen hot out.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (compressor, regenerator, combustion chamber, turbine, heat rejection)
+    and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.7738178990126693
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-C-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 294.0
+    K, P₁ = 102.0 kPa, r_p = 8.0, T₄ = 1153.0 K. η_comp = 85.0%, η_turb = 86.0%, ε = 89.0%. ṁ = 186.2 kg/s. Heat
+    source: 1331.0 K, heat sink: 299.9 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa. States: 1-comp in, 2-comp out,
+    3-regen cold out, 4-turb in, 5-turb out, 6-regen hot out.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.45914595424505483
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RG-AR-C-002
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 292.0
+    K, P₁ = 100.0 kPa, r_p = 8.0, T₄ = 1482.0 K. η_comp = 85.0%, η_turb = 86.0%, ε = 88.0%. ṁ = 45.0 kg/s. Heat
+    source: 1678.5 K, heat sink: 304.3 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa. States: 1-comp in, 2-comp out,
+    3-regen cold out, 4-turb in, 5-turb out, 6-regen hot out.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5807448066841371
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-A-001
+  tier: tq_cycle
+  question: 'An actual vapor-compression refrigeration cycle uses R-134a. The evaporator temperature is -16.0°C
+    and the condenser temperature is 48.0°C. The compressor has an isentropic efficiency of 83.0%. The mass flow
+    rate of refrigerant is 0.248 kg/s. The refrigerant leaves the evaporator as saturated vapor and leaves the condenser
+    as saturated liquid. The expansion valve is isenthalpic.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄
+
+    (b) w_comp, q_L (cooling effect), q_H (heat rejection)
+
+    (c) Quality after throttle (x₄), COP_R, Ẇ_comp, and Q̇_L
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 29.879968391665575
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-001 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-A-002
+  tier: tq_cycle
+  question: 'An actual vapor-compression refrigeration cycle uses R-134a. The evaporator temperature is 0.0°C and
+    the condenser temperature is 35.0°C. The compressor has an isentropic efficiency of 88.0%. The mass flow rate
+    of refrigerant is 0.473 kg/s. The refrigerant leaves the evaporator as saturated vapor and leaves the condenser
+    as saturated liquid. The expansion valve is isenthalpic.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄
+
+    (b) w_comp, q_L (cooling effect), q_H (heat rejection)
+
+    (c) Quality after throttle (x₄), COP_R, Ẇ_comp, and Q̇_L
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 70.75928723822015
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-002 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-A-003
+  tier: tq_cycle
+  question: 'An actual vapor-compression refrigeration cycle uses R-134a. The evaporator temperature is -22.0°C
+    and the condenser temperature is 32.0°C. The compressor has an isentropic efficiency of 78.0%. The mass flow
+    rate of refrigerant is 0.08 kg/s. The refrigerant leaves the evaporator as saturated vapor and leaves the condenser
+    as saturated liquid. The expansion valve is isenthalpic.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄
+
+    (b) w_comp, q_L (cooling effect), q_H (heat rejection)
+
+    (c) Quality after throttle (x₄), COP_R, Ẇ_comp, and Q̇_L
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 11.25544376218315
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-003 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-A-004
+  tier: tq_cycle
+  question: 'An actual vapor-compression refrigeration cycle uses R-134a. The evaporator temperature is -21.0°C
+    and the condenser temperature is 31.0°C. The compressor has an isentropic efficiency of 83.0%. The mass flow
+    rate of refrigerant is 0.048 kg/s. The refrigerant leaves the evaporator as saturated vapor and leaves the condenser
+    as saturated liquid. The expansion valve is isenthalpic.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄
+
+    (b) w_comp, q_L (cooling effect), q_H (heat rejection)
+
+    (c) Quality after throttle (x₄), COP_R, Ẇ_comp, and Q̇_L
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 6.85273200094374
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-004 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-A-005
+  tier: tq_cycle
+  question: 'A refrigeration system operates on the vapor-compression cycle with R-134a. Operating conditions: T_evap
+    = -3.0°C, T_cond = 34.0°C. The compressor isentropic efficiency is 86.0%. ṁ = 0.345 kg/s. State 1: saturated
+    vapor at evaporator. State 3: saturated liquid at condenser. Throttle is isenthalpic (h₄ = h₃).
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Calculate all state enthalpies, compressor work, cooling effect, heat rejection, throttle exit quality (x₄),
+    COP_R, compressor power, and cooling capacity.
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 51.509263816259335
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-005 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-B-001
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -14.0°C, T_cond = 38.0°C. η_comp = 78.0%. ṁ = 0.073 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 301.1 K, cooled space at 267.0 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.09540908997860065
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-B-002
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -4.0°C, T_cond = 35.0°C. η_comp = 82.0%. ṁ = 0.224 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 303.0 K, cooled space at 274.8 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.055176351307375526
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-B-003
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -11.0°C, T_cond = 48.0°C. η_comp = 83.0%. ṁ = 0.21 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 307.6 K, cooled space at 268.5 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.09455717437737587
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-B-004
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -10.0°C, T_cond = 34.0°C. η_comp = 79.0%. ṁ = 0.129 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 293.2 K, cooled space at 272.0 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.09236065470499866
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-004 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-B-005
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -15.0°C, T_cond = 35.0°C. η_comp = 86.0%. ṁ = 0.18 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 297.6 K, cooled space at 265.7 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.08055105624701808
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-005 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-C-001
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -14.0°C, T_cond = 45.0°C. η_comp = 87.0%. ṁ = 0.415 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment at 305.1 K,
+    cooled space at 265.9 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate compressor work, cooling effect, heat
+    rejection, x₄, and COP_R. Find entropy generation and exergy destruction in each component (compressor, condenser,
+    throttle, evaporator), total exergy destruction, Carnot COP, and second-law efficiency (η_II = COP_R / COP_Carnot).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.40500827486485147
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-C-002
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -15.0°C, T_cond = 40.0°C. η_comp = 76.0%. ṁ = 0.325 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment at 302.6 K,
+    cooled space at 263.5 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate compressor work, cooling effect, heat
+    rejection, x₄, and COP_R. Find entropy generation and exergy destruction in each component (compressor, condenser,
+    throttle, evaporator), total exergy destruction, Carnot COP, and second-law efficiency (η_II = COP_R / COP_Carnot).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.39484125441516515
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-C-003
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -18.0°C, T_cond = 35.0°C. η_comp = 82.0%. ṁ = 0.316 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment at 297.3 K,
+    cooled space at 260.6 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate compressor work, cooling effect, heat
+    rejection, x₄, and COP_R. Find entropy generation and exergy destruction in each component (compressor, condenser,
+    throttle, evaporator), total exergy destruction, Carnot COP, and second-law efficiency (η_II = COP_R / COP_Carnot).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.42446953729781395
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-C-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-C-004
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -22.0°C, T_cond = 41.0°C. η_comp = 83.0%. ṁ = 0.163 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment at 308.1 K,
+    cooled space at 258.3 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate compressor work, cooling effect, heat
+    rejection, x₄, and COP_R. Find entropy generation and exergy destruction in each component (compressor, condenser,
+    throttle, evaporator), total exergy destruction, Carnot COP, and second-law efficiency (η_II = COP_R / COP_Carnot).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4542006135295596
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-C-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-VCR-A-RF-C-005
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -25.0°C, T_cond = 40.0°C. η_comp = 84.0%. ṁ = 0.483 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment at 302.5 K,
+    cooled space at 255.9 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate compressor work, cooling effect, heat
+    rejection, x₄, and COP_R. Find entropy generation and exergy destruction in each component (compressor, condenser,
+    throttle, evaporator), total exergy destruction, Carnot COP, and second-law efficiency (η_II = COP_R / COP_Carnot).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4123729865883551
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-C-005 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-A-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air as the working fluid. Use air-standard assumptions with variable specific
+    heats (temperature-dependent properties). Compressor inlet: 290.0 K, 104.0 kPa. Pressure ratio: r_p = 12.0.
+    Turbine inlet: 1142.0 K. η_comp = 82.0%, η_turb = 87.0%. ṁ = 116.7 kg/s.
+
+
+    Note: η_comp = w_comp,s / w_comp,actual, η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, T₂, h₃, h₄s, h₄, T₄
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 18549.909651838472
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-A-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air as the working fluid. Use air-standard assumptions with variable specific
+    heats (temperature-dependent properties). Compressor inlet: 300.0 K, 104.0 kPa. Pressure ratio: r_p = 7.0. Turbine
+    inlet: 1327.0 K. η_comp = 80.0%, η_turb = 82.0%. ṁ = 65.2 kg/s.
+
+
+    Note: η_comp = w_comp,s / w_comp,actual, η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, T₂, h₃, h₄s, h₄, T₄
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 13231.581799782904
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-B-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air with variable specific heats (temperature-dependent properties). Compressor
+    inlet: 290.0 K, 95.0 kPa. r_p = 14.0. Turbine inlet: 1270.0 K. η_comp = 83.0%, η_turb = 83.0%. ṁ = 102.6 kg/s.
+    Heat source: 1400.2 K, heat sink: 301.3 K.
+
+
+    Determine all state enthalpies, temperatures, and entropies. Calculate component works, heat transfers, thermal
+    efficiency, net power, and entropy generation in each component (compressor, combustion chamber, turbine, heat
+    rejection) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.1288093910514263
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-B-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air with variable specific heats (temperature-dependent properties). Compressor
+    inlet: 304.0 K, 95.0 kPa. r_p = 13.0. Turbine inlet: 1390.0 K. η_comp = 84.0%, η_turb = 89.0%. ṁ = 80.9 kg/s.
+    Heat source: 1632.9 K, heat sink: 317.0 K.
+
+
+    Determine all state enthalpies, temperatures, and entropies. Calculate component works, heat transfers, thermal
+    efficiency, net power, and entropy generation in each component (compressor, combustion chamber, turbine, heat
+    rejection) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.157591801876593
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-C-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air with variable specific heats (temperature-dependent properties). Compressor
+    inlet: 295.0 K, 104.0 kPa. r_p = 11.0. Turbine inlet: 1144.0 K. η_comp = 82.0%, η_turb = 91.0%. ṁ = 101.2 kg/s.
+    Heat source: 1326.9 K, heat sink: 307.3 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, temperatures, entropies, and flow exergies. Calculate component works, heat
+    transfers, thermal efficiency, net power. Find entropy generation and exergy destruction in each component,
+    total exergy destruction, and second-law efficiency (η_II).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4173120438187089
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-AV-AR-C-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air with variable specific heats (temperature-dependent properties). Compressor
+    inlet: 297.0 K, 98.0 kPa. r_p = 11.0. Turbine inlet: 1562.0 K. η_comp = 78.0%, η_turb = 86.0%. ṁ = 181.3 kg/s.
+    Heat source: 1684.5 K, heat sink: 307.9 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, temperatures, entropies, and flow exergies. Calculate component works, heat
+    transfers, thermal efficiency, net power. Find entropy generation and exergy destruction in each component,
+    total exergy destruction, and second-law efficiency (η_II).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.38182363257011026
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RV-AR-A-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle uses air with variable specific heats (temperature-dependent properties).
+    Compressor inlet: 292.0 K, 96.0 kPa. Pressure ratio: r_p = 9.0. Turbine inlet temperature (state 4): 1331.0
+    K. η_comp = 83.0%, η_turb = 83.0%. Regenerator effectiveness: ε = 71.0%. ṁ = 22.1 kg/s.
+
+
+    States: 1→compressor inlet, 2→compressor exit, 3→regenerator cold exit, 4→turbine inlet, 5→turbine exit, 6→regenerator
+    hot exit.
+
+    ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, T₂, h₃, h₄, h₅s, h₅, T₅, h₆
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 5068.923431929016
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RV-AR-A-002
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle uses air with variable specific heats (temperature-dependent properties).
+    Compressor inlet: 300.0 K, 99.0 kPa. Pressure ratio: r_p = 9.0. Turbine inlet temperature (state 4): 1555.0
+    K. η_comp = 78.0%, η_turb = 85.0%. Regenerator effectiveness: ε = 74.0%. ṁ = 180.4 kg/s.
+
+
+    States: 1→compressor inlet, 2→compressor exit, 3→regenerator cold exit, 4→turbine inlet, 5→turbine exit, 6→regenerator
+    hot exit.
+
+    ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, T₂, h₃, h₄, h₅s, h₅, T₅, h₆
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 55917.69999441902
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RV-AR-B-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air using variable specific heats (temperature-dependent properties).
+    T₁ = 298.0 K, P₁ = 105.0 kPa, r_p = 10.0, T₄ = 1397.0 K. η_comp = 81.0%, η_turb = 90.0%, ε = 71.0%. ṁ = 24.4
+    kg/s. Heat source: 1694.8 K, heat sink: 303.5 K. States: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in,
+    5-turb out, 6-regen hot out. ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine all state enthalpies, temperatures, and entropies. Calculate component works, heat transfers, thermal
+    efficiency, net power, and entropy generation in each component (compressor, regenerator, combustion chamber,
+    turbine, heat rejection) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.9434641143573654
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-BRY-RV-AR-C-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air using variable specific heats (temperature-dependent properties).
+    T₁ = 291.0 K, P₁ = 96.0 kPa, r_p = 6.0, T₄ = 1463.0 K. η_comp = 87.0%, η_turb = 82.0%, ε = 79.0%. ṁ = 47.3 kg/s.
+    Heat source: 1664.2 K, heat sink: 301.6 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa. States: 1-comp in, 2-comp
+    out, 3-regen cold out, 4-turb in, 5-turb out, 6-regen hot out. ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine all state enthalpies, temperatures, entropies, and flow exergies. Calculate component works, heat
+    transfers, thermal efficiency, net power. Find entropy generation and exergy destruction in each component,
+    total exergy destruction, and second-law efficiency (η_II).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.536893105578404
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-A-001
+  tier: tq_cycle
+  question: 'A combined cycle gas turbine (CCGT) power plant consists of a gas turbine topping cycle and a steam
+    turbine bottoming cycle, coupled through a heat recovery steam generator (HRSG).
+
+
+    GAS SIDE (Air, variable specific heats):
+
+    - Air enters the compressor at 302.0 K and 103.0 kPa
+
+    - Pressure ratio: r_p = 15.0
+
+    - Turbine inlet temperature: 1376.0 K
+
+    - Compressor isentropic efficiency: 85.0%
+
+    - Gas turbine isentropic efficiency: 89.0%
+
+    - Exhaust stack temperature: 142.0°C
+
+    - Air mass flow rate: 184.8 kg/s
+
+
+    STEAM SIDE (Water):
+
+    - Condenser pressure: 10.0 kPa
+
+    - Steam pressure: 7.8 MPa
+
+    - Steam turbine inlet superheat: 45.0°C above saturation
+
+    - Pump isentropic efficiency: 89.0%
+
+    - Steam turbine isentropic efficiency: 88.0%
+
+
+    State numbering: 1-5 (gas side), 6-9 (steam side).
+
+    HRSG energy balance: ṁ_air × (h₄ - h₅) = ṁ_steam × (h₈ - h₇).
+
+    Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies (h₁ through h₉), isentropic references (h₂s, h₄s, h₇s, h₉s), actual temperatures
+    (T₂, T₄), steam mass flow rate (ṁ_steam), component works, heat input, combined net power (W_net_combined),
+    and combined thermal efficiency (η_combined).
+
+
+    Report only η_combined.'
+  answer:
+    value: 0.5215024124875187
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-A-001 (CoolProp 7.2.0), target 'eta_combined'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-A-002
+  tier: tq_cycle
+  question: 'A combined cycle gas turbine (CCGT) power plant consists of a gas turbine topping cycle and a steam
+    turbine bottoming cycle, coupled through a heat recovery steam generator (HRSG).
+
+
+    GAS SIDE (Air, variable specific heats):
+
+    - Air enters the compressor at 295.0 K and 103.0 kPa
+
+    - Pressure ratio: r_p = 12.0
+
+    - Turbine inlet temperature: 1284.0 K
+
+    - Compressor isentropic efficiency: 83.0%
+
+    - Gas turbine isentropic efficiency: 88.0%
+
+    - Exhaust stack temperature: 147.0°C
+
+    - Air mass flow rate: 86.2 kg/s
+
+
+    STEAM SIDE (Water):
+
+    - Condenser pressure: 20.0 kPa
+
+    - Steam pressure: 5.6 MPa
+
+    - Steam turbine inlet superheat: 97.0°C above saturation
+
+    - Pump isentropic efficiency: 90.0%
+
+    - Steam turbine isentropic efficiency: 89.0%
+
+
+    State numbering: 1-5 (gas side), 6-9 (steam side).
+
+    HRSG energy balance: ṁ_air × (h₄ - h₅) = ṁ_steam × (h₈ - h₇).
+
+    Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies (h₁ through h₉), isentropic references (h₂s, h₄s, h₇s, h₉s), actual temperatures
+    (T₂, T₄), steam mass flow rate (ṁ_steam), component works, heat input, combined net power (W_net_combined),
+    and combined thermal efficiency (η_combined).
+
+
+    Report only η_combined.'
+  answer:
+    value: 0.4767020794282438
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-A-002 (CoolProp 7.2.0), target 'eta_combined'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-A-003
+  tier: tq_cycle
+  question: 'A combined cycle gas turbine (CCGT) power plant consists of a gas turbine topping cycle and a steam
+    turbine bottoming cycle, coupled through a heat recovery steam generator (HRSG).
+
+
+    GAS SIDE (Air, variable specific heats):
+
+    - Air enters the compressor at 299.0 K and 102.0 kPa
+
+    - Pressure ratio: r_p = 18.0
+
+    - Turbine inlet temperature: 1457.0 K
+
+    - Compressor isentropic efficiency: 82.0%
+
+    - Gas turbine isentropic efficiency: 85.0%
+
+    - Exhaust stack temperature: 129.0°C
+
+    - Air mass flow rate: 56.0 kg/s
+
+
+    STEAM SIDE (Water):
+
+    - Condenser pressure: 28.0 kPa
+
+    - Steam pressure: 10.9 MPa
+
+    - Steam turbine inlet superheat: 34.0°C above saturation
+
+    - Pump isentropic efficiency: 83.0%
+
+    - Steam turbine isentropic efficiency: 84.0%
+
+
+    State numbering: 1-5 (gas side), 6-9 (steam side).
+
+    HRSG energy balance: ṁ_air × (h₄ - h₅) = ṁ_steam × (h₈ - h₇).
+
+    Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies (h₁ through h₉), isentropic references (h₂s, h₄s, h₇s, h₉s), actual temperatures
+    (T₂, T₄), steam mass flow rate (ṁ_steam), component works, heat input, combined net power (W_net_combined),
+    and combined thermal efficiency (η_combined).
+
+
+    Report only η_combined.'
+  answer:
+    value: 0.48846152210506827
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-A-003 (CoolProp 7.2.0), target 'eta_combined'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-A-004
+  tier: tq_cycle
+  question: 'A combined cycle gas turbine (CCGT) power plant consists of a gas turbine topping cycle and a steam
+    turbine bottoming cycle, coupled through a heat recovery steam generator (HRSG).
+
+
+    GAS SIDE (Air, variable specific heats):
+
+    - Air enters the compressor at 302.0 K and 97.0 kPa
+
+    - Pressure ratio: r_p = 18.0
+
+    - Turbine inlet temperature: 1457.0 K
+
+    - Compressor isentropic efficiency: 83.0%
+
+    - Gas turbine isentropic efficiency: 87.0%
+
+    - Exhaust stack temperature: 105.0°C
+
+    - Air mass flow rate: 101.3 kg/s
+
+
+    STEAM SIDE (Water):
+
+    - Condenser pressure: 16.0 kPa
+
+    - Steam pressure: 4.3 MPa
+
+    - Steam turbine inlet superheat: 36.0°C above saturation
+
+    - Pump isentropic efficiency: 87.0%
+
+    - Steam turbine isentropic efficiency: 86.0%
+
+
+    State numbering: 1-5 (gas side), 6-9 (steam side).
+
+    HRSG energy balance: ṁ_air × (h₄ - h₅) = ṁ_steam × (h₈ - h₇).
+
+    Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies (h₁ through h₉), isentropic references (h₂s, h₄s, h₇s, h₉s), actual temperatures
+    (T₂, T₄), steam mass flow rate (ṁ_steam), component works, heat input, combined net power (W_net_combined),
+    and combined thermal efficiency (η_combined).
+
+
+    Report only η_combined.'
+  answer:
+    value: 0.5076118159206071
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-A-004 (CoolProp 7.2.0), target 'eta_combined'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-B-001
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 297.0 K, P₁ = 104.0 kPa, r_p = 13.0, T₃ = 1204.0 K. η_comp = 82.0%, η_gas_turb = 89.0%. T_stack
+    = 125.0°C. ṁ_air = 143.4 kg/s.
+
+    STEAM SIDE: P_cond = 18.0 kPa, P_steam = 5.3 MPa, superheat = 48.0°C above T_sat. η_pump = 82.0%, η_steam_turb
+    = 84.0%.
+
+    Heat source: 1317.6 K, heat sink: 306.4 K.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies and entropies for both cycles. Calculate component works, heat transfers, combined
+    efficiency. Find entropy generation in each component (compressor, combustion chamber, gas turbine, HRSG, pump,
+    steam turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.554255325507604
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-B-002
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 295.0 K, P₁ = 102.0 kPa, r_p = 16.0, T₃ = 1403.0 K. η_comp = 85.0%, η_gas_turb = 86.0%. T_stack
+    = 119.0°C. ṁ_air = 191.8 kg/s.
+
+    STEAM SIDE: P_cond = 23.0 kPa, P_steam = 7.3 MPa, superheat = 86.0°C above T_sat. η_pump = 85.0%, η_steam_turb
+    = 89.0%.
+
+    Heat source: 1538.0 K, heat sink: 309.0 K.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies and entropies for both cycles. Calculate component works, heat transfers, combined
+    efficiency. Find entropy generation in each component (compressor, combustion chamber, gas turbine, HRSG, pump,
+    steam turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.7251816645875891
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-B-003
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 297.0 K, P₁ = 105.0 kPa, r_p = 12.0, T₃ = 1392.0 K. η_comp = 82.0%, η_gas_turb = 90.0%. T_stack
+    = 110.0°C. ṁ_air = 153.1 kg/s.
+
+    STEAM SIDE: P_cond = 26.0 kPa, P_steam = 7.1 MPa, superheat = 97.0°C above T_sat. η_pump = 90.0%, η_steam_turb
+    = 82.0%.
+
+    Heat source: 1559.7 K, heat sink: 302.7 K.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies and entropies for both cycles. Calculate component works, heat transfers, combined
+    efficiency. Find entropy generation in each component (compressor, combustion chamber, gas turbine, HRSG, pump,
+    steam turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.7969017064679886
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-B-004
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 293.0 K, P₁ = 101.0 kPa, r_p = 14.0, T₃ = 1256.0 K. η_comp = 84.0%, η_gas_turb = 87.0%. T_stack
+    = 148.0°C. ṁ_air = 63.0 kg/s.
+
+    STEAM SIDE: P_cond = 13.0 kPa, P_steam = 11.6 MPa, superheat = 76.0°C above T_sat. η_pump = 82.0%, η_steam_turb
+    = 87.0%.
+
+    Heat source: 1529.8 K, heat sink: 300.3 K.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies and entropies for both cycles. Calculate component works, heat transfers, combined
+    efficiency. Find entropy generation in each component (compressor, combustion chamber, gas turbine, HRSG, pump,
+    steam turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.6375329507303147
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-B-004 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-C-001
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 297.0 K, P₁ = 101.0 kPa, r_p = 12.0, T₃ = 1220.0 K. η_comp = 85.0%, η_gas_turb = 87.0%. T_stack
+    = 144.0°C. ṁ_air = 60.3 kg/s.
+
+    STEAM SIDE: P_cond = 13.0 kPa, P_steam = 11.2 MPa, superheat = 43.0°C above T_sat. η_pump = 90.0%, η_steam_turb
+    = 82.0%.
+
+    Heat source: 1519.2 K, heat sink: 303.2 K. Dead state: T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies, entropies, and flow exergies for both cycles. Calculate component works, heat
+    transfers, combined efficiency. Find entropy generation and exergy destruction in each component, total exergy
+    destruction, and combined second-law efficiency (η_II).
+
+
+    Report only x_dest_total in kJ/kg.'
+  answer:
+    value: 193.70298687665525
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-C-001 (CoolProp 7.2.0), target 'x_dest_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-C-002
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 293.0 K, P₁ = 101.0 kPa, r_p = 17.0, T₃ = 1375.0 K. η_comp = 83.0%, η_gas_turb = 86.0%. T_stack
+    = 126.0°C. ṁ_air = 170.1 kg/s.
+
+    STEAM SIDE: P_cond = 29.0 kPa, P_steam = 6.0 MPa, superheat = 71.0°C above T_sat. η_pump = 84.0%, η_steam_turb
+    = 85.0%.
+
+    Heat source: 1500.6 K, heat sink: 300.5 K. Dead state: T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies, entropies, and flow exergies for both cycles. Calculate component works, heat
+    transfers, combined efficiency. Find entropy generation and exergy destruction in each component, total exergy
+    destruction, and combined second-law efficiency (η_II).
+
+
+    Report only x_dest_total in kJ/kg.'
+  answer:
+    value: 225.19453011386864
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-C-002 (CoolProp 7.2.0), target 'x_dest_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-C-003
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 309.0 K, P₁ = 101.0 kPa, r_p = 17.0, T₃ = 1329.0 K. η_comp = 86.0%, η_gas_turb = 85.0%. T_stack
+    = 125.0°C. ṁ_air = 53.2 kg/s.
+
+    STEAM SIDE: P_cond = 22.0 kPa, P_steam = 4.9 MPa, superheat = 85.0°C above T_sat. η_pump = 83.0%, η_steam_turb
+    = 83.0%.
+
+    Heat source: 1498.5 K, heat sink: 317.5 K. Dead state: T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies, entropies, and flow exergies for both cycles. Calculate component works, heat
+    transfers, combined efficiency. Find entropy generation and exergy destruction in each component, total exergy
+    destruction, and combined second-law efficiency (η_II).
+
+
+    Report only x_dest_total in kJ/kg.'
+  answer:
+    value: 196.06692873100442
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-C-003 (CoolProp 7.2.0), target 'x_dest_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+- id: TQ-T3-CCGT-MX-C-004
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 305.0 K, P₁ = 103.0 kPa, r_p = 15.0, T₃ = 1272.0 K. η_comp = 84.0%, η_gas_turb = 88.0%. T_stack
+    = 118.0°C. ṁ_air = 60.8 kg/s.
+
+    STEAM SIDE: P_cond = 11.0 kPa, P_steam = 6.9 MPa, superheat = 66.0°C above T_sat. η_pump = 88.0%, η_steam_turb
+    = 88.0%.
+
+    Heat source: 1486.6 K, heat sink: 319.0 K. Dead state: T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies, entropies, and flow exergies for both cycles. Calculate component works, heat
+    transfers, combined efficiency. Find entropy generation and exergy destruction in each component, total exergy
+    destruction, and combined second-law efficiency (η_II).
+
+
+    Report only x_dest_total in kJ/kg.'
+  answer:
+    value: 162.75055095310523
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-C-004 (CoolProp 7.2.0), target 'x_dest_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02

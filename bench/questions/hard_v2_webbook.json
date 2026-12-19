@@ -1,0 +1,110 @@
+{
+  "V-O01": {
+    "ok": true,
+    "nist_value": 349.6281,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 349.6281 at 306.5 K, 7.65 MPa -> 349.628 (CoolProp 349.628, diff 0.000%)"
+  },
+  "V-O02": {
+    "ok": true,
+    "nist_value": 93.62463,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Cp (J/g*K) = 93.62463 at 650 K, 23.0 MPa -> 93.6246 (CoolProp 93.6246, diff 0.000%)"
+  },
+  "V-O03": {
+    "ok": true,
+    "nist_value": 732.743,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 732.743 at 95 K, 3.7 MPa -> 732.743 (CoolProp 732.743, diff 0.000%)"
+  },
+  "V-O04": {
+    "ok": true,
+    "nist_value": 64.61303,
+    "rel_diff": 0.010354,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Viscosity (uPa*s) = 64.61303 at 340 K, 4.1 MPa -> 64.613 (CoolProp 65.289, diff 1.035%)"
+  },
+  "V-O05": {
+    "ok": true,
+    "nist_value": 189.3781,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Sound Spd. (m/s) = 189.3781 at 155 K, 5.2 MPa -> 189.378 (CoolProp 189.378, diff 0.000%)"
+  },
+  "V-O06": {
+    "ok": true,
+    "nist_value": 0.591217,
+    "rel_diff": 5e-06,
+    "note": "NIST WebBook fluid tables, 2026-11-16: rho 95.63155 kg/m^3 at 215 K, 6.3 MPa -> Z -> 0.591217 (CoolProp 0.591214, diff 0.000%)"
+  },
+  "V-O07": {
+    "ok": true,
+    "nist_value": 0.56321,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Therm. Cond. (W/m*K) = 0.56321 at 573.15 K, 15.0 MPa -> 0.56321 (CoolProp 0.56321, diff 0.000%)"
+  },
+  "V-O08": {
+    "ok": true,
+    "nist_value": 856.7298,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 856.7298 at 365 K, 3.9 MPa -> 856.73 (CoolProp 856.729, diff 0.000%)"
+  },
+  "V-O09": {
+    "ok": true,
+    "nist_value": 151.8265,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 151.8265 at 310 K, 5.2 MPa -> 151.827 (CoolProp 151.827, diff 0.000%)"
+  },
+  "V-O10": {
+    "ok": true,
+    "nist_value": 408.1933,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 408.1933 at 410 K, 4.5 MPa -> 408.193 (CoolProp 408.193, diff 0.000%)"
+  },
+  "V-C01": {
+    "ok": true,
+    "nist_value": 4.029451,
+    "rel_diff": 1.2e-05,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h1 392.6647, h3 256.4092, h2s 426.480 kJ/kg (P_cond 1.016592 MPa) -> COP -> 4.02945 (CoolProp 4.0295, diff 0.001%)"
+  },
+  "V-C02": {
+    "ok": true,
+    "nist_value": 329.869196,
+    "rel_diff": 1e-06,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h2 = 437.751 kJ/kg on the 1.016592 MPa isobar -> T -> 329.869 (CoolProp 329.869, diff 0.000%)"
+  },
+  "V-C03": {
+    "ok": true,
+    "nist_value": 254.804043,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h(300 K, 10 MPa) 815.1021 kJ/kg on the 0.1 MPa isobar -> 254.804 (CoolProp 254.804, diff 0.000%)"
+  },
+  "V-C04": {
+    "ok": true,
+    "nist_value": 1092.626616,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h_in 3375.127, s_in 6.59947; at 10 kPa x_s 0.7934, h_s 2089.68 kJ/kg -> 1092.63 (CoolProp 1092.63, diff 0.000%)"
+  },
+  "V-C05": {
+    "ok": true,
+    "nist_value": 0.119092,
+    "rel_diff": 3e-06,
+    "note": "NIST WebBook fluid tables, 2026-11-16: \u0394h water 251.048; h_fg(0.5 MPa) 2108.02 kJ/kg -> 0.119092 (CoolProp 0.119092, diff 0.000%)"
+  },
+  "V-C06": {
+    "ok": true,
+    "nist_value": 24.202226,
+    "rel_diff": 3e-06,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h1 300.2728, s1 1.326238; h(25 MPa, s1) 324.475 kJ/kg -> 24.2022 (CoolProp 24.2023, diff 0.000%)"
+  },
+  "V-C07": {
+    "ok": true,
+    "nist_value": 433.2117,
+    "rel_diff": 1e-06,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h(300 K, 1 atm) 311.1934; h_f(1 atm) -122.0183 kJ/kg -> 433.212 (CoolProp 433.212, diff 0.000%)"
+  },
+  "V-C08": {
+    "ok": true,
+    "nist_value": 1352.339,
+    "rel_diff": 0.0,
+    "note": "NIST WebBook fluid tables, 2026-11-16: h(400 K, 1.5 MPa) 1882.136; h_f(1.5 MPa) 529.797 kJ/kg -> 1352.34 (CoolProp 1352.34, diff 0.000%)"
+  }
+}

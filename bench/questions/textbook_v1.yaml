@@ -1,0 +1,304 @@
+version: 1
+generated_by: bench/questions/build_textbook.py
+questions:
+- id: TB-01
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation pressure of water at
+    37 °C?
+  question_plain: What is the saturation pressure of water at 37 °C?
+  answer:
+    value: 6.33136
+    units: kPa
+  tol_rel: 0.0116
+  exact_iapws95: 6.282292
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 6.33136; exact IAPWS-95 6.28229
+- id: TB-02
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of saturated water vapor
+    at 37 °C?
+  question_plain: What is the enthalpy of saturated water vapor at 37 °C?
+  answer:
+    value: 2568.1
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2568.138438
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2568.1; exact IAPWS-95 2568.14
+- id: TB-03
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the entropy of saturated liquid water
+    at 143 °C?
+  question_plain: What is the entropy of saturated liquid water at 143 °C?
+  answer:
+    value: 1.76998
+    units: kJ/(kg*K)
+  tol_rel: 0.005
+  exact_iapws95: 1.770195
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1.76998; exact IAPWS-95 1.7702
+- id: TB-04
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation temperature of water
+    at 175 kPa?
+  question_plain: What is the saturation temperature of water at 175 kPa?
+  answer:
+    value: 115.78
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 116.039903
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 115.78; exact IAPWS-95 116.04
+- id: TB-05
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of vaporization of water
+    at 350 kPa?
+  question_plain: What is the enthalpy of vaporization of water at 350 kPa?
+  answer:
+    value: 2148.45
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2147.697465
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2148.45; exact IAPWS-95 2147.7
+- id: TB-06
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of saturated water
+    vapor at 82 °C?
+  question_plain: What is the specific volume of saturated water vapor at 82 °C?
+  answer:
+    value: 3.17344
+    units: m^3/kg
+  tol_rel: 0.0073
+  exact_iapws95: 3.158082
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 3.17344; exact IAPWS-95 3.15808
+- id: TB-07
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of saturated liquid water
+    at 4500 kPa?
+  question_plain: What is the enthalpy of saturated liquid water at 4500 kPa?
+  answer:
+    value: 1121.065
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 1122.24811
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1121.07; exact IAPWS-95 1122.25
+- id: TB-08
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), a wet steam mixture at 250 kPa has an entropy
+    of 6.2 kJ/(kg·K). What is its quality?
+  question_plain: A wet steam mixture at 250 kPa has an entropy of 6.2 kJ/(kg·K). What is its quality?
+  answer:
+    value: 0.842579
+    units: dimensionless
+  tol_abs: 0.01
+  exact_iapws95: 0.84345
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.842579; exact IAPWS-95 0.84345
+- id: TB-09
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of a wet steam mixture
+    at 123 °C with quality 0.85?
+  question_plain: What is the enthalpy of a wet steam mixture at 123 °C with quality 0.85?
+  answer:
+    value: 2381.124
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2381.197557
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2381.12; exact IAPWS-95 2381.2
+- id: TB-10
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of superheated steam at
+    0.5 MPa and 275 °C?
+  question_plain: What is the enthalpy of superheated steam at 0.5 MPa and 275 °C?
+  answer:
+    value: 3012.8
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 3012.864248
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 3012.8; exact IAPWS-95 3012.86
+- id: TB-11
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of superheated
+    steam at 1.0 MPa and 320 °C?
+  question_plain: What is the specific volume of superheated steam at 1.0 MPa and 320 °C?
+  answer:
+    value: 0.267794
+    units: m^3/kg
+  tol_rel: 0.005
+  exact_iapws95: 0.267859
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.267794; exact IAPWS-95 0.267859
+- id: TB-12
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the entropy of superheated steam at
+    3.0 MPa and 375 °C?
+  question_plain: What is the entropy of superheated steam at 3.0 MPa and 375 °C?
+  answer:
+    value: 6.8608
+    units: kJ/(kg*K)
+  tol_rel: 0.0053
+  exact_iapws95: 6.836633
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 6.8608; exact IAPWS-95 6.83663
+- id: TB-13
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of superheated steam at
+    1.4 MPa and 260 °C?
+  question_plain: What is the enthalpy of superheated steam at 1.4 MPa and 260 °C?
+  answer:
+    value: 2949.84
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2951.020792
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2949.84; exact IAPWS-95 2951.02
+- id: TB-14
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), superheated steam at 2.0 MPa has an enthalpy
+    of 3100 kJ/kg. What is its temperature?
+  question_plain: Superheated steam at 2.0 MPa has an enthalpy of 3100 kJ/kg. What is its temperature?
+  answer:
+    value: 333.39207
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 333.207213
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 333.392; exact IAPWS-95 333.207
+- id: TB-15
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), superheated steam at 0.5 MPa has an entropy
+    of 7.4 kJ/(kg·K). What is its temperature?
+  question_plain: Superheated steam at 0.5 MPa has an entropy of 7.4 kJ/(kg·K). What is its temperature?
+  answer:
+    value: 283.756614
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 283.222207
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 283.757; exact IAPWS-95 283.222
+- id: TB-16
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of superheated
+    steam at 0.2 MPa and 165 °C?
+  question_plain: What is the specific volume of superheated steam at 0.2 MPa and 165 °C?
+  answer:
+    value: 0.996052
+    units: m^3/kg
+  tol_rel: 0.005
+  exact_iapws95: 0.996402
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.996052; exact IAPWS-95 0.996402
+- id: TB-17
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), steam at 4 MPa and 450 °C expands isentropically
+    to 0.2 MPa. What is the enthalpy at the exit?
+  question_plain: Steam at 4 MPa and 450 °C expands isentropically to 0.2 MPa. What is the enthalpy at the exit?
+  answer:
+    value: 2629.456088
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2632.167219
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2629.46; exact IAPWS-95 2632.17
+- id: TB-18
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), saturated liquid water at 1500 kPa is throttled
+    to 150 kPa. What is the quality after the valve?
+  question_plain: Saturated liquid water at 1500 kPa is throttled to 150 kPa. What is the quality after the valve?
+  answer:
+    value: 0.169555
+    units: dimensionless
+  tol_abs: 0.01
+  exact_iapws95: 0.169557
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.169555; exact IAPWS-95 0.169557
+- id: TB-19
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), steam enters a turbine at 6 MPa and 525 °C
+    and leaves at 10 kPa; the isentropic efficiency is 85%. What is the specific work output?
+  question_plain: Steam enters a turbine at 6 MPa and 525 °C and leaves at 10 kPa; the isentropic efficiency is
+    85%. What is the specific work output?
+  answer:
+    value: 1087.235074
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 1086.561374
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1087.24; exact IAPWS-95 1086.56
+- id: TB-20
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation temperature of water
+    at 2500 kPa?
+  question_plain: What is the saturation temperature of water at 2500 kPa?
+  answer:
+    value: 223.115
+    units: degC
+  tol_rel: 0.0056
+  exact_iapws95: 223.95012
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 223.115; exact IAPWS-95 223.95

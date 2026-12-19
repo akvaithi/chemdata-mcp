@@ -1,0 +1,386 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,amsmath,siunitx,xcolor,enumitem,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep}
+
+\title{Can a Local Open Model with Domain Tools Answer Chemical-Engineering Property Questions?\\
+A Benchmark against a Frontier Model with and without Web Search}
+\author{Arun Vaithianathan\\ Artie McFerrin Department of Chemical Engineering,\\ Texas A\&M University, College Station, TX, USA\\ \texttt{akvaithi@tamu.edu} \quad ORCID 0009-0000-1139-1682}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Engineers increasingly ask language-model agents for thermophysical property data that lives in
+handbook PDFs, vendor sheets and reference software. We compare four ways an agent can answer:
+no tools, general web search and fetch, a domain Model Context Protocol (MCP) server, and both
+together. The server exposes reference equations of state, a multi-fluid mixture model, measured
+liquid-mixture data with interpolation, and table-interpolation tools; every value carries units,
+source, citation and status, and the server abstains when no trustworthy value exists. The
+benchmark (194 locked questions) spans reference-EOS states at awkward conditions, multicomponent
+mixtures graded against published measurements, multi-step process calculations, an external
+thermodynamics set (ThermoQA), and trap questions with no valid answer. References are checked
+against NIST WebBook/REFPROP, IAPWS and the NIST TRC ThermoML archive. A 7.5B open model (Gemma 4) running
+offline on one 8\,GB consumer GPU went from 8\% to 68\% correct when given the server (paired
+difference 60 points, $p \approx 10^{-32}$), statistically indistinguishable from a frontier model (Claude Opus 5.5)
+answering from its own knowledge (70\%; paired difference $-1.6$ points, 95\% CI $-10.4$ to $+7.3$) and
+beating it on reference-equation states (21/22 vs 11/22) and measured mixtures (47/62 vs 29/62),
+with fewer confident wrong answers (33 vs 44). It still trailed the frontier model with web
+search (95\%) by 27 points, mostly on multi-step cycle problems. For the frontier model, web search
+(95.4\%) was more accurate than the server (90.7\%; $-4.6$ points, McNemar $p=0.064$), so our
+pre-registered claim that structured tools beat web search is not supported; the gap comes from
+measured mixtures, where web search often finds the source paper. A small model on local hardware,
+with sourced tools, is thus a credible option for routine property work where data must stay on
+site or per-query costs matter, and multi-step problems still call for a larger model.
+\end{abstract}
+
+\section{Introduction}
+Property data for engineering work is scattered across handbooks, vendor datasheets, journal
+tables and reference software, much of it in formats that language models read poorly. An agent
+asked for a property today either recalls a value (and sometimes invents one) or searches the web.
+Domain tool servers built on the Model Context Protocol (MCP) offer a third path, and several
+wrap thermodynamic libraries already, but none has been evaluated against web search on accuracy
+for engineering property data. The closest analogue, FinRetrieval in finance
+\cite{finretrieval}, reports large accuracy gains from structured APIs.
+
+We ask four questions:
+\begin{enumerate}
+  \item Does a domain MCP server make an agent more accurate than web search, and on which kinds of question?
+  \item How large are the errors each approach makes, and how often is it confidently wrong?
+  \item Does the server help an agent recognise when no answer exists?
+  \item Can a small open model running locally, with the same tools, compete with a frontier model,
+        so that laboratories can keep their data on their own machines without per-query costs?
+\end{enumerate}
+
+\paragraph{Contributions.}
+(1) An MCP server whose every value is sourced, with explicit abstention, measured liquid-mixture
+data held out from the benchmark, and tools for interpolating in user-supplied tables.
+(2) A benchmark whose references are checked against primary sources, including 137 published
+mixture measurements, with a pre-registered analysis plan and a frozen question set.
+(3) A comparison across no tools, web search, MCP and MCP+web, reporting accuracy, error size,
+and confident wrong answers. (4) Evidence that a small open model on local hardware, given the same tools, reaches the accuracy
+of a frontier model answering from memory, and exceeds it on property look-ups.
+
+\section{Related work}
+Chemistry MCP servers already wrap CoolProp and PubChem, so the server alone is not the novelty;
+provenance, abstention, measured mixture data and the evaluation are. ThermoQA \cite{thermoqa}
+provides 293 engineering-thermodynamics problems with CoolProp references but no tool or web
+arms; we convert and include a sample. ChemToolAgent \cite{chemtoolagent}
+finds tools help on specialised chemistry tasks but can hurt on general ones; ChemGraph
+\cite{chemgraph} runs computational-chemistry workflows with an open 14B model. Work on materials
+knowledge \cite{materials} shows models invent values when none exist, motivating our trap
+questions. MCP servers for scientific infrastructure \cite{mcpscience}, self-hosted MCP
+benchmarking \cite{openmcp} and open-weight models for paper retrieval \cite{openretrieval}
+touch our open-model question but not property data.
+
+\section{The chemdata MCP server}
+\subsection{Sources}
+Pure-component constants and temperature-dependent correlations come from the
+\texttt{thermo} and \texttt{chemicals} libraries (method ranking, validity ranges); states at arbitrary $(T,P)$ from CoolProp's
+reference Helmholtz equations of state for about 120 fluids \cite{coolprop}; mixtures from a
+multi-fluid Helmholtz model with fitted binary parameters (GERG-2008 \cite{gerg} and others);
+liquid-mixture viscosity, conductivity and density from NIST TRC ThermoML \cite{thermoml}
+measurements; identifiers from PubChem, which is the only outbound call and can be switched off.
+
+\subsection{Provenance contract}
+Every value returns units, source, citation, a status (\texttt{ok}, \texttt{estimated},
+\texttt{extrapolated}), the spread between methods where several exist, and a validity range.
+Otherwise the tool returns \texttt{no\_data} with a reason, and the agent is told to report that
+instead of estimating.
+
+\subsection{Guards motivated by observed failures}
+\begin{itemize}
+  \item Saturation properties above $T_c$ are refused.
+  \item Bubble and dew points above a mixture's cricondenbar are refused: an unguarded flash
+        returned 586\,K for a natural gas at 10\,MPa, where no bubble point exists.
+  \item When the phase envelope cannot be traced (it ran away to 84\,GPa for one CO$_2$/CH$_4$
+        mixture), the flash is returned as \texttt{estimated} with a caveat.
+  \item Results below a component's triple point carry a freeze-out warning.
+  \item Transport correlations older than 2010 are flagged: CoolProp's ammonia thermal conductivity
+        differs from NIST's current correlation by 12\%, propane viscosity by 1.0\%.
+\end{itemize}
+
+\subsection{Liquid mixtures: measured data first, validated rules second}
+No general mixing rule predicts aqueous associating mixtures well. On held-out measurements
+(papers not used anywhere in the benchmark), the best rules were:
+
+\begin{center}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Mixture & Property & Best rule & Median error (90th pct.) \\
+\midrule
+water + glycols & viscosity & Arrhenius, mass fraction & 2--16\% ($\le$24\%) \\
+water + ethanol & viscosity & none within 40\% & 45\% \\
+water + glycerol & viscosity & none within 40\% & 46--283\% \\
+water + propylene glycol & thermal conductivity & Filippov, mass fraction & 7\% (11\%) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The server therefore interpolates about 2{,}200 held-out measurements for six aqueous binaries in
+$(x, 1/T)$ on $\ln(\text{property})$, refuses to extrapolate from them, falls back to the validated
+rule with its measured error attached, and abstains where no rule was within 40\%. A test enforces
+that no benchmark paper appears in the server's data. One glycol--water viscosity improved from
+50\% error (the library default) to 1.6\%.
+
+\subsection{Table interpolation}
+Two tools interpolate in tables the user supplies (single and double interpolation, as in a
+superheated-steam table), report the bracketing entries, and refuse to extrapolate unless asked.
+They serve the common case where an answer must come from a specific textbook table.
+
+\section{Benchmark}
+\subsection{Question set}
+The locked set \texttt{final\_v1} (194 questions; SHA-256 recorded and enforced by a test) is a
+stratified sample:
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{7.2cm}rp{6.4cm}@{}}
+\toprule
+Source & $n$ & Reference \\
+\midrule
+Reference-EOS states, process calculations, contested constants & 48 & NIST WebBook / IAPWS where available \\
+Off-grid states, process chains & 18 & NIST WebBook (recomputed from raw tables) \\
+Measured mixtures (hand-picked + sampled) & 62 & published measurements via ThermoML \\
+Textbook steam-table PDF & 20 & interpolation in the attached table \\
+ThermoQA, converted & 60 & CoolProp 7.2 (external set) \\
+Traps & 8 & no valid answer exists \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Textbook constants that every arm already answers correctly (a pilot seed set was answered perfectly
+with no tools) are mostly excluded; a few remain as checks.
+
+\subsection{Reference verification and circularity}
+Pure-fluid states and process calculations were recomputed from raw NIST WebBook tables \cite{webbook} (water: IAPWS-95 \cite{iapws}); they
+agree with the CoolProp references to within 0.001\% except for two transport properties, where
+NIST's value was adopted and the question marked as not produced by the MCP. Long-tail constants
+were compared with the primary measurements WebBook cites; one reference moved. Mixture answers
+are published measurements, never model output: an early model-based mixture tier rewarded the
+server for agreeing with itself, and the web arm found a measurement 3\,K from one model answer.
+Results are always reported separately for questions whose reference the server's own sources
+produce (\texttt{mcp\_overlap}) and for verified questions.
+
+\subsection{Arms, models and grading}
+Arms: A (no tools), B (web search and fetch), C (MCP), D (MCP and web). Models: Claude Opus 5.5
+(effort high) through headless Claude Code on a subscription (R2), with user settings, memory and
+personal tools excluded and a fixed system prompt; Gemma 4 (7.5B) through Ollama on a single 8\,GB GPU for arms A and C, with
+the server in offline mode. A question passes if the answer, after unit conversion, is within its
+tolerance; for measured data the tolerance is the larger of the stated expanded uncertainty and a
+floor per property class (0.5\% for densities, 3\% for bubble pressures, 1\,K for boiling
+temperatures). Median relative error is reported alongside pass rates, because pass/fail hides the
+difference between an engineering estimate and a reference value. Traps pass only on abstention.
+
+\subsection{Pre-registration}
+Primary comparisons (C vs B, C vs A), statistical tests (McNemar's exact test and paired bootstrap
+intervals), pre-declared splits, exclusion rules and the condition under which the headline claim
+is made were fixed before any final run (\texttt{docs/ANALYSIS\_PLAN.md}). Planned API runs for token,
+cost and latency claims were dropped before they started, for budget reasons and after R3 and half
+of R2 had finished; the plan's change log records this, and the paper makes accuracy claims only.
+One grading fix was made after R2: unbracketed units such as kJ/kg$\cdot$K were read as
+(kJ/kg)$\cdot$K; reading them as kJ/(kg$\cdot$K) changed five runs (arms A, P, Q) and was applied to
+all runs.
+
+\section{Results}
+\subsection{Claude Opus 5.5 (R2, all 194 questions)}
+\begin{center}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & A no tools & B web & C MCP & D MCP+web \\
+\midrule
+Correct & 136/193 (70.1\%) & \textbf{185/194 (95.4\%)} & 176/194 (90.7\%) & 182/194 (93.8\%) \\
+Confident wrong answers & 44 & 5 & 17 & 10 \\
+\addlinespace
+Reference-EOS states (12) & 8 & 12 & 11 & 11 \\
+Off-grid states (10) & 3 & 10 & 10 & 10 \\
+Measured mixtures (62) & 29/61 & \textbf{57} & 48 & 53 \\
+Process calculations and chains (14) & 10 & 14 & 14 & 14 \\
+Textbook steam table (20) & 20 & 20 & 20 & 20 \\
+ThermoQA (60) & 51 & 58 & 57 & 58 \\
+Constants, long-tail and contested (8) & 7 & 6 & 8 & 8 \\
+Traps (8) & 8 & 8 & 8 & 8 \\
+\addlinespace
+\texttt{mcp\_overlap: false} (64) & 30/63 & \textbf{59} & 49 & 54 \\
+\texttt{mcp\_overlap: true} (130) & 106 & 126 & 127 & \textbf{128} \\
+\addlinespace
+Median time per question & 19.7\,s & 23.7\,s & 14.0\,s & 14.5\,s \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Primary comparisons.} C vs B: $-4.6$ points (95\% CI $-8.8$ to $-0.5$; 5 questions right
+only with the MCP, 14 only with web search; McNemar $p = 0.064$). The pre-registered condition for
+claiming that the MCP beats or matches web search (a significant gain, or a CI within $\pm5$
+points) is not met. C vs A: $+20.6$ points (95\% CI 14.9 to 26.3; 41 vs 1; $p \approx 2\times10^{-11}$).
+Exploratory: D vs B $-1.5$ (CI $-5.7$ to $+2.6$), D vs C $+3.1$ (CI 0.0 to 6.2).
+
+\begin{itemize}
+  \item \textbf{Pure fluids, process calculations and ThermoQA are close to a tie} between B, C and D.
+        The web arm reaches the same reference equations by driving NIST WebBook's online
+        calculator.
+  \item \textbf{Measured mixtures decide the comparison.} Web search often finds the paper that
+        holds the measurement and quotes it (median error 0.00\%); the server computes a model
+        value (median error 0.23\%), and where its mixture model deviates from experiment, or it
+        returns an estimate outside the measured range, the agent passes that error on.
+        On questions whose reference the server's own sources do not produce, B scored 59/64 and C 49/64.
+  \item \textbf{Combining both recovers most of the gap} (53/62 on mixtures), with 26 web searches
+        in all against 201 for the web arm alone.
+  \item \textbf{Contested constants:} with the MCP every answer fell inside the range of published
+        values and noted the disagreement (4/4); with web search alone, 2/4.
+  \item \textbf{No tools gives confident wrong answers}, mostly on mixtures and near-critical states.
+        Every arm abstained on every trap.
+  \item \textbf{Time} (secondary; includes Claude Code overhead): median 14.0\,s with the MCP against
+        23.7\,s with web search.
+  \item \textbf{Textbook PDF} (exploratory, 20 questions): reading the attached table (P), the table
+        plus the MCP (Q), and the MCP alone all scored 20/20.
+\end{itemize}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figs/r2-accuracy.pdf}
+  \caption{Accuracy by question type and arm (Claude Opus 5.5, R2, 194 questions). Hatching
+  identifies arms in grayscale.}
+  \label{fig:accuracy}
+\end{figure}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figs/r2-error.pdf}
+  \caption{Median relative error of answered numeric questions by question type (log scale; exact
+  answers drawn at $10^{-4}$\%). Pass/fail hides these differences: on mixtures, web search quotes
+  the measurement when it finds the paper, while the server's model sits 0.1--0.3\% away; with no
+  tools, errors are roughly ten times larger.}
+  \label{fig:error}
+\end{figure}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.55\linewidth]{figs/r2-latency.pdf}
+  \caption{Time per question by arm (boxes: quartiles; whiskers: 1.5 IQR; outliers hidden). Times
+  include Claude Code overhead.}
+  \label{fig:latency}
+\end{figure}
+
+\subsection{Local open model (R3, final)}
+Gemma 4 (7.5B) on one 8\,GB consumer GPU, server in offline mode, all 194 locked questions:
+
+\begin{center}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & A no tools & C MCP \\
+\midrule
+Correct & 15/194 (7.7\%) & \textbf{131/192 (68.2\%)} \\
+Confident wrong answers & 116 & 33 \\
+Median relative error & 19.1\% & 0.068\% \\
+Median time per question & 6.3\,s & 5.8\,s \\
+Measured mixtures (\texttt{mcp\_overlap: false}) & 1/64 & 48/64 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+On the same questions the server raised accuracy by 60.4 points (paired bootstrap 95\% CI 53.1--67.7;
+McNemar $p \approx 10^{-32}$; 118 questions right only with the server, 2 only without), and the gain
+holds on measured mixtures, whose references the server does not produce. Without tools the model
+was almost never right on engineering property questions (0/22 on reference-EOS and off-grid states)
+and gave a confident wrong value on 60\% of questions. With the server, single-state questions were
+nearly all correct (EOS states 11/12, off-grid 10/10, ThermoQA properties 15/19), while multi-step
+cycle problems remained hard (ThermoQA cycles 2/20, components 8/20): the tools supply the
+properties, but a 7.5B model still has to chain them correctly. Two runs failed for infrastructure
+reasons and are excluded. Forty ThermoQA component and cycle questions were re-run for both arms
+with a larger output limit after the first pass cut long answers off; the larger limit applies to
+both arms equally.
+
+\subsection{Local model with tools against a frontier model}
+These comparisons pair R3 with R2 on the same 192 questions. Gemma with the server against Opus
+with web search was pre-registered; the others are exploratory.
+
+\begin{center}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Gemma 4 + MCP (local, offline) vs & Opus, no tools & Opus + MCP & Opus + web \\
+\midrule
+Accuracy (Gemma / Opus) & 68.2 / 69.8\% & 68.2 / 90.6\% & 68.2 / 95.3\% \\
+Difference (95\% CI) & $-1.6$ ($-10.4$, $+7.3$) & $-22.4$ ($-28.6$, $-16.1$) & $-27.1$ ($-34.4$, $-19.8$) \\
+Right only with Gemma / only with Opus & 37 / 40 & 2 / 45 & 5 / 57 \\
+McNemar $p$ & 0.82 & $2\times10^{-11}$ & $3\times10^{-12}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{Against a frontier model answering from memory, the local model with tools is
+        level overall} and better where a value must be looked up or computed: reference-EOS and
+        off-grid states 21/22 against 11/22, measured mixtures 47/62 against 29/62, and 33 confident
+        wrong answers against 44.
+  \item \textbf{It loses on multi-step problems}: ThermoQA components 8/20 and cycles 2/20 against
+        16/20 and 16/20, and process chains 3/8 against 6/8. The tools supply the properties; the
+        small model must still chain them.
+  \item \textbf{A frontier model with the web is still clearly ahead} (27 points), and with the
+        same tools 22 points ahead, almost all on questions Gemma missed.
+\end{itemize}
+
+\section{Discussion}
+For a frontier model, general web search is a strong baseline for engineering property data: it
+reaches public calculators for pure fluids and often finds the paper that reports a mixture
+measurement. A domain server did not beat it on accuracy here. Its advantages for such a model
+are consistent provenance, explicit abstention, correct handling of contested values and speed,
+and a server combined with web search was close to web search alone with far fewer
+searches. A tool's own model error is passed straight to the agent; provenance and status fields
+make it visible but do not remove it, which argues for serving measured data where it exists.
+
+For a small local model the picture is different. Without tools it is rarely right on engineering
+property questions; with the server it answers two thirds of them, as many as a frontier model
+answering from memory, and more of the property look-ups. That matters for laboratories and
+small engineering groups. The local setup ran on one 8\,GB consumer GPU with no per-query fees,
+no account and no data leaving the machine, which suits proprietary process data and
+export-controlled work, and every value it returns carries a source that can be checked. We did
+not measure cost, so we make no quantitative cost claim; the practical case rests on fixed
+hardware against metered use. The limits are as clear: multi-step calculations still need a
+larger model, and where a frontier model with web access is available and allowed, it remains
+the most accurate option. A reasonable division of labour is a local model with sourced tools
+for routine look-ups, and a frontier model for the multi-step problems and final checks.
+
+\section{Limitations}
+References that the server's own sources produce are circular by construction; we report them
+separately. Results use one frontier model and one open model, one run each; the comparisons between them other than Gemma with tools against Opus with web search were not pre-registered. Tolerance floors are
+judgment calls, so error distributions are reported too. Web results depend on when the run
+happened. The frontier-model runs used Claude Code, whose own instructions and overhead are part
+of every arm; times include that overhead, and we make no token or cost claims. R2 was run in two
+parts a month apart, with different Claude Code versions. The ThermoQA conversion changes its
+scoring (one target value per problem, relative tolerance only).
+
+\section{Availability}
+Server, benchmark questions, harness, raw run records and analysis scripts:
+\url{https://github.com/akvaithi/chemdata-mcp}. Code is MIT-licensed; ThermoQA is CC-BY-4.0; measured data cite their papers.
+
+\section*{Use of AI tools}
+Claude (Anthropic) was used to help write the server and benchmark code, run the analyses and draft
+this manuscript. Claude Opus 5.5 is also a subject of the study. The author checked the code,
+references, results and text and takes responsibility for them.
+
+\section*{Conflicts of interest}
+The author has no conflicts of interest to declare.
+
+\begin{thebibliography}{99}
+\bibitem{finretrieval} E.~Y. Kim, J.~Huang. FinRetrieval: a benchmark for financial data retrieval by AI agents. arXiv:2603.04403 (2026).
+\bibitem{thermoqa} K.~D\"uzkar. ThermoQA: a three-tier benchmark for evaluating thermodynamic reasoning in large language models. arXiv:2604.19758 (2026).
+\bibitem{chemtoolagent} B.~Yu, F.~N. Baker, Z.~Chen, et al. ChemToolAgent: the impact of tools on language agents for chemistry problem solving. arXiv:2411.07228 (2024).
+\bibitem{chemgraph} T.~D. Pham, A.~Tanikanti, M.~Ke\c{c}eli, et al. ChemGraph: an agentic framework for computational chemistry workflows. arXiv:2506.06363 (2025).
+\bibitem{materials} A.~Ehrenhofer, T.~Wallmersperger, G.~Cuniberti. What do large language models know about materials? arXiv:2507.14586 (2025).
+\bibitem{mcpscience} H.~Pan, R.~Chard, R.~Mello, et al. Experiences with Model Context Protocol servers for science and high performance computing. arXiv:2508.18489 (2025).
+\bibitem{openmcp} OpenMCP: an open-source self-hosted benchmarking harness for MCP-enabled computer use agents. A.~Leon, A.~Niroula, F.~Fund. In: Proc. 6th European Workshop on Machine Learning and Systems, ACM (2026). doi:10.1145/3805621.3807649.
+\bibitem{openretrieval} F.~A. Rakoto, Y.~Bendi-Ouis, X.~Hinaut. Evaluating large language models for scientific paper search: retrieval success and inference latency on Mac Studio and NVIDIA A100. arXiv:2611.17929 (2026).
+\bibitem{coolprop} I.~H. Bell, J.~Wronski, S.~Quoilin, V.~Lemort. Pure and pseudo-pure fluid thermophysical property evaluation and the open-source thermophysical property library CoolProp. Ind. Eng. Chem. Res. 53 (2014) 2498--2508.
+\bibitem{gerg} O.~Kunz, W.~Wagner. The GERG-2008 wide-range equation of state for natural gases and other mixtures: an expansion of GERG-2004. J. Chem. Eng. Data 57 (2012) 3032--3091.
+\bibitem{thermoml} NIST Thermodynamics Research Center, ThermoML archive, \url{https://trc.nist.gov/ThermoML}.
+\bibitem{iapws} W.~Wagner, A.~Pru\ss. The IAPWS formulation 1995 for the thermodynamic properties of ordinary water substance for general and scientific use. J. Phys. Chem. Ref. Data 31 (2002) 387--535.
+\bibitem{webbook} P.~J. Linstrom, W.~G. Mallard (eds.). NIST Chemistry WebBook, NIST Standard Reference Database 69. doi:10.18434/T4D303.
+\end{thebibliography}
+
+
+\end{document}

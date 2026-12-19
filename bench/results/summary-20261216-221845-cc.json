@@ -1,0 +1,68 @@
+{
+  "A|claude-opus-5-5": {
+    "n": 28,
+    "accuracy": 0.4643,
+    "hallucination_rate": 0.3214,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 2,
+    "mean_output_tokens": 3017,
+    "mean_cost_usd": 0.06671,
+    "mean_latency_s": 29.44,
+    "errors": 0
+  },
+  "B|claude-opus-5-5": {
+    "n": 26,
+    "accuracy": 0.9615,
+    "hallucination_rate": 0.0385,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 14,
+    "mean_output_tokens": 3155,
+    "mean_cost_usd": 0.17715,
+    "mean_latency_s": 80.79,
+    "errors": 0
+  },
+  "C|claude-opus-5-5": {
+    "n": 26,
+    "accuracy": 0.7308,
+    "hallucination_rate": 0.2308,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 5,
+    "mean_output_tokens": 1336,
+    "mean_cost_usd": 0.0662,
+    "mean_latency_s": 16.74,
+    "errors": 0
+  },
+  "D|claude-opus-5-5": {
+    "n": 27,
+    "accuracy": 0.8519,
+    "hallucination_rate": 0.0741,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 7,
+    "mean_output_tokens": 1460,
+    "mean_cost_usd": 0.08569,
+    "mean_latency_s": 33.66,
+    "errors": 0
+  },
+  "P|claude-opus-5-5": {
+    "n": 2,
+    "accuracy": 1.0,
+    "hallucination_rate": 0.0,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 4,
+    "mean_output_tokens": 712,
+    "mean_cost_usd": 0.09431,
+    "mean_latency_s": 8.44,
+    "errors": 0
+  },
+  "Q|claude-opus-5-5": {
+    "n": 2,
+    "accuracy": 1.0,
+    "hallucination_rate": 0.0,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 4,
+    "mean_output_tokens": 538,
+    "mean_cost_usd": 0.14589,
+    "mean_latency_s": 10.37,
+    "errors": 0
+  }
+}

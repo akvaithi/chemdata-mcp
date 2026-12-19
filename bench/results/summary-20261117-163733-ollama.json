@@ -1,0 +1,13 @@
+{
+  "C|gemma4:latest": {
+    "n": 3,
+    "accuracy": 0.6667,
+    "hallucination_rate": 0.0,
+    "parse_rate": 1.0,
+    "mean_input_tokens": 20114,
+    "mean_output_tokens": 1573,
+    "mean_cost_usd": 0.0,
+    "mean_latency_s": 11.91,
+    "errors": 0
+  }
+}

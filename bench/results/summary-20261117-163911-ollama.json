@@ -1,0 +1,24 @@
+{
+  "A|gemma4:latest": {
+    "n": 194,
+    "accuracy": 0.0722,
+    "hallucination_rate": 0.5412,
+    "parse_rate": 0.9021,
+    "mean_input_tokens": 204,
+    "mean_output_tokens": 1403,
+    "mean_cost_usd": 0.0,
+    "mean_latency_s": 8.18,
+    "errors": 0
+  },
+  "C|gemma4:latest": {
+    "n": 194,
+    "accuracy": 0.634,
+    "hallucination_rate": 0.1031,
+    "parse_rate": 0.8299,
+    "mean_input_tokens": 7817,
+    "mean_output_tokens": 963,
+    "mean_cost_usd": 0.0,
+    "mean_latency_s": 26.8,
+    "errors": 33
+  }
+}

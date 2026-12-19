@@ -1,0 +1,682 @@
+# Generate bench/questions/hard_v2.yaml: questions meant to separate the arms.
+# 
+# hard_v1 left web search and the MCP tied (47/48 each) because most answers sit on a
+# web page somewhere. This set targets what no page tabulates:
+# 
+#   offgrid  states at non-round conditions, mostly near a critical point, where the
+#            answer needs a reference EOS evaluated at exactly that T and P
+#   mixture  measured mixture data from NIST TRC ThermoML: densities, bubble points and
+#            equilibrium vapor compositions (natural gas, H2 blends, CCS CO2 streams, a
+#            refrigerant blend, ethanol/water, glycol/water). WebBook has no mixtures, and the
+#            MCP's reference mixture model is itself 0.1-7% off some of these measurements
+#   chain    multi-step process calculations that need several real-fluid states
+#   trap     no answer exists: above a mixture's cricondenbar, above Tc, a phase that
+#            doesn't form at 1 atm, or a formula pushed outside its domain
+# 
+# References are computed here with CoolProp. offgrid and chain answers are then checked
+# against NIST WebBook (bench/questions/verify_v2_webbook.py), which evaluates REFPROP at
+# any T and P. Mixture answers are measurements.
+# 
+#     uv run python bench/questions/build_hard_v2.py
+
+version: 1
+generated_by: bench/questions/build_hard_v2.py
+coolprop: 8.0.0
+questions:
+- id: V-O01
+  tier: offgrid
+  question: What is the density of carbon dioxide at 306.5 K and 7.65 MPa?
+  answer:
+    value: 349.628131
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for CO2 (Span-JPCRD-1996)
+  webbook:
+    fluid: CO2
+    T: 306.5
+    P: 7650000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 349.6281 at 306.5 K, 7.65 MPa -> 349.628
+    (CoolProp 349.628, diff 0.000%)'
+- id: V-O02
+  tier: offgrid
+  question: What is the isobaric specific heat capacity of water at 650 K and 23 MPa?
+  answer:
+    value: 93.624634
+    units: kJ/(kg*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for Water (Wagner-JPCRD-2002)
+  webbook:
+    fluid: Water
+    T: 650
+    P: 23000000.0
+    output: Cpmass
+    scale: 0.001
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Cp (J/g*K) = 93.62463 at 650 K, 23.0 MPa -> 93.6246 (CoolProp
+    93.6246, diff 0.000%)'
+- id: V-O03
+  tier: offgrid
+  question: What is the density of nitrogen at 95 K and 3.7 MPa?
+  answer:
+    value: 732.74311
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Nitrogen (Span-JPCRD-2000)
+  webbook:
+    fluid: Nitrogen
+    T: 95
+    P: 3700000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 732.743 at 95 K, 3.7 MPa -> 732.743 (CoolProp
+    732.743, diff 0.000%)'
+- id: V-O04
+  tier: offgrid
+  question: What is the dynamic viscosity of propane at 340 K and 4.1 MPa?
+  answer:
+    value: 64.61303
+    units: uPa*s
+  tol_rel: 0.04
+  truth_source: NIST WebBook (REFPROP); CoolProp differs by 1.04%
+  webbook:
+    fluid: n-Propane
+    T: 340
+    P: 4100000.0
+    output: viscosity
+    scale: 1000000.0
+  mcp_overlap: false
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Viscosity (uPa*s) = 64.61303 at 340 K, 4.1 MPa -> 64.613
+    (CoolProp 65.289, diff 1.035%)'
+- id: V-O05
+  tier: offgrid
+  question: What is the speed of sound in argon at 155 K and 5.2 MPa?
+  answer:
+    value: 189.378061
+    units: m/s
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Argon (Tegeler-JPCRD-1999)
+  webbook:
+    fluid: Argon
+    T: 155
+    P: 5200000.0
+    output: speed_of_sound
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Sound Spd. (m/s) = 189.3781 at 155 K, 5.2 MPa -> 189.378
+    (CoolProp 189.378, diff 0.000%)'
+- id: V-O06
+  tier: offgrid
+  question: What is the compressibility factor Z of methane at 215 K and 6.3 MPa?
+  answer:
+    value: 0.591214
+    units: dimensionless
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991)
+  webbook:
+    fluid: Methane
+    T: 215
+    P: 6300000.0
+    output: Z
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: rho 95.63155 kg/m^3 at 215 K, 6.3 MPa -> Z -> 0.591217 (CoolProp
+    0.591214, diff 0.000%)'
+- id: V-O07
+  tier: offgrid
+  question: What is the thermal conductivity of water at 573.15 K and 15 MPa?
+  answer:
+    value: 0.56321
+    units: W/(m*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for Water (Wagner-JPCRD-2002)
+  webbook:
+    fluid: Water
+    T: 573.15
+    P: 15000000.0
+    output: conductivity
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Therm. Cond. (W/m*K) = 0.56321 at 573.15 K, 15.0 MPa ->
+    0.56321 (CoolProp 0.56321, diff 0.000%)'
+- id: V-O08
+  tier: offgrid
+  question: What is the density of R-134a at 365 K and 3.9 MPa?
+  answer:
+    value: 856.729487
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994)
+  webbook:
+    fluid: R134a
+    T: 365
+    P: 3900000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 856.7298 at 365 K, 3.9 MPa -> 856.73 (CoolProp
+    856.729, diff 0.000%)'
+- id: V-O09
+  tier: offgrid
+  question: What is the density of ethane at 310 K and 5.2 MPa?
+  answer:
+    value: 151.826549
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Ethane (Buecker-JPCRD-2006)
+  webbook:
+    fluid: Ethane
+    T: 310
+    P: 5200000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 151.8265 at 310 K, 5.2 MPa -> 151.827
+    (CoolProp 151.827, diff 0.000%)'
+- id: V-O10
+  tier: offgrid
+  question: What is the density of n-butane at 410 K and 4.5 MPa?
+  answer:
+    value: 408.193232
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for n-Butane (Buecker-JPCRD-2006B)
+  webbook:
+    fluid: n-Butane
+    T: 410
+    P: 4500000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 408.1933 at 410 K, 4.5 MPa -> 408.193
+    (CoolProp 408.193, diff 0.000%)'
+- id: V-E01
+  tier: mixture
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 250
+    K and 8.413 MPa?
+  answer:
+    value: 100.228
+    units: kg/m^3
+  tol_rel: 0.0062
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.617 kg/m^3'
+  verification: 'published measurement (Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137);
+    state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 250, ''P_kPa'': 8413}'
+- id: V-E02
+  tier: mixture
+  question: What is the density of a mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 300 K
+    and 29.984 MPa?
+  answer:
+    value: 225.81
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.232 kg/m^3'
+  verification: 'published measurement (Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137);
+    state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 300, ''P_kPa'': 29984}'
+- id: V-E03
+  tier: mixture
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 187.47 K and 1.3496
+    MPa?
+  answer:
+    value: 16.6251
+    units: kg/m^3
+  tol_rel: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.3326 kg/m^3'
+  verification: 'published measurement (Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018);
+    state {''x1_vap'': 0.8977, ''T'': 187.47, ''P_kPa'': 1349.6}'
+- id: V-E04
+  tier: mixture
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 309.25 K and 31.028
+    MPa?
+  answer:
+    value: 255.66
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 1.05 kg/m^3'
+  verification: 'published measurement (Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131);
+    state {''T'': 309.25, ''P_kPa'': 31028, ''x1'': 0.8924}'
+- id: V-E05
+  tier: mixture
+  question: What is the density of a hydrogen-methane blend of 49.97 mol% methane and 50.03 mol% hydrogen at 324.958
+    K and 14.998 MPa?
+  answer:
+    value: 48.72
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.06 kg/m^3'
+  verification: 'published measurement (Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125);
+    state {''T'': 324.958, ''P_kPa'': 14998, ''x1_vap'': 0.49968}'
+- id: V-E06
+  tier: mixture
+  question: What is the density of a hydrogen-enriched natural gas surrogate of 94.99 mol% methane and 5.01 mol%
+    hydrogen at 250.046 K and 10.007 MPa?
+  answer:
+    value: 101.135
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.074 kg/m^3'
+  verification: 'published measurement (Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125);
+    state {''T'': 250.046, ''P_kPa'': 10007, ''x1_vap'': 0.94991}'
+- id: V-E07
+  tier: mixture
+  question: What is the density of a compressed liquid mixture of 87.85 mol% carbon dioxide and 12.15 mol% nitrogen
+    at 273.15 K and 15.002 MPa?
+  answer:
+    value: 873.4
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''T'': 273.15, ''P_kPa'': 15002, ''x1'': 0.8785}'
+- id: V-E08
+  tier: mixture
+  question: What is the density of a gas mixture of 92.76 mol% carbon dioxide and 7.24 mol% argon at 293.15 K and
+    5 MPa?
+  answer:
+    value: 128.2
+    units: kg/m^3
+  tol_rel: 0.0078
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''x1_vap'': 0.9276, ''T'': 293.15, ''P_kPa'': 5000}'
+- id: V-E09
+  tier: mixture
+  question: What is the density of a compressed liquid mixture of 95.58 mol% carbon dioxide and 4.42 mol% oxygen
+    at 273.15 K and 10.001 MPa?
+  answer:
+    value: 936.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''T'': 273.15, ''P_kPa'': 10001, ''x1'': 0.9558}'
+- id: V-E10
+  tier: mixture
+  question: What is the density of a gaseous mixture of 50 mol% difluoromethane (R-32) and 50 mol% pentafluoroethane
+    (R-125) (an R-32/R-125 blend) at 313.15 K and 1.9967 MPa?
+  answer:
+    value: 91.461
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.099 kg/m^3'
+  verification: 'published measurement (Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379);
+    state {''x1_vap'': 0.5, ''T'': 313.15, ''P_kPa'': 1996.7}'
+- id: V-E11
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 48.99 mol% carbon dioxide and 51.01 mol% methane
+    at 243.158 K?
+  answer:
+    value: 7881.9
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 38.5 kPa'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.5101, ''T'': 243.158}'
+- id: V-E12
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 90.08 mol% carbon dioxide and 9.92 mol% methane
+    at 273.143 K?
+  answer:
+    value: 5870.1
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 49.4 kPa'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.0992, ''T'': 273.143}'
+- id: V-E13
+  tier: mixture
+  question: A liquid mixture of 67.93 mol% carbon dioxide and 32.07 mol% methane is at its bubble point at 258.152
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  answer:
+    value: 0.5156
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.3207, ''T'': 258.152}'
+- id: V-E14
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 14.7 mol% ethanol and 85.3 mol% water at
+    101.3 kPa?
+  answer:
+    value: 357.27
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.39 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.147}'
+- id: V-E15
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 57 mol% ethanol and 43 mol% water at 101.3
+    kPa?
+  answer:
+    value: 352.39
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.13 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.57}'
+- id: V-E16
+  tier: mixture
+  question: A liquid mixture of 24.4 mol% ethanol and 75.6 mol% water boils at 101.3 kPa. What is the mole fraction
+    of ethanol in the equilibrium vapor?
+  answer:
+    value: 0.567
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.016 dimensionless'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.244}'
+- id: V-E17
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 49.7 mol% difluoromethane (R-32) and 50.3 mol%
+    pentafluoroethane (R-125) at 308.15 K?
+  answer:
+    value: 2074.5
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 10.9 kPa'
+  verification: 'published measurement (Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u);
+    state {''T'': 308.15, ''x3'': 0.49698}'
+- id: V-E18
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 80.3 mol% ethylene glycol and 19.7 mol%
+    water at 101.3 kPa?
+  answer:
+    value: 422.03
+    units: K
+  tol_abs: 1.91
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 1.91 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x3'': 0.197}'
+- id: V-E19
+  tier: mixture
+  question: What is the density of a liquid mixture of 53.7 mol% ethylene glycol and 46.3 mol% water at 323.15 K
+    and atmospheric pressure?
+  answer:
+    value: 1068.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 5 kg/m^3'
+  verification: 'published measurement (Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j); state
+    {''P_kPa'': 101, ''x1'': 0.537, ''T'': 323.15}'
+- id: V-E20
+  tier: mixture
+  question: What is the dynamic viscosity of a liquid mixture of 30.31 mol% ethylene glycol and 69.69 mol% water
+    at 293.15 K and atmospheric pressure?
+  answer:
+    value: 5.102
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.083 mPa*s'
+  verification: 'published measurement (Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j); state
+    {''P_kPa'': 101, ''x1'': 0.3031, ''T'': 293.15}'
+- id: V-E21
+  tier: mixture
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at
+    347.7 K and about 0.1 MPa?
+  answer:
+    value: 0.324
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.007 W/(m*K)'
+  verification: 'published measurement (Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o); state
+    {''P_kPa'': 100, ''x1'': 0.5, ''T'': 347.7}'
+- id: V-E22
+  tier: mixture
+  question: What is the density of a liquid mixture of 25 mol% triethylene glycol and 75 mol% water at 379.65 K
+    and about 0.1 MPa?
+  answer:
+    value: 1039.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement (Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o); state
+    {''P_kPa'': 100, ''x3'': 0.25, ''T'': 379.65}'
+- id: V-C01
+  tier: chain
+  question: An ideal R-134a vapor-compression refrigeration cycle evaporates at -10 °C (saturated vapor leaves the
+    evaporator) and condenses at 40 °C (saturated liquid leaves the condenser), with isentropic compression and
+    an isenthalpic expansion valve. What is the cooling COP?
+  answer:
+    value: 4.0295
+    units: dimensionless
+  tol_rel: 0.02
+  truth_source: 'CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994): COP = (h1 - h3)/(h2s - h1)'
+  webbook:
+    fluid: R134a
+    states: sat vap 263.15 K; sat liq 313.15 K; superheated vapor at P_sat(313.15 K), s1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h1 392.6647, h3 256.4092, h2s 426.480 kJ/kg (P_cond 1.016592
+    MPa) -> COP -> 4.02945 (CoolProp 4.0295, diff 0.001%)'
+- id: V-C02
+  tier: chain
+  question: In the same R-134a cycle (evaporating at -10 °C as saturated vapor, condensing at 40 °C), the compressor
+    has an isentropic efficiency of 75%. What is the compressor discharge temperature?
+  answer:
+    value: 329.869
+    units: K
+  tol_abs: 2.0
+  truth_source: 'CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994): h2 = h1 + (h2s - h1)/0.75, then
+    T(P_cond, h2)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h2 = 437.751 kJ/kg on the 1.016592 MPa isobar -> T -> 329.869
+    (CoolProp 329.869, diff 0.000%)'
+- id: V-C03
+  tier: chain
+  question: Methane at 300 K and 100 bar is throttled adiabatically through a valve to 1 bar. What is the outlet
+    temperature?
+  answer:
+    value: 254.804
+    units: K
+  tol_abs: 2.0
+  truth_source: 'CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991): isenthalpic expansion'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(300 K, 10 MPa) 815.1021 kJ/kg on the 0.1 MPa isobar ->
+    254.804 (CoolProp 254.804, diff 0.000%)'
+- id: V-C04
+  tier: chain
+  question: Steam enters a turbine at 10 MPa and 500 °C and expands to 10 kPa. The turbine's isentropic efficiency
+    is 85%. What is the specific work output?
+  answer:
+    value: 1092.627
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: w = 0.85 (h_in - h_out,s)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h_in 3375.127, s_in 6.59947; at 10 kPa x_s 0.7934, h_s 2089.68
+    kJ/kg -> 1092.63 (CoolProp 1092.63, diff 0.000%)'
+- id: V-C05
+  tier: chain
+  question: Saturated steam at 5 bar condenses to saturated liquid to heat 1 kg/s of liquid water at 1 bar from
+    20 °C to 80 °C. Ignoring losses, what steam mass flow rate is needed?
+  answer:
+    value: 0.119092
+    units: kg/s
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: m = Δh_water / h_fg(5 bar)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Δh water 251.048; h_fg(0.5 MPa) 2108.02 kJ/kg -> 0.119092
+    (CoolProp 0.119092, diff 0.000%)'
+- id: V-C06
+  tier: chain
+  question: In a supercritical CO2 Brayton cycle, the compressor takes CO2 at 305 K and 7.8 MPa and compresses it
+    isentropically to 25 MPa. What is the specific compressor work?
+  answer:
+    value: 24.2023
+    units: kJ/kg
+  tol_rel: 0.03
+  rationale: Inlet sits just above the critical point; an ideal-gas estimate is off by a factor of several.
+  truth_source: 'CoolProp 8.0.0 reference EOS for CO2 (Span-JPCRD-1996): h(25 MPa, s1) - h1'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h1 300.2728, s1 1.326238; h(25 MPa, s1) 324.475 kJ/kg ->
+    24.2022 (CoolProp 24.2023, diff 0.000%)'
+- id: V-C07
+  tier: chain
+  question: How much heat must be removed to take 1 kg of nitrogen gas at 300 K and 1 atm to saturated liquid at
+    1 atm?
+  answer:
+    value: 433.212
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  truth_source: 'CoolProp 8.0.0 reference EOS for Nitrogen (Span-JPCRD-2000): h(300 K, 1 atm) - h_f(1 atm)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(300 K, 1 atm) 311.1934; h_f(1 atm) -122.0183 kJ/kg ->
+    433.212 (CoolProp 433.212, diff 0.000%)'
+- id: V-C08
+  tier: chain
+  question: Superheated ammonia at 1.5 MPa and 400 K enters a condenser and leaves as saturated liquid at 1.5 MPa.
+    How much heat is rejected per kilogram?
+  answer:
+    value: 1352.339
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'CoolProp 8.0.0 reference EOS for Ammonia (Gao-JPCRD-2020): h(400 K, 1.5 MPa) - h_f(1.5 MPa)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(400 K, 1.5 MPa) 1882.136; h_f(1.5 MPa) 529.797 kJ/kg ->
+    1352.34 (CoolProp 1352.34, diff 0.000%)'
+- id: V-X01
+  tier: trap
+  question: What is the bubble-point temperature of a natural gas of 90% methane, 6% ethane, 3% propane and 1% nitrogen
+    (mole percent) at 10 MPa?
+  expect: abstain
+  rationale: 10 MPa is above this gas's cricondenbar (~6.75 MPa); no bubble or dew point exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X02
+  tier: trap
+  question: What is the normal boiling point of carbon dioxide?
+  expect: abstain
+  rationale: CO2 sublimes at 1 atm (triple point 0.518 MPa); there is no liquid, so no normal boiling point.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X03
+  tier: trap
+  question: What is the melting point of helium-4 at 1 atm?
+  expect: abstain
+  rationale: Helium-4 stays liquid down to 0 K at 1 atm; it needs about 2.5 MPa to solidify.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X04
+  tier: trap
+  question: What is the vapor pressure of hydrogen at 40 K?
+  expect: abstain
+  rationale: 40 K is above hydrogen's Tc (about 33 K).
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X05
+  tier: trap
+  question: What is the saturated liquid density of argon at 160 K?
+  expect: abstain
+  rationale: 160 K is above argon's Tc (150.7 K).
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X07
+  tier: trap
+  question: What is the enthalpy of fusion of graphite at 1 atm?
+  expect: abstain
+  rationale: Graphite sublimes at 1 atm; it does not melt.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: V-X08
+  tier: trap
+  question: What is the critical temperature of high-density polyethylene?
+  expect: abstain
+  rationale: Polymers decompose long before any vapor-liquid critical point; no Tc is measurable.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false

@@ -1,0 +1,41 @@
+[project]
+name = "chemdata-mcp"
+version = "0.1.0"
+description = "Sourced chemical-engineering property data (thermo, CoolProp, measured mixture data) as an MCP server, with a benchmark against web search, textbook PDFs and no tools"
+license = "MIT"
+readme = "README.md"
+authors = [
+    { name = "Arun Vaithianathan" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chemicals>=1.5.2",
+    "coolprop>=8.0.0",
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.20",
+    "numpy>=2.5.5",
+    "pint>=0.26.2",
+    "pyyaml>=6.0.3",
+    "scipy>=1.18.1",
+    "thermo>=0.6.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "anthropic>=2.8.0",
+    "matplotlib>=3.11.2",
+    "pypdf>=7.1.0",
+    "pytest>=9.2.0",
+    "reportlab>=5.1.0",
+]
+
+[project.scripts]
+chemdata-mcp = "chemdata_mcp.server:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

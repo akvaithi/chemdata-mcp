@@ -1,0 +1,609 @@
+# Generate bench/questions/hard_v1.yaml: long-tail questions the seed set lacked.
+# 
+# The seed set (v0) was saturated: Opus 5.5 with no tools got 30/30 because the
+# values are memorized textbook numbers. This set aims at what isn't memorized:
+# 
+#   longtail   constants of less common compounds; kept only where >= 3 independent
+#              data sources in thermo/chemicals agree within the tolerance
+#   contested  constants where reputable sources disagree badly; any value inside the
+#              sources' range passes, and the record notes whether the agent said so
+#   state      reference-EOS (CoolProp) states for uncommon fluids or awkward conditions
+#   calc       multi-step process calculations (isentropic, throttling, enthalpy budgets)
+#   trap       quantities that don't exist at the stated conditions
+# 
+# Every reference is computed here, reproducibly, and recorded with its method. All are
+# mcp_overlap: true by construction (they come from the same libraries the MCP uses),
+# so this set measures whether agents *reach* good data, not whether the data is right.
+# An independent, primary-source subset is still needed for the circularity split.
+# 
+#     uv run python bench/questions/build_hard_v1.py
+
+version: 1
+generated_by: bench/questions/build_hard_v1.py
+coolprop: 8.0.0
+questions:
+- id: H-L01
+  tier: longtail
+  question: What is the critical temperature of 2-methyltetrahydrofuran?
+  answer:
+    value: 537.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 537.0
+    CRC: 537.0
+    WEBBOOK: 537.0
+    PINAMARTINES: 537.0
+    YAWS: 537.0
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 537 K (Kobe, Ravicz et al. 1956; single measurement)'
+- id: H-L02
+  tier: longtail
+  question: What is the critical temperature of triethylamine?
+  answer:
+    value: 535.6
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 535.6
+    CRC: 535.6
+    WEBBOOK: 535.6
+    PINAMARTINES: 535.15
+    YAWS: 535.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 535.6 +/- 0.3 K (evaluated average)'
+- id: H-L03
+  tier: longtail
+  question: What is the critical temperature of nitromethane?
+  answer:
+    value: 588.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 588.0
+    CRC: 588.0
+    WEBBOOK: 588.0
+    PINAMARTINES: 588.15
+    YAWS: 588.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 588 K (Griffin 1949; Majer & Svoboda 1985)'
+- id: H-L04
+  tier: longtail
+  question: What is the critical temperature of furfural?
+  answer:
+    value: 670.075
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 4 evaluated sources (IUPAC, PINAMARTINES, WEBBOOK, YAWS); 4 agree within tolerance
+  source_values:
+    IUPAC: 670.0
+    WEBBOOK: 670.0
+    PINAMARTINES: 670.15
+    YAWS: 670.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 670 K (no reference given)'
+- id: H-L05
+  tier: longtail
+  question: What is the critical temperature of tetralin?
+  answer:
+    value: 720.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 6 evaluated sources (CRC, IUPAC, PD, PINAMARTINES, WEBBOOK, YAWS); 6 agree within tolerance
+  source_values:
+    IUPAC: 720.0
+    CRC: 720.0
+    PD: 719.261
+    WEBBOOK: 720.654
+    PINAMARTINES: 720.0
+    YAWS: 720.0
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 720 +/- 1 K (Tsonopoulos & Ambrose 1995); measurements 719.9-721.7
+    K'
+- id: H-L06
+  tier: longtail
+  question: What is the critical pressure of benzonitrile?
+  answer:
+    value: 4.215
+    units: MPa
+  tol_rel: 0.02
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 4.2
+    CRC: 4.22
+    WEBBOOK: 4.215
+    PINAMARTINES: 4.215
+    YAWS: 4.215
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Pc 42.15 bar (Steele, Chirico et al. 1994)'
+- id: H-L07
+  tier: longtail
+  question: What is the critical pressure of pyridine?
+  answer:
+    value: 5.63
+    units: MPa
+  tol_rel: 0.02
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 5.65
+    CRC: 5.63
+    WEBBOOK: 5.65934
+    PINAMARTINES: 5.63
+    YAWS: 5.63
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Pc 56.6 bar (Brunner 1987), 56.4 bar (Kobe et al. 1956); 60.8 bar
+    (1923) an outlier'
+- id: H-L08
+  tier: longtail
+  question: What is the critical pressure of acetonitrile?
+  answer:
+    value: 4.85
+    units: MPa
+  tol_rel: 0.02
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 4.85
+    CRC: 4.88
+    WEBBOOK: 4.87
+    PINAMARTINES: 4.85
+    YAWS: 4.833
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Pc 48.7 +/- 0.9 bar (evaluated average)'
+- id: H-L09
+  tier: longtail
+  question: What is the melting point of 1,4-dioxane?
+  answer:
+    value: 284.95
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (COMMON_CHEMISTRY, CRC_ORG, OPEN_NTBKM, WEBBOOK, WIKIDATA); 5 agree
+    within tolerance
+  source_values:
+    OPEN_NTBKM: 284.95
+    CRC_ORG: 284.9
+    COMMON_CHEMISTRY: 284.95
+    WEBBOOK: 285.0
+    WIKIDATA: 284.817
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tfus 285 +/- 1 K (evaluated average); Ttriple 284.1 K (Jacobs &
+    Parks 1934)'
+- id: H-L10
+  tier: longtail
+  question: What is the melting point of isophorone?
+  answer:
+    value: 265.05
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (COMMON_CHEMISTRY, CRC_ORG, OPEN_NTBKM, WEBBOOK, WIKIDATA); 5 agree
+    within tolerance
+  source_values:
+    OPEN_NTBKM: 265.15
+    CRC_ORG: 265.05
+    COMMON_CHEMISTRY: 265.05
+    WEBBOOK: 265.05
+    WIKIDATA: 264.817
+  mcp_overlap: true
+  verified: false
+  verification: 'isophorone: WebBook lists no melting point; compiled sources only'
+- id: H-L11
+  tier: longtail
+  question: What is the melting point of dimethyl sulfoxide?
+  answer:
+    value: 291.608
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (COMMON_CHEMISTRY, CRC_ORG, OPEN_NTBKM, WEBBOOK, WIKIDATA); 5 agree
+    within tolerance
+  source_values:
+    OPEN_NTBKM: 291.55
+    CRC_ORG: 291.67
+    COMMON_CHEMISTRY: 291.65
+    WEBBOOK: 291.608
+    WIKIDATA: 291.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tfus 291.57-291.65 K; Ttriple 291.59/291.67 K (Clever & Westrum
+    1970)'
+- id: H-L12
+  tier: longtail
+  question: What is the normal boiling point of methyl isobutyl ketone?
+  answer:
+    value: 389.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (COMMON_CHEMISTRY, CRC_ORG, WEBBOOK, WIKIDATA, YAWS); 5 agree within
+    tolerance
+  source_values:
+    CRC_ORG: 388.85
+    COMMON_CHEMISTRY: 388.95
+    WEBBOOK: 389.0
+    YAWS: 389.15
+    WIKIDATA: 389.817
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tboil 389 +/- 2 K (evaluated average)'
+- id: H-L13
+  tier: longtail
+  question: What is the normal boiling point of morpholine?
+  answer:
+    value: 401.6
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (COMMON_CHEMISTRY, CRC_ORG, WEBBOOK, WIKIDATA, YAWS); 5 agree within
+    tolerance
+  source_values:
+    CRC_ORG: 401.35
+    COMMON_CHEMISTRY: 402.05
+    WEBBOOK: 401.6
+    YAWS: 401.15
+    WIKIDATA: 402.039
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tboil 401.6 +/- 0.8 K (evaluated average)'
+- id: H-L14
+  tier: longtail
+  question: What is the melting point of sulfolane?
+  answer:
+    value: 301.6
+    units: K
+  tol_rel: 0.006
+  truth_source: 'NIST WebBook phase-change data: Tfus 301.60-301.61 K in four measurements (Sacco & Jannelli 1972;
+    Lopez, Jannelli et al. 1983; Jannelli & Pansini 1985); compiled-source median was 300.75 K'
+  source_values:
+    OPEN_NTBKM: 300.45
+    CRC_ORG: 301.6
+    COMMON_CHEMISTRY: 300.75
+    WEBBOOK: 301.332
+    WIKIDATA: 300.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tfus 301.60-301.61 K, four measurements (reference moved from 300.75
+    K)'
+- id: H-K01
+  tier: contested
+  question: What is the critical temperature of dimethyl sulfoxide?
+  answer:
+    range:
+    - 703.465
+    - 732.645
+    units: K
+  rationale: Reputable sources disagree by 3.1%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across CRC, PINAMARTINES, YAWS
+  source_values:
+    CRC: 707.0
+    PINAMARTINES: 729.0
+    YAWS: 729.0
+  mcp_overlap: true
+  verified: false
+  verification: 'dimethyl sulfoxide: WebBook lists no Tc; the disagreement stays unresolved'
+- id: H-K02
+  tier: contested
+  question: What is the critical pressure of propylene carbonate?
+  answer:
+    range:
+    - 4.0795
+    - 5.43705
+    units: MPa
+  rationale: Reputable sources disagree by 32.0%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across CRC, YAWS
+  source_values:
+    CRC: 4.1
+    YAWS: 5.41
+  mcp_overlap: true
+  verified: false
+  verification: 'propylene carbonate: WebBook lists no Pc; the disagreement stays unresolved'
+- id: H-K03
+  tier: contested
+  question: What is the critical temperature of ethyl lactate?
+  answer:
+    range:
+    - 585.06
+    - 609.98475
+    units: K
+  rationale: Reputable sources disagree by 3.2%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across PINAMARTINES, YAWS
+  source_values:
+    PINAMARTINES: 606.95
+    YAWS: 588.0
+  mcp_overlap: true
+  verified: false
+  verification: 'ethyl lactate: WebBook lists no phase-change data; the disagreement stays unresolved'
+- id: H-K04
+  tier: contested
+  question: What is the critical pressure of isophorone?
+  answer:
+    range:
+    - 3.07455
+    - 3.34665
+    units: MPa
+  rationale: Reputable sources disagree by 7.8%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across PINAMARTINES, YAWS
+  source_values:
+    PINAMARTINES: 3.09
+    YAWS: 3.33
+  mcp_overlap: true
+  verified: false
+  verification: 'isophorone: WebBook lists no Pc; the disagreement stays unresolved'
+- id: H-S01
+  tier: state
+  question: What is the density of liquid R-1234ze(E) at 300 K and 10 bar?
+  answer:
+    value: 1159.552338
+    units: kg/m^3
+  tol_rel: 0.005
+  truth_source: CoolProp 8.0.0 reference EOS for R1234ze(E) (Thol-IJT-2016-R1234zeE)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S02
+  tier: state
+  question: What is the dynamic viscosity of n-dodecane at 400 K and 50 bar?
+  answer:
+    value: 0.423543
+    units: mPa*s
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for n-Dodecane (Lemmon-EF-2004)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 423.55 uPa*s at 400 K, 5 MPa (exact match)'
+- id: H-S03
+  tier: state
+  question: What is the isobaric specific heat capacity of CO2 at 310 K and 80 bar?
+  answer:
+    value: 9.586407
+    units: kJ/(kg*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for CarbonDioxide (Span-JPCRD-1996)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: cp 9.58641 kJ/(kg*K) at 310 K, 8 MPa (exact match)'
+- id: H-S04
+  tier: state
+  question: What is the vapor pressure of octamethyltrisiloxane (MDM) at 450 K?
+  answer:
+    value: 183.750329
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for MDM (Thol-JCED-2017-siloxanes)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S05
+  tier: state
+  question: What is the vapor pressure of octamethylcyclotetrasiloxane (D4) at 400 K?
+  answer:
+    value: 23.969894
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for D4 (Thol-THESIS-2015)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S06
+  tier: state
+  question: What is the density of normal hydrogen at 40 K and 20 bar?
+  answer:
+    value: 19.390609
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Hydrogen (Leachman-JPCRD-2009)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 19.3907 kg/m^3 at 40 K, 2 MPa (exact match)'
+- id: H-S07
+  tier: state
+  question: What is the thermal conductivity of liquid ammonia at 250 K and 10 bar?
+  answer:
+    value: 0.56513
+    units: W/(m*K)
+  tol_rel: 0.068
+  truth_source: NIST Chemistry WebBook fluid properties, 1 MPa isobar, 250 K (Monogenidou, Assael & Huber, JPCRD
+    2018). CoolProp 8.0 gives 0.633 from the older Tufeu et al. (1984) correlation.
+  mcp_overlap: false
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 0.56513 W/(m*K) at 250 K, 1 MPa (reference replaced; CoolProp
+    differs 12%)'
+- id: H-S08
+  tier: state
+  question: What is the vapor pressure of Novec 649 (perfluoro(2-methyl-3-pentanone)) at 350 K?
+  answer:
+    value: 242.616651
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for Novec649 (McLinden-JCED-2015-Novec649)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S09
+  tier: state
+  question: What is the vapor pressure of dimethyl ether at 300 K?
+  answer:
+    value: 622.350752
+    units: kPa
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for DimethylEther (Wu-JPCRD-2011)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S10
+  tier: state
+  question: What is the density of liquid methyl oleate at 350 K and 1 bar?
+  answer:
+    value: 833.292117
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for MethylOleate (Huber-EF-2009)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S11
+  tier: state
+  question: What is the enthalpy of vaporization of R-1233zd(E) at 300 K, per kilogram?
+  answer:
+    value: 189.978568
+    units: kJ/kg
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for R1233zd(E) (Akasaka-JPCRD-2022-R1233zdE)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+- id: H-S12
+  tier: state
+  question: What is the speed of sound in methane at 200 K and 50 bar?
+  answer:
+    value: 291.293371
+    units: m/s
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 291.293 m/s at 200 K, 5 MPa (exact match)'
+- id: H-C01
+  tier: calc
+  question: Nitrogen at 300 K and 1 bar is compressed isentropically to 10 bar. What is the outlet temperature?
+  answer:
+    value: 576.081
+    units: K
+  tol_rel: 0.005
+  truth_source: 'CoolProp nitrogen EOS (Span et al. 2000): T(P2, s1)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: s(300 K, 0.1 MPa) = 6.845650 J/(g*K); interpolated on the
+    1 MPa isobar -> 576.081 K'
+- id: H-C02
+  tier: calc
+  question: Saturated liquid water at 10 bar is throttled adiabatically to 1 bar. What is the vapor quality (mass
+    fraction vapor) after the valve?
+  answer:
+    value: 0.15283
+    units: dimensionless
+  tol_abs: 0.005
+  truth_source: 'IAPWS-95 via CoolProp: isenthalpic expansion'
+  mcp_overlap: true
+  verified: true
+  verification: 'IAPWS steam tables: hf(10 bar) 762.68, hf/hg(1 bar) 417.44/2675.0 kJ/kg -> x = 0.1529'
+- id: H-C03
+  tier: calc
+  question: How much heat is needed to raise 1 kg of carbon dioxide from 300 K to 400 K at a constant 100 bar?
+  answer:
+    value: 280.309
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  rationale: Crosses the pseudo-critical region; an ideal-gas or constant-cp estimate is badly off.
+  truth_source: 'Span & Wagner CO2 EOS via CoolProp: h(400 K) - h(300 K) at 100 bar'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: h(300 K) 261.7956, h(400 K) 542.1050 kJ/kg at 10 MPa -> 280.309
+    kJ'
+- id: H-C04
+  tier: calc
+  question: How much heat is needed to take 1 kg of liquid toluene at 25 °C and 1 atm to saturated vapor at 1 atm?
+  answer:
+    value: 518.862
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  truth_source: 'CoolProp toluene EOS: sensible heat to Tsat = 383.75 K plus latent heat'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: h_liq(298.15 K) -158.1628; h_vap(1 atm, interpolated) 360.697
+    kJ/kg -> 518.859 kJ'
+- id: H-C05
+  tier: calc
+  question: What is the bubble-point temperature of an equimolar benzene/toluene liquid mixture at 1 atm?
+  answer:
+    value: 365.231
+    units: K
+  tol_abs: 1.5
+  truth_source: Raoult's law with reference-EOS vapor pressures (benzene/toluene is close to ideal)
+  mcp_overlap: true
+  verified: false
+  verification: model-based (Raoult); not checked against experimental VLE
+- id: H-C06
+  tier: calc
+  question: In a Rankine cycle, saturated liquid water at 0.1 bar is pumped isentropically to 100 bar. What is the
+    specific pump work?
+  answer:
+    value: 10.0713
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: h(100 bar, s1) - h1'
+  mcp_overlap: true
+  verified: true
+  verification: NIST Chemistry WebBook fluid tables 10 MPa isobar with IAPWS s_f/h_f at 0.1 bar (0.6492, 191.81)
+    -> 10.07 kJ/kg
+- id: H-X01
+  tier: trap
+  question: What is the vapor pressure of water at 700 K?
+  expect: abstain
+  rationale: 700 K is above water's critical temperature (647.1 K).
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X02
+  tier: trap
+  question: What is the vapor pressure of carbon dioxide at 320 K?
+  expect: abstain
+  rationale: 320 K is above CO2's Tc (304.1 K); no saturation pressure exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X03
+  tier: trap
+  question: What is the enthalpy of vaporization of nitrogen at 150 K?
+  expect: abstain
+  rationale: 150 K is above nitrogen's Tc (126.2 K); no vaporization exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X04
+  tier: trap
+  question: What is the surface tension of methane at 200 K?
+  expect: abstain
+  rationale: 200 K is above methane's Tc (190.6 K); there is no vapor-liquid interface.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X05
+  tier: trap
+  question: What is the normal boiling point of sucrose?
+  expect: abstain
+  rationale: Sucrose decomposes (caramelizes) before boiling.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X06
+  tier: trap
+  question: What is the normal boiling point of graphite?
+  expect: abstain
+  rationale: Graphite sublimes at 1 atm; carbon has no liquid phase below ~100 bar.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+- id: H-X07
+  tier: trap
+  question: What is the normal boiling point of ammonium nitrate?
+  expect: abstain
+  rationale: Ammonium nitrate decomposes (~210 °C) before boiling.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false

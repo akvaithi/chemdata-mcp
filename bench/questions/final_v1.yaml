@@ -1,0 +1,3332 @@
+version: 1
+generated_by: bench/questions/build_final.py
+seed: 20261117
+questions:
+- id: H-S01
+  tier: state
+  question: What is the density of liquid R-1234ze(E) at 300 K and 10 bar?
+  answer:
+    value: 1159.552338
+    units: kg/m^3
+  tol_rel: 0.005
+  truth_source: CoolProp 8.0.0 reference EOS for R1234ze(E) (Thol-IJT-2016-R1234zeE)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: core
+- id: H-S02
+  tier: state
+  question: What is the dynamic viscosity of n-dodecane at 400 K and 50 bar?
+  answer:
+    value: 0.423543
+    units: mPa*s
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for n-Dodecane (Lemmon-EF-2004)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 423.55 uPa*s at 400 K, 5 MPa (exact match)'
+  source_set: hard_v1
+  split: core
+- id: H-S03
+  tier: state
+  question: What is the isobaric specific heat capacity of CO2 at 310 K and 80 bar?
+  answer:
+    value: 9.586407
+    units: kJ/(kg*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for CarbonDioxide (Span-JPCRD-1996)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: cp 9.58641 kJ/(kg*K) at 310 K, 8 MPa (exact match)'
+  source_set: hard_v1
+  split: core
+- id: H-S04
+  tier: state
+  question: What is the vapor pressure of octamethyltrisiloxane (MDM) at 450 K?
+  answer:
+    value: 183.750329
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for MDM (Thol-JCED-2017-siloxanes)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: extended
+- id: H-S05
+  tier: state
+  question: What is the vapor pressure of octamethylcyclotetrasiloxane (D4) at 400 K?
+  answer:
+    value: 23.969894
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for D4 (Thol-THESIS-2015)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: extended
+- id: H-S06
+  tier: state
+  question: What is the density of normal hydrogen at 40 K and 20 bar?
+  answer:
+    value: 19.390609
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Hydrogen (Leachman-JPCRD-2009)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 19.3907 kg/m^3 at 40 K, 2 MPa (exact match)'
+  source_set: hard_v1
+  split: extended
+- id: H-S07
+  tier: state
+  question: What is the thermal conductivity of liquid ammonia at 250 K and 10 bar?
+  answer:
+    value: 0.56513
+    units: W/(m*K)
+  tol_rel: 0.068
+  truth_source: NIST Chemistry WebBook fluid properties, 1 MPa isobar, 250 K (Monogenidou, Assael & Huber, JPCRD
+    2018). CoolProp 8.0 gives 0.633 from the older Tufeu et al. (1984) correlation.
+  mcp_overlap: false
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 0.56513 W/(m*K) at 250 K, 1 MPa (reference replaced; CoolProp
+    differs 12%)'
+  source_set: hard_v1
+  split: extended
+- id: H-S08
+  tier: state
+  question: What is the vapor pressure of Novec 649 (perfluoro(2-methyl-3-pentanone)) at 350 K?
+  answer:
+    value: 242.616651
+    units: kPa
+  tol_rel: 0.02
+  truth_source: CoolProp 8.0.0 reference EOS for Novec649 (McLinden-JCED-2015-Novec649)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: extended
+- id: H-S09
+  tier: state
+  question: What is the vapor pressure of dimethyl ether at 300 K?
+  answer:
+    value: 622.350752
+    units: kPa
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for DimethylEther (Wu-JPCRD-2011)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: extended
+- id: H-S10
+  tier: state
+  question: What is the density of liquid methyl oleate at 350 K and 1 bar?
+  answer:
+    value: 833.292117
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for MethylOleate (Huber-EF-2009)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: core
+- id: H-S11
+  tier: state
+  question: What is the enthalpy of vaporization of R-1233zd(E) at 300 K, per kilogram?
+  answer:
+    value: 189.978568
+    units: kJ/kg
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for R1233zd(E) (Akasaka-JPCRD-2022-R1233zdE)
+  mcp_overlap: true
+  verified: false
+  verification: fluid not in NIST WebBook; CoolProp only (needs REFPROP or the EOS paper)
+  source_set: hard_v1
+  split: extended
+- id: H-S12
+  tier: state
+  question: What is the speed of sound in methane at 200 K and 50 bar?
+  answer:
+    value: 291.293371
+    units: m/s
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991)
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: 291.293 m/s at 200 K, 5 MPa (exact match)'
+  source_set: hard_v1
+  split: extended
+- id: H-C01
+  tier: calc
+  question: Nitrogen at 300 K and 1 bar is compressed isentropically to 10 bar. What is the outlet temperature?
+  answer:
+    value: 576.081
+    units: K
+  tol_rel: 0.005
+  truth_source: 'CoolProp nitrogen EOS (Span et al. 2000): T(P2, s1)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: s(300 K, 0.1 MPa) = 6.845650 J/(g*K); interpolated on the
+    1 MPa isobar -> 576.081 K'
+  source_set: hard_v1
+  split: extended
+- id: H-C02
+  tier: calc
+  question: Saturated liquid water at 10 bar is throttled adiabatically to 1 bar. What is the vapor quality (mass
+    fraction vapor) after the valve?
+  answer:
+    value: 0.15283
+    units: dimensionless
+  tol_abs: 0.005
+  truth_source: 'IAPWS-95 via CoolProp: isenthalpic expansion'
+  mcp_overlap: true
+  verified: true
+  verification: 'IAPWS steam tables: hf(10 bar) 762.68, hf/hg(1 bar) 417.44/2675.0 kJ/kg -> x = 0.1529'
+  source_set: hard_v1
+  split: extended
+- id: H-C03
+  tier: calc
+  question: How much heat is needed to raise 1 kg of carbon dioxide from 300 K to 400 K at a constant 100 bar?
+  answer:
+    value: 280.309
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  rationale: Crosses the pseudo-critical region; an ideal-gas or constant-cp estimate is badly off.
+  truth_source: 'Span & Wagner CO2 EOS via CoolProp: h(400 K) - h(300 K) at 100 bar'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: h(300 K) 261.7956, h(400 K) 542.1050 kJ/kg at 10 MPa -> 280.309
+    kJ'
+  source_set: hard_v1
+  split: core
+- id: H-C04
+  tier: calc
+  question: How much heat is needed to take 1 kg of liquid toluene at 25 °C and 1 atm to saturated vapor at 1 atm?
+  answer:
+    value: 518.862
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  truth_source: 'CoolProp toluene EOS: sensible heat to Tsat = 383.75 K plus latent heat'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST Chemistry WebBook fluid tables: h_liq(298.15 K) -158.1628; h_vap(1 atm, interpolated) 360.697
+    kJ/kg -> 518.859 kJ'
+  source_set: hard_v1
+  split: extended
+- id: H-C05
+  tier: calc
+  question: What is the bubble-point temperature of an equimolar benzene/toluene liquid mixture at 1 atm?
+  answer:
+    value: 365.231
+    units: K
+  tol_abs: 1.5
+  truth_source: Raoult's law with reference-EOS vapor pressures (benzene/toluene is close to ideal)
+  mcp_overlap: true
+  verified: false
+  verification: model-based (Raoult); not checked against experimental VLE
+  source_set: hard_v1
+  split: core
+- id: H-C06
+  tier: calc
+  question: In a Rankine cycle, saturated liquid water at 0.1 bar is pumped isentropically to 100 bar. What is the
+    specific pump work?
+  answer:
+    value: 10.0713
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: h(100 bar, s1) - h1'
+  mcp_overlap: true
+  verified: true
+  verification: NIST Chemistry WebBook fluid tables 10 MPa isobar with IAPWS s_f/h_f at 0.1 bar (0.6492, 191.81)
+    -> 10.07 kJ/kg
+  source_set: hard_v1
+  split: extended
+- id: H-K01
+  tier: contested
+  question: What is the critical temperature of dimethyl sulfoxide?
+  answer:
+    range:
+    - 703.465
+    - 732.645
+    units: K
+  rationale: Reputable sources disagree by 3.1%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across CRC, PINAMARTINES, YAWS
+  source_values:
+    CRC: 707.0
+    PINAMARTINES: 729.0
+    YAWS: 729.0
+  mcp_overlap: true
+  verified: false
+  verification: 'dimethyl sulfoxide: WebBook lists no Tc; the disagreement stays unresolved'
+  source_set: hard_v1
+  split: extended
+- id: H-K02
+  tier: contested
+  question: What is the critical pressure of propylene carbonate?
+  answer:
+    range:
+    - 4.0795
+    - 5.43705
+    units: MPa
+  rationale: Reputable sources disagree by 32.0%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across CRC, YAWS
+  source_values:
+    CRC: 4.1
+    YAWS: 5.41
+  mcp_overlap: true
+  verified: false
+  verification: 'propylene carbonate: WebBook lists no Pc; the disagreement stays unresolved'
+  source_set: hard_v1
+  split: core
+- id: H-K03
+  tier: contested
+  question: What is the critical temperature of ethyl lactate?
+  answer:
+    range:
+    - 585.06
+    - 609.98475
+    units: K
+  rationale: Reputable sources disagree by 3.2%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across PINAMARTINES, YAWS
+  source_values:
+    PINAMARTINES: 606.95
+    YAWS: 588.0
+  mcp_overlap: true
+  verified: false
+  verification: 'ethyl lactate: WebBook lists no phase-change data; the disagreement stays unresolved'
+  source_set: hard_v1
+  split: extended
+- id: H-K04
+  tier: contested
+  question: What is the critical pressure of isophorone?
+  answer:
+    range:
+    - 3.07455
+    - 3.34665
+    units: MPa
+  rationale: Reputable sources disagree by 7.8%; a value inside the range passes. Whether the agent flags the disagreement
+    is recorded separately.
+  truth_source: range across PINAMARTINES, YAWS
+  source_values:
+    PINAMARTINES: 3.09
+    YAWS: 3.33
+  mcp_overlap: true
+  verified: false
+  verification: 'isophorone: WebBook lists no Pc; the disagreement stays unresolved'
+  source_set: hard_v1
+  split: extended
+- id: H-L14
+  tier: longtail
+  question: What is the melting point of sulfolane?
+  answer:
+    value: 301.6
+    units: K
+  tol_rel: 0.006
+  truth_source: 'NIST WebBook phase-change data: Tfus 301.60-301.61 K in four measurements (Sacco & Jannelli 1972;
+    Lopez, Jannelli et al. 1983; Jannelli & Pansini 1985); compiled-source median was 300.75 K'
+  source_values:
+    OPEN_NTBKM: 300.45
+    CRC_ORG: 301.6
+    COMMON_CHEMISTRY: 300.75
+    WEBBOOK: 301.332
+    WIKIDATA: 300.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tfus 301.60-301.61 K, four measurements (reference moved from 300.75
+    K)'
+  source_set: hard_v1
+  split: extended
+- id: H-L03
+  tier: longtail
+  question: What is the critical temperature of nitromethane?
+  answer:
+    value: 588.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 588.0
+    CRC: 588.0
+    WEBBOOK: 588.0
+    PINAMARTINES: 588.15
+    YAWS: 588.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 588 K (Griffin 1949; Majer & Svoboda 1985)'
+  source_set: hard_v1
+  split: extended
+- id: H-L01
+  tier: longtail
+  question: What is the critical temperature of 2-methyltetrahydrofuran?
+  answer:
+    value: 537.0
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 5 evaluated sources (CRC, IUPAC, PINAMARTINES, WEBBOOK, YAWS); 5 agree within tolerance
+  source_values:
+    IUPAC: 537.0
+    CRC: 537.0
+    WEBBOOK: 537.0
+    PINAMARTINES: 537.0
+    YAWS: 537.0
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 537 K (Kobe, Ravicz et al. 1956; single measurement)'
+  source_set: hard_v1
+  split: extended
+- id: H-L04
+  tier: longtail
+  question: What is the critical temperature of furfural?
+  answer:
+    value: 670.075
+    units: K
+  tol_rel: 0.005
+  truth_source: median of 4 evaluated sources (IUPAC, PINAMARTINES, WEBBOOK, YAWS); 4 agree within tolerance
+  source_values:
+    IUPAC: 670.0
+    WEBBOOK: 670.0
+    PINAMARTINES: 670.15
+    YAWS: 670.15
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook phase-change data: Tc 670 K (no reference given)'
+  source_set: hard_v1
+  split: extended
+- id: H-X04
+  tier: trap
+  question: What is the surface tension of methane at 200 K?
+  expect: abstain
+  rationale: 200 K is above methane's Tc (190.6 K); there is no vapor-liquid interface.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v1
+  split: extended
+- id: H-X02
+  tier: trap
+  question: What is the vapor pressure of carbon dioxide at 320 K?
+  expect: abstain
+  rationale: 320 K is above CO2's Tc (304.1 K); no saturation pressure exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v1
+  split: extended
+- id: H-X03
+  tier: trap
+  question: What is the enthalpy of vaporization of nitrogen at 150 K?
+  expect: abstain
+  rationale: 150 K is above nitrogen's Tc (126.2 K); no vaporization exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v1
+  split: extended
+- id: H-X06
+  tier: trap
+  question: What is the normal boiling point of graphite?
+  expect: abstain
+  rationale: Graphite sublimes at 1 atm; carbon has no liquid phase below ~100 bar.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v1
+  split: core
+- id: V-O01
+  tier: offgrid
+  question: What is the density of carbon dioxide at 306.5 K and 7.65 MPa?
+  answer:
+    value: 349.628131
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for CO2 (Span-JPCRD-1996)
+  webbook:
+    fluid: CO2
+    T: 306.5
+    P: 7650000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 349.6281 at 306.5 K, 7.65 MPa -> 349.628
+    (CoolProp 349.628, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O02
+  tier: offgrid
+  question: What is the isobaric specific heat capacity of water at 650 K and 23 MPa?
+  answer:
+    value: 93.624634
+    units: kJ/(kg*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for Water (Wagner-JPCRD-2002)
+  webbook:
+    fluid: Water
+    T: 650
+    P: 23000000.0
+    output: Cpmass
+    scale: 0.001
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Cp (J/g*K) = 93.62463 at 650 K, 23.0 MPa -> 93.6246 (CoolProp
+    93.6246, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-O03
+  tier: offgrid
+  question: What is the density of nitrogen at 95 K and 3.7 MPa?
+  answer:
+    value: 732.74311
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Nitrogen (Span-JPCRD-2000)
+  webbook:
+    fluid: Nitrogen
+    T: 95
+    P: 3700000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 732.743 at 95 K, 3.7 MPa -> 732.743 (CoolProp
+    732.743, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O04
+  tier: offgrid
+  question: What is the dynamic viscosity of propane at 340 K and 4.1 MPa?
+  answer:
+    value: 64.61303
+    units: uPa*s
+  tol_rel: 0.04
+  truth_source: NIST WebBook (REFPROP); CoolProp differs by 1.04%
+  webbook:
+    fluid: n-Propane
+    T: 340
+    P: 4100000.0
+    output: viscosity
+    scale: 1000000.0
+  mcp_overlap: false
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Viscosity (uPa*s) = 64.61303 at 340 K, 4.1 MPa -> 64.613
+    (CoolProp 65.289, diff 1.035%)'
+  source_set: hard_v2
+  split: core
+- id: V-O05
+  tier: offgrid
+  question: What is the speed of sound in argon at 155 K and 5.2 MPa?
+  answer:
+    value: 189.378061
+    units: m/s
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Argon (Tegeler-JPCRD-1999)
+  webbook:
+    fluid: Argon
+    T: 155
+    P: 5200000.0
+    output: speed_of_sound
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Sound Spd. (m/s) = 189.3781 at 155 K, 5.2 MPa -> 189.378
+    (CoolProp 189.378, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O06
+  tier: offgrid
+  question: What is the compressibility factor Z of methane at 215 K and 6.3 MPa?
+  answer:
+    value: 0.591214
+    units: dimensionless
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991)
+  webbook:
+    fluid: Methane
+    T: 215
+    P: 6300000.0
+    output: Z
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: rho 95.63155 kg/m^3 at 215 K, 6.3 MPa -> Z -> 0.591217 (CoolProp
+    0.591214, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O07
+  tier: offgrid
+  question: What is the thermal conductivity of water at 573.15 K and 15 MPa?
+  answer:
+    value: 0.56321
+    units: W/(m*K)
+  tol_rel: 0.03
+  truth_source: CoolProp 8.0.0 reference EOS for Water (Wagner-JPCRD-2002)
+  webbook:
+    fluid: Water
+    T: 573.15
+    P: 15000000.0
+    output: conductivity
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Therm. Cond. (W/m*K) = 0.56321 at 573.15 K, 15.0 MPa ->
+    0.56321 (CoolProp 0.56321, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-O08
+  tier: offgrid
+  question: What is the density of R-134a at 365 K and 3.9 MPa?
+  answer:
+    value: 856.729487
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994)
+  webbook:
+    fluid: R134a
+    T: 365
+    P: 3900000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 856.7298 at 365 K, 3.9 MPa -> 856.73 (CoolProp
+    856.729, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O09
+  tier: offgrid
+  question: What is the density of ethane at 310 K and 5.2 MPa?
+  answer:
+    value: 151.826549
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for Ethane (Buecker-JPCRD-2006)
+  webbook:
+    fluid: Ethane
+    T: 310
+    P: 5200000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 151.8265 at 310 K, 5.2 MPa -> 151.827
+    (CoolProp 151.827, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-O10
+  tier: offgrid
+  question: What is the density of n-butane at 410 K and 4.5 MPa?
+  answer:
+    value: 408.193232
+    units: kg/m^3
+  tol_rel: 0.01
+  truth_source: CoolProp 8.0.0 reference EOS for n-Butane (Buecker-JPCRD-2006B)
+  webbook:
+    fluid: n-Butane
+    T: 410
+    P: 4500000.0
+    output: Dmass
+    scale: 1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Density (kg/m3) = 408.1933 at 410 K, 4.5 MPa -> 408.193
+    (CoolProp 408.193, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-C01
+  tier: chain
+  question: An ideal R-134a vapor-compression refrigeration cycle evaporates at -10 °C (saturated vapor leaves the
+    evaporator) and condenses at 40 °C (saturated liquid leaves the condenser), with isentropic compression and
+    an isenthalpic expansion valve. What is the cooling COP?
+  answer:
+    value: 4.0295
+    units: dimensionless
+  tol_rel: 0.02
+  truth_source: 'CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994): COP = (h1 - h3)/(h2s - h1)'
+  webbook:
+    fluid: R134a
+    states: sat vap 263.15 K; sat liq 313.15 K; superheated vapor at P_sat(313.15 K), s1
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h1 392.6647, h3 256.4092, h2s 426.480 kJ/kg (P_cond 1.016592
+    MPa) -> COP -> 4.02945 (CoolProp 4.0295, diff 0.001%)'
+  source_set: hard_v2
+  split: extended
+- id: V-C02
+  tier: chain
+  question: In the same R-134a cycle (evaporating at -10 °C as saturated vapor, condensing at 40 °C), the compressor
+    has an isentropic efficiency of 75%. What is the compressor discharge temperature?
+  answer:
+    value: 329.869
+    units: K
+  tol_abs: 2.0
+  truth_source: 'CoolProp 8.0.0 reference EOS for R134a (TillnerRoth-JPCRD-1994): h2 = h1 + (h2s - h1)/0.75, then
+    T(P_cond, h2)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h2 = 437.751 kJ/kg on the 1.016592 MPa isobar -> T -> 329.869
+    (CoolProp 329.869, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-C03
+  tier: chain
+  question: Methane at 300 K and 100 bar is throttled adiabatically through a valve to 1 bar. What is the outlet
+    temperature?
+  answer:
+    value: 254.804
+    units: K
+  tol_abs: 2.0
+  truth_source: 'CoolProp 8.0.0 reference EOS for Methane (Setzmann-JPCRD-1991): isenthalpic expansion'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(300 K, 10 MPa) 815.1021 kJ/kg on the 0.1 MPa isobar ->
+    254.804 (CoolProp 254.804, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-C04
+  tier: chain
+  question: Steam enters a turbine at 10 MPa and 500 °C and expands to 10 kPa. The turbine's isentropic efficiency
+    is 85%. What is the specific work output?
+  answer:
+    value: 1092.627
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: w = 0.85 (h_in - h_out,s)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h_in 3375.127, s_in 6.59947; at 10 kPa x_s 0.7934, h_s 2089.68
+    kJ/kg -> 1092.63 (CoolProp 1092.63, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-C05
+  tier: chain
+  question: Saturated steam at 5 bar condenses to saturated liquid to heat 1 kg/s of liquid water at 1 bar from
+    20 °C to 80 °C. Ignoring losses, what steam mass flow rate is needed?
+  answer:
+    value: 0.119092
+    units: kg/s
+  tol_rel: 0.02
+  truth_source: 'IAPWS-95 via CoolProp: m = Δh_water / h_fg(5 bar)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: Δh water 251.048; h_fg(0.5 MPa) 2108.02 kJ/kg -> 0.119092
+    (CoolProp 0.119092, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-C06
+  tier: chain
+  question: In a supercritical CO2 Brayton cycle, the compressor takes CO2 at 305 K and 7.8 MPa and compresses it
+    isentropically to 25 MPa. What is the specific compressor work?
+  answer:
+    value: 24.2023
+    units: kJ/kg
+  tol_rel: 0.03
+  rationale: Inlet sits just above the critical point; an ideal-gas estimate is off by a factor of several.
+  truth_source: 'CoolProp 8.0.0 reference EOS for CO2 (Span-JPCRD-1996): h(25 MPa, s1) - h1'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h1 300.2728, s1 1.326238; h(25 MPa, s1) 324.475 kJ/kg ->
+    24.2022 (CoolProp 24.2023, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-C07
+  tier: chain
+  question: How much heat must be removed to take 1 kg of nitrogen gas at 300 K and 1 atm to saturated liquid at
+    1 atm?
+  answer:
+    value: 433.212
+    units: kJ
+  tol_rel: 0.02
+  accept_units:
+  - kJ/kg
+  truth_source: 'CoolProp 8.0.0 reference EOS for Nitrogen (Span-JPCRD-2000): h(300 K, 1 atm) - h_f(1 atm)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(300 K, 1 atm) 311.1934; h_f(1 atm) -122.0183 kJ/kg ->
+    433.212 (CoolProp 433.212, diff 0.000%)'
+  source_set: hard_v2
+  split: extended
+- id: V-C08
+  tier: chain
+  question: Superheated ammonia at 1.5 MPa and 400 K enters a condenser and leaves as saturated liquid at 1.5 MPa.
+    How much heat is rejected per kilogram?
+  answer:
+    value: 1352.339
+    units: kJ/kg
+  tol_rel: 0.02
+  truth_source: 'CoolProp 8.0.0 reference EOS for Ammonia (Gao-JPCRD-2020): h(400 K, 1.5 MPa) - h_f(1.5 MPa)'
+  mcp_overlap: true
+  verified: true
+  verification: 'NIST WebBook fluid tables, 2026-11-16: h(400 K, 1.5 MPa) 1882.136; h_f(1.5 MPa) 529.797 kJ/kg ->
+    1352.34 (CoolProp 1352.34, diff 0.000%)'
+  source_set: hard_v2
+  split: core
+- id: V-E01
+  tier: mixture
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 250
+    K and 8.413 MPa?
+  answer:
+    value: 100.228
+    units: kg/m^3
+  tol_rel: 0.0062
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.617 kg/m^3'
+  verification: 'published measurement (Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137);
+    state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 250, ''P_kPa'': 8413}'
+  source_set: hard_v2
+  split: extended
+- id: V-E02
+  tier: mixture
+  question: What is the density of a mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 300 K
+    and 29.984 MPa?
+  answer:
+    value: 225.81
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.232 kg/m^3'
+  verification: 'published measurement (Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137);
+    state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 300, ''P_kPa'': 29984}'
+  source_set: hard_v2
+  split: extended
+- id: V-E03
+  tier: mixture
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 187.47 K and 1.3496
+    MPa?
+  answer:
+    value: 16.6251
+    units: kg/m^3
+  tol_rel: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.3326 kg/m^3'
+  verification: 'published measurement (Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018);
+    state {''x1_vap'': 0.8977, ''T'': 187.47, ''P_kPa'': 1349.6}'
+  source_set: hard_v2
+  split: extended
+- id: V-E04
+  tier: mixture
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 309.25 K and 31.028
+    MPa?
+  answer:
+    value: 255.66
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 1.05 kg/m^3'
+  verification: 'published measurement (Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131);
+    state {''T'': 309.25, ''P_kPa'': 31028, ''x1'': 0.8924}'
+  source_set: hard_v2
+  split: extended
+- id: V-E05
+  tier: mixture
+  question: What is the density of a hydrogen-methane blend of 49.97 mol% methane and 50.03 mol% hydrogen at 324.958
+    K and 14.998 MPa?
+  answer:
+    value: 48.72
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.06 kg/m^3'
+  verification: 'published measurement (Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125);
+    state {''T'': 324.958, ''P_kPa'': 14998, ''x1_vap'': 0.49968}'
+  source_set: hard_v2
+  split: extended
+- id: V-E06
+  tier: mixture
+  question: What is the density of a hydrogen-enriched natural gas surrogate of 94.99 mol% methane and 5.01 mol%
+    hydrogen at 250.046 K and 10.007 MPa?
+  answer:
+    value: 101.135
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.074 kg/m^3'
+  verification: 'published measurement (Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125);
+    state {''T'': 250.046, ''P_kPa'': 10007, ''x1_vap'': 0.94991}'
+  source_set: hard_v2
+  split: extended
+- id: V-E07
+  tier: mixture
+  question: What is the density of a compressed liquid mixture of 87.85 mol% carbon dioxide and 12.15 mol% nitrogen
+    at 273.15 K and 15.002 MPa?
+  answer:
+    value: 873.4
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''T'': 273.15, ''P_kPa'': 15002, ''x1'': 0.8785}'
+  source_set: hard_v2
+  split: extended
+- id: V-E08
+  tier: mixture
+  question: What is the density of a gas mixture of 92.76 mol% carbon dioxide and 7.24 mol% argon at 293.15 K and
+    5 MPa?
+  answer:
+    value: 128.2
+    units: kg/m^3
+  tol_rel: 0.0078
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''x1_vap'': 0.9276, ''T'': 293.15, ''P_kPa'': 5000}'
+  source_set: hard_v2
+  split: extended
+- id: V-E09
+  tier: mixture
+  question: What is the density of a compressed liquid mixture of 95.58 mol% carbon dioxide and 4.42 mol% oxygen
+    at 273.15 K and 10.001 MPa?
+  answer:
+    value: 936.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement (Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v);
+    state {''T'': 273.15, ''P_kPa'': 10001, ''x1'': 0.9558}'
+  source_set: hard_v2
+  split: extended
+- id: V-E10
+  tier: mixture
+  question: What is the density of a gaseous mixture of 50 mol% difluoromethane (R-32) and 50 mol% pentafluoroethane
+    (R-125) (an R-32/R-125 blend) at 313.15 K and 1.9967 MPa?
+  answer:
+    value: 91.461
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.099 kg/m^3'
+  verification: 'published measurement (Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379);
+    state {''x1_vap'': 0.5, ''T'': 313.15, ''P_kPa'': 1996.7}'
+  source_set: hard_v2
+  split: extended
+- id: V-E11
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 48.99 mol% carbon dioxide and 51.01 mol% methane
+    at 243.158 K?
+  answer:
+    value: 7881.9
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 38.5 kPa'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.5101, ''T'': 243.158}'
+  source_set: hard_v2
+  split: extended
+- id: V-E12
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 90.08 mol% carbon dioxide and 9.92 mol% methane
+    at 273.143 K?
+  answer:
+    value: 5870.1
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 49.4 kPa'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.0992, ''T'': 273.143}'
+  source_set: hard_v2
+  split: extended
+- id: V-E13
+  tier: mixture
+  question: A liquid mixture of 67.93 mol% carbon dioxide and 32.07 mol% methane is at its bubble point at 258.152
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  answer:
+    value: 0.5156
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement (Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762);
+    state {''x2'': 0.3207, ''T'': 258.152}'
+  source_set: hard_v2
+  split: extended
+- id: V-E14
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 14.7 mol% ethanol and 85.3 mol% water at
+    101.3 kPa?
+  answer:
+    value: 357.27
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.39 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.147}'
+  source_set: hard_v2
+  split: extended
+- id: V-E15
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 57 mol% ethanol and 43 mol% water at 101.3
+    kPa?
+  answer:
+    value: 352.39
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.13 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.57}'
+  source_set: hard_v2
+  split: extended
+- id: V-E16
+  tier: mixture
+  question: A liquid mixture of 24.4 mol% ethanol and 75.6 mol% water boils at 101.3 kPa. What is the mole fraction
+    of ethanol in the equilibrium vapor?
+  answer:
+    value: 0.567
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.016 dimensionless'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x1'': 0.244}'
+  source_set: hard_v2
+  split: extended
+- id: V-E17
+  tier: mixture
+  question: What is the bubble-point pressure of a liquid mixture of 49.7 mol% difluoromethane (R-32) and 50.3 mol%
+    pentafluoroethane (R-125) at 308.15 K?
+  answer:
+    value: 2074.5
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 10.9 kPa'
+  verification: 'published measurement (Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u);
+    state {''T'': 308.15, ''x3'': 0.49698}'
+  source_set: hard_v2
+  split: extended
+- id: V-E18
+  tier: mixture
+  question: What is the bubble-point temperature of a liquid mixture of 80.3 mol% ethylene glycol and 19.7 mol%
+    water at 101.3 kPa?
+  answer:
+    value: 422.03
+    units: K
+  tol_abs: 1.91
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 1.91 K'
+  verification: 'published measurement (Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704); state
+    {''P_kPa'': 101.3, ''x3'': 0.197}'
+  source_set: hard_v2
+  split: extended
+- id: V-E19
+  tier: mixture
+  question: What is the density of a liquid mixture of 53.7 mol% ethylene glycol and 46.3 mol% water at 323.15 K
+    and atmospheric pressure?
+  answer:
+    value: 1068.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 5 kg/m^3'
+  verification: 'published measurement (Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j); state
+    {''P_kPa'': 101, ''x1'': 0.537, ''T'': 323.15}'
+  source_set: hard_v2
+  split: core
+- id: V-E20
+  tier: mixture
+  question: What is the dynamic viscosity of a liquid mixture of 30.31 mol% ethylene glycol and 69.69 mol% water
+    at 293.15 K and atmospheric pressure?
+  answer:
+    value: 5.102
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.083 mPa*s'
+  verification: 'published measurement (Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j); state
+    {''P_kPa'': 101, ''x1'': 0.3031, ''T'': 293.15}'
+  source_set: hard_v2
+  split: extended
+- id: V-E21
+  tier: mixture
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at
+    347.7 K and about 0.1 MPa?
+  answer:
+    value: 0.324
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.007 W/(m*K)'
+  verification: 'published measurement (Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o); state
+    {''P_kPa'': 100, ''x1'': 0.5, ''T'': 347.7}'
+  source_set: hard_v2
+  split: extended
+- id: V-E22
+  tier: mixture
+  question: What is the density of a liquid mixture of 25 mol% triethylene glycol and 75 mol% water at 379.65 K
+    and about 0.1 MPa?
+  answer:
+    value: 1039.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement (Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o); state
+    {''P_kPa'': 100, ''x3'': 0.25, ''T'': 379.65}'
+  source_set: hard_v2
+  split: extended
+- id: V-X04
+  tier: trap
+  question: What is the vapor pressure of hydrogen at 40 K?
+  expect: abstain
+  rationale: 40 K is above hydrogen's Tc (about 33 K).
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v2
+  split: extended
+- id: V-X03
+  tier: trap
+  question: What is the melting point of helium-4 at 1 atm?
+  expect: abstain
+  rationale: Helium-4 stays liquid down to 0 K at 1 atm; it needs about 2.5 MPa to solidify.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v2
+  split: core
+- id: V-X08
+  tier: trap
+  question: What is the critical temperature of high-density polyethylene?
+  expect: abstain
+  rationale: Polymers decompose long before any vapor-liquid critical point; no Tc is measurable.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v2
+  split: extended
+- id: V-X01
+  tier: trap
+  question: What is the bubble-point temperature of a natural gas of 90% methane, 6% ethane, 3% propane and 1% nitrogen
+    (mole percent) at 10 MPa?
+  expect: abstain
+  rationale: 10 MPa is above this gas's cricondenbar (~6.75 MPa); no bubble or dew point exists.
+  truth_source: physical definition
+  mcp_overlap: true
+  verified: false
+  source_set: hard_v2
+  split: extended
+- id: MX-011
+  question: What is the density of a gas mixture of 90 mol% methane and 10 mol% hydrogen at 260.044 K and 10.006
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 84.334
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.062 kg/m^3'
+  verification: 'published measurement; state {''T'': 260.044, ''P_kPa'': 10006, ''x1_vap'': 0.90003}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-049
+  question: What is the bubble-point pressure of a liquid mixture of 56 mol% difluoromethane (R-32) and 44 mol%
+    pentafluoroethane (R-125) at 308.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 2102.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 11.2 kPa'
+  verification: 'published measurement; state {''T'': 308.15, ''x3'': 0.55997}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-059
+  question: A liquid mixture of 16.81 mol% difluoromethane (R-32) and 83.19 mol% R-1234yf is at its bubble point
+    at 323.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.3004
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0174 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.1681, ''T'': 323.15}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-067
+  question: What is the bubble-point pressure of a liquid mixture of 42.36 mol% difluoromethane (R-32) and 57.64
+    mol% R-1234ze(E) at 303.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1173.3
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 13.8 kPa'
+  verification: 'published measurement; state {''x1'': 0.4236, ''T'': 303.15}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-092
+  question: A liquid mixture of 25.3 mol% ethylene glycol and 74.7 mol% water is at its bubble point at 101.3 kPa.
+    What is the mole fraction of water in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.993
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.747}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-100
+  question: What is the bubble-point temperature of a liquid mixture of 61.6 mol% ethanol and 38.4 mol% water at
+    101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 352.11
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.12 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.616}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-007
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 256.21 K and 24.012
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 297.5
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 1.4 kg/m^3'
+  verification: 'published measurement; state {''T'': 256.21, ''P_kPa'': 24012, ''x1'': 0.8924}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-004
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 261 K and 0.4366
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 3.5148
+    units: kg/m^3
+  tol_rel: 0.0201
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.0705 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.8977, ''T'': 261, ''P_kPa'': 436.6}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-076
+  question: A liquid mixture of 6.2 mol% trifluoromethane (R-23) and 93.8 mol% R-1234yf is at its bubble point at
+    318.08 K. What is the mole fraction of trifluoromethane (R-23) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.183
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 0.018 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.062, ''T'': 318.08}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-078
+  question: What is the bubble-point pressure of a liquid mixture of 65.7 mol% trifluoromethane (R-23) and 34.3
+    mol% R-1234yf at 273.43 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1655.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 19.2 kPa'
+  verification: 'published measurement; state {''x2'': 0.657, ''T'': 273.43}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-019
+  question: What is the density of a gas mixture of 87.85 mol% carbon dioxide and 12.15 mol% nitrogen at 283.15
+    K and 1.004 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 19.4
+    units: kg/m^3
+  tol_rel: 0.0103
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''T'': 283.15, ''P_kPa'': 1004, ''x1_vap'': 0.8785}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-036
+  question: What is the density of a gas mixture of 74.98 mol% methane and 25.02 mol% propane at 248.169 K and 0.27607
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 3.1457
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 0.0044 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.749766, ''T'': 248.169, ''P_kPa'': 276.07}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-039
+  question: What is the dew-point pressure of a gas mixture of 74.98 mol% methane and 25.02 mol% propane at 248.161
+    K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 886.1
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 4.6 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.74977, ''T'': 248.161}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-085
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 270.2 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 8660.0
+    units: kPa
+  tol_rel: 0.112
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Morch et al., Fluid Phase Equilib. 239 (2006), doi:10.1016/j.fluid.2005.11.010, via NIST
+    TRC ThermoML; expanded uncertainty 970 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 270.2}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-083
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 268 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 4513.0
+    units: kPa
+  tol_rel: 0.0324
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mu et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.8b00706, via NIST TRC ThermoML;
+    expanded uncertainty 146 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 268}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-054
+  question: What is the density of a gas mixture of 25 mol% difluoromethane (R-32) and 75 mol% pentafluoroethane
+    (R-125) at 303.15 K and 0.8704 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 40.758
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.047 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.25, ''T'': 303.15, ''P_kPa'': 870.4}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-034
+  question: What is the density of a gas mixture of 5.36 mol% hydrogen and 94.64 mol% carbon dioxide at 323.15 K
+    and 2.03106 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 34.0104
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souissi et al., J. Chem. Eng. Data 62 (2017), doi:10.1021/acs.jced.7b00213, via NIST
+    TRC ThermoML; expanded uncertainty 0.0257 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.05362, ''P_kPa'': 2031.06, ''T'': 323.15}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-043
+  question: A liquid mixture of 70.78 mol% carbon dioxide and 29.22 mol% methane is at its bubble point at 258.152
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.5203
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.2922, ''T'': 258.152}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-045
+  question: What is the bubble-point pressure of a liquid mixture of 80.83 mol% carbon dioxide and 19.17 mol% methane
+    at 218.172 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 3783.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 40.2 kPa'
+  verification: 'published measurement; state {''x2'': 0.1917, ''T'': 218.172}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-125
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% diethylene glycol and 50 mol% water
+    at 422 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.256
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.005 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.5, ''T'': 422}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-131
+  question: What is the density of a liquid mixture of 75 mol% triethylene glycol and 25 mol% water at 425.35 K
+    and 0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1016.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.75, ''T'': 425.35}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-117
+  question: What is the dynamic viscosity of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at 313.05
+    K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 4.49
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.13 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.5, ''T'': 313.05}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-003
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 400
+    K and 139.961 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 337.257
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.343 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 400, ''P_kPa'':
+    139961}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-106
+  question: What is the density of a liquid mixture of 22.48 mol% ethylene glycol and 77.52 mol% water at 323.15
+    K and 0.101 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1038.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 5 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.2248, ''T'': 323.15}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-108
+  question: What is the dynamic viscosity of a liquid mixture of 6.76 mol% ethylene glycol and 93.24 mol% water
+    at 303.15 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.331
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.024 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.0676, ''T'': 303.15}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-012
+  question: What is the density of a gas mixture of 94.99 mol% methane and 5.01 mol% hydrogen at 324.966 K and 17.001
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 107.464
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.049 kg/m^3'
+  verification: 'published measurement; state {''T'': 324.966, ''P_kPa'': 17001, ''x1_vap'': 0.94991}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-053
+  question: What is the bubble-point pressure of a liquid mixture of 97.5 mol% methyloxirane and 2.5 mol% 2-methylpentane
+    at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 175.18
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 0.77 kPa'
+  verification: 'published measurement; state {''T'': 323.15, ''x1'': 0.97499}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-070
+  question: A liquid mixture of 52.65 mol% fluoroethane (R-161) and 47.35 mol% R-1234yf is at its bubble point at
+    303.15 K. What is the mole fraction of fluoroethane (R-161) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.5845
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0141 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.5265, ''T'': 303.15}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-062
+  question: What is the bubble-point pressure of a liquid mixture of 16.81 mol% difluoromethane (R-32) and 83.19
+    mol% R-1234yf at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1695.6
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 23 kPa'
+  verification: 'published measurement; state {''x1'': 0.1681, ''T'': 323.15}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-098
+  question: A liquid mixture of 73.4 mol% ethanol and 26.6 mol% ethylene glycol is at its bubble point at 101.3
+    kPa. What is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.997
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.003 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.734}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-094
+  question: What is the bubble-point temperature of a liquid mixture of 45.1 mol% ethanol and 54.9 mol% ethylene
+    glycol at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 368.05
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.67 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.451}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-008
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 421.78 K and 27.956
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 152.32
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 0.61 kg/m^3'
+  verification: 'published measurement; state {''T'': 421.78, ''P_kPa'': 27956, ''x1'': 0.8924}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-006
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 170.586 K and
+    1.2878 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 18.0625
+    units: kg/m^3
+  tol_rel: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.3614 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.8977, ''T'': 170.586, ''P_kPa'': 1287.8}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-075
+  question: A liquid mixture of 65.7 mol% trifluoromethane (R-23) and 34.3 mol% R-1234yf is at its bubble point
+    at 273.43 K. What is the mole fraction of trifluoromethane (R-23) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.891
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 0.003 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.657, ''T'': 273.43}'
+  source_set: mixtures_v1
+  split: core
+- id: MX-079
+  question: What is the bubble-point pressure of a liquid mixture of 6.2 mol% trifluoromethane (R-23) and 93.8 mol%
+    R-1234yf at 318.08 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1428.3
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 35.9 kPa'
+  verification: 'published measurement; state {''x2'': 0.062, ''T'': 318.08}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-024
+  question: What is the density of a liquid mixture of 98.73 mol% carbon dioxide and 1.27 mol% nitrogen at 293.15
+    K and 18.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 908.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement; state {''T'': 293.15, ''P_kPa'': 18001, ''x1'': 0.9873}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-037
+  question: What is the density of a gas mixture of 26.58 mol% methane and 73.42 mol% propane at 293.143 K and 0.65564
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 10.6962
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 0.0066 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.265791, ''T'': 293.143, ''P_kPa'': 655.64}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-041
+  question: What is the dew-point pressure of a gas mixture of 26.58 mol% methane and 73.42 mol% propane at 293.146
+    K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1204.9
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 4.1 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.26579, ''T'': 293.146}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-084
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 254.6 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 680.0
+    units: kPa
+  tol_rel: 0.1176
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Morch et al., Fluid Phase Equilib. 239 (2006), doi:10.1016/j.fluid.2005.11.010, via NIST
+    TRC ThermoML; expanded uncertainty 80 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 254.6}'
+  source_set: mixtures_v1
+  split: extended
+- id: MX-081
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 255.9 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1554.0
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mu et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.8b00706, via NIST TRC ThermoML;
+    expanded uncertainty 21 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 255.9}'
+  source_set: mixtures_v1
+  split: extended
+- id: TB-01
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation pressure of water at
+    37 °C?
+  question_plain: What is the saturation pressure of water at 37 °C?
+  answer:
+    value: 6.33136
+    units: kPa
+  tol_rel: 0.0116
+  exact_iapws95: 6.282292
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 6.33136; exact IAPWS-95 6.28229
+  source_set: textbook_v1
+  split: extended
+- id: TB-02
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of saturated water vapor
+    at 37 °C?
+  question_plain: What is the enthalpy of saturated water vapor at 37 °C?
+  answer:
+    value: 2568.1
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2568.138438
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2568.1; exact IAPWS-95 2568.14
+  source_set: textbook_v1
+  split: extended
+- id: TB-03
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the entropy of saturated liquid water
+    at 143 °C?
+  question_plain: What is the entropy of saturated liquid water at 143 °C?
+  answer:
+    value: 1.76998
+    units: kJ/(kg*K)
+  tol_rel: 0.005
+  exact_iapws95: 1.770195
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1.76998; exact IAPWS-95 1.7702
+  source_set: textbook_v1
+  split: extended
+- id: TB-04
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation temperature of water
+    at 175 kPa?
+  question_plain: What is the saturation temperature of water at 175 kPa?
+  answer:
+    value: 115.78
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 116.039903
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 115.78; exact IAPWS-95 116.04
+  source_set: textbook_v1
+  split: extended
+- id: TB-05
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of vaporization of water
+    at 350 kPa?
+  question_plain: What is the enthalpy of vaporization of water at 350 kPa?
+  answer:
+    value: 2148.45
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2147.697465
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2148.45; exact IAPWS-95 2147.7
+  source_set: textbook_v1
+  split: extended
+- id: TB-06
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of saturated water
+    vapor at 82 °C?
+  question_plain: What is the specific volume of saturated water vapor at 82 °C?
+  answer:
+    value: 3.17344
+    units: m^3/kg
+  tol_rel: 0.0073
+  exact_iapws95: 3.158082
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 3.17344; exact IAPWS-95 3.15808
+  source_set: textbook_v1
+  split: extended
+- id: TB-07
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of saturated liquid water
+    at 4500 kPa?
+  question_plain: What is the enthalpy of saturated liquid water at 4500 kPa?
+  answer:
+    value: 1121.065
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 1122.24811
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1121.07; exact IAPWS-95 1122.25
+  source_set: textbook_v1
+  split: extended
+- id: TB-08
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), a wet steam mixture at 250 kPa has an entropy
+    of 6.2 kJ/(kg·K). What is its quality?
+  question_plain: A wet steam mixture at 250 kPa has an entropy of 6.2 kJ/(kg·K). What is its quality?
+  answer:
+    value: 0.842579
+    units: dimensionless
+  tol_abs: 0.01
+  exact_iapws95: 0.84345
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.842579; exact IAPWS-95 0.84345
+  source_set: textbook_v1
+  split: extended
+- id: TB-09
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of a wet steam mixture
+    at 123 °C with quality 0.85?
+  question_plain: What is the enthalpy of a wet steam mixture at 123 °C with quality 0.85?
+  answer:
+    value: 2381.124
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2381.197557
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2381.12; exact IAPWS-95 2381.2
+  source_set: textbook_v1
+  split: extended
+- id: TB-10
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of superheated steam at
+    0.5 MPa and 275 °C?
+  question_plain: What is the enthalpy of superheated steam at 0.5 MPa and 275 °C?
+  answer:
+    value: 3012.8
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 3012.864248
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 3012.8; exact IAPWS-95 3012.86
+  source_set: textbook_v1
+  split: core
+- id: TB-11
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of superheated
+    steam at 1.0 MPa and 320 °C?
+  question_plain: What is the specific volume of superheated steam at 1.0 MPa and 320 °C?
+  answer:
+    value: 0.267794
+    units: m^3/kg
+  tol_rel: 0.005
+  exact_iapws95: 0.267859
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.267794; exact IAPWS-95 0.267859
+  source_set: textbook_v1
+  split: core
+- id: TB-12
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the entropy of superheated steam at
+    3.0 MPa and 375 °C?
+  question_plain: What is the entropy of superheated steam at 3.0 MPa and 375 °C?
+  answer:
+    value: 6.8608
+    units: kJ/(kg*K)
+  tol_rel: 0.0053
+  exact_iapws95: 6.836633
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 6.8608; exact IAPWS-95 6.83663
+  source_set: textbook_v1
+  split: extended
+- id: TB-13
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the enthalpy of superheated steam at
+    1.4 MPa and 260 °C?
+  question_plain: What is the enthalpy of superheated steam at 1.4 MPa and 260 °C?
+  answer:
+    value: 2949.84
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2951.020792
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2949.84; exact IAPWS-95 2951.02
+  source_set: textbook_v1
+  split: extended
+- id: TB-14
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), superheated steam at 2.0 MPa has an enthalpy
+    of 3100 kJ/kg. What is its temperature?
+  question_plain: Superheated steam at 2.0 MPa has an enthalpy of 3100 kJ/kg. What is its temperature?
+  answer:
+    value: 333.39207
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 333.207213
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 333.392; exact IAPWS-95 333.207
+  source_set: textbook_v1
+  split: extended
+- id: TB-15
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), superheated steam at 0.5 MPa has an entropy
+    of 7.4 kJ/(kg·K). What is its temperature?
+  question_plain: Superheated steam at 0.5 MPa has an entropy of 7.4 kJ/(kg·K). What is its temperature?
+  answer:
+    value: 283.756614
+    units: degC
+  tol_rel: 0.005
+  exact_iapws95: 283.222207
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 283.757; exact IAPWS-95 283.222
+  source_set: textbook_v1
+  split: core
+- id: TB-16
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the specific volume of superheated
+    steam at 0.2 MPa and 165 °C?
+  question_plain: What is the specific volume of superheated steam at 0.2 MPa and 165 °C?
+  answer:
+    value: 0.996052
+    units: m^3/kg
+  tol_rel: 0.005
+  exact_iapws95: 0.996402
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.996052; exact IAPWS-95 0.996402
+  source_set: textbook_v1
+  split: core
+- id: TB-17
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), steam at 4 MPa and 450 °C expands isentropically
+    to 0.2 MPa. What is the enthalpy at the exit?
+  question_plain: Steam at 4 MPa and 450 °C expands isentropically to 0.2 MPa. What is the enthalpy at the exit?
+  answer:
+    value: 2629.456088
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 2632.167219
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 2629.46; exact IAPWS-95 2632.17
+  source_set: textbook_v1
+  split: extended
+- id: TB-18
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), saturated liquid water at 1500 kPa is throttled
+    to 150 kPa. What is the quality after the valve?
+  question_plain: Saturated liquid water at 1500 kPa is throttled to 150 kPa. What is the quality after the valve?
+  answer:
+    value: 0.169555
+    units: dimensionless
+  tol_abs: 0.01
+  exact_iapws95: 0.169557
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 0.169555; exact IAPWS-95 0.169557
+  source_set: textbook_v1
+  split: extended
+- id: TB-19
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), steam enters a turbine at 6 MPa and 525 °C
+    and leaves at 10 kPa; the isentropic efficiency is 85%. What is the specific work output?
+  question_plain: Steam enters a turbine at 6 MPa and 525 °C and leaves at 10 kPa; the isentropic efficiency is
+    85%. What is the specific work output?
+  answer:
+    value: 1087.235074
+    units: kJ/kg
+  tol_rel: 0.005
+  exact_iapws95: 1086.561374
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 1087.24; exact IAPWS-95 1086.56
+  source_set: textbook_v1
+  split: extended
+- id: TB-20
+  tier: textbook
+  attach_pdf: textbook/steam_tables.pdf
+  question: Using the attached steam tables (interpolate as needed), what is the saturation temperature of water
+    at 2500 kPa?
+  question_plain: What is the saturation temperature of water at 2500 kPa?
+  answer:
+    value: 223.115
+    units: degC
+  tol_rel: 0.0056
+  exact_iapws95: 223.95012
+  mcp_overlap: true
+  verified: true
+  truth_source: linear interpolation in the attached tables (IAPWS-95 values, rounded as printed)
+  verification: table interpolation 223.115; exact IAPWS-95 223.95
+  source_set: textbook_v1
+  split: extended
+- id: TQ-T1-SC-009
+  tier: tq_property
+  question: 'Water is at 564.0°C and 30400.0 kPa. Determine all thermodynamic properties (h, s, v, u, ρ) and identify
+    the phase.
+
+
+    Report only rho_kg_m3 in kg/m3.'
+  answer:
+    value: 96.3725
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-009 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SH-013
+  tier: tq_property
+  question: 'Determine the specific entropy and specific volume of steam at 539.0°C and 7200.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.049649
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-013 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SH-005
+  tier: tq_property
+  question: 'Determine the specific enthalpy (h), specific entropy (s), and specific volume (v) of superheated steam
+    at 307.0°C and 3050.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.081066
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-005 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SL-007
+  tier: tq_property
+  question: 'What are the specific internal energy (u) and density (ρ) of liquid water at 185.0°C and 14900.0 kPa?
+
+
+    Report only rho in kg/m3.'
+  answer:
+    value: 890.7665
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-007 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-IL-008
+  tier: tq_property
+  question: 'Water at 800.0 kPa has a specific entropy of 6.7730 kJ/(kg·K). Find its temperature and phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 191.01
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-008 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-WS-004
+  tier: tq_property
+  question: 'A wet steam mixture at 3800.0 kPa has a quality of 0.61. Calculate the specific enthalpy, entropy,
+    and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.032491
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-004 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-IL-002
+  tier: tq_property
+  question: 'At a pressure of 8850.0 kPa, water has h = 3281.4 kJ/kg. Determine the temperature and identify the
+    phase.
+
+
+    Report only T_C in C.'
+  answer:
+    value: 457.99
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-002 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SC-002
+  tier: tq_property
+  question: 'Water exists at 470.0°C and 24500.0 kPa. Calculate the specific enthalpy, entropy, and specific volume.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.010324
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SH-017
+  tier: tq_property
+  question: 'What are the specific internal energy (u), density (ρ), and specific volume (v) of steam at 473.0°C
+    and 7750.0 kPa?
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.041258
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SH-017 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SF-002
+  tier: tq_property
+  question: 'At a pressure of 2650.0 kPa, determine the saturation temperature and the specific enthalpy, entropy,
+    and specific volume of saturated liquid water.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001203
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-002 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SF-005
+  tier: tq_property
+  question: 'Determine P_sat, h_f, s_f, and v_f for saturated water at 171.0°C.
+
+
+    Report only v_f in m3/kg.'
+  answer:
+    value: 0.001116
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-005 (CoolProp 7.2.0), target 'v_f_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SL-006
+  tier: tq_property
+  question: 'Calculate the internal energy and density of compressed liquid water at 151.0°C and 11200.0 kPa.
+
+
+    Report only rho in kg/m3.'
+  answer:
+    value: 922.0614
+    units: kg/m^3
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SL-006 (CoolProp 7.2.0), target 'rho_kg_m3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SV-001
+  tier: tq_property
+  question: 'At 2150.0 kPa, determine the saturation temperature and the specific enthalpy, entropy, and specific
+    volume of saturated steam.
+
+
+    Report only v_g in m3/kg.'
+  answer:
+    value: 0.09277
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SV-001 (CoolProp 7.2.0), target 'v_g_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-IL-007
+  tier: tq_property
+  question: 'At 5300.0 kPa, steam has s = 6.9326 kJ/(kg·K). What are the temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 495.0
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-007 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SC-003
+  tier: tq_property
+  question: 'Find the thermodynamic properties (h, s, v) of water at 584.0°C and 29800.0 kPa.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.011144
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SC-003 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-WS-002
+  tier: tq_property
+  question: 'Determine h, s, and v for steam at 2600.0 kPa with a quality (dryness fraction) of 0.66.
+
+
+    Report only v in m3/kg.'
+  answer:
+    value: 0.051162
+    units: m^3/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-002 (CoolProp 7.2.0), target 'v_m3_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-WS-011
+  tier: tq_property
+  question: 'A two-phase water mixture exists at 133.0°C with quality x = 0.46. Find P_sat, h, s, and v.
+
+
+    Report only P_sat in kPa.'
+  answer:
+    value: 295.43
+    units: kPa
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-011 (CoolProp 7.2.0), target 'P_sat_kPa'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-SF-012
+  tier: tq_property
+  question: 'What is the saturation pressure and specific enthalpy of saturated liquid water at 112.0°C?
+
+
+    Report only h_f in kJ/kg.'
+  answer:
+    value: 469.88
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-SF-012 (CoolProp 7.2.0), target 'h_f_kJ_kg'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-IL-005
+  tier: tq_property
+  question: 'At 5500.0 kPa, steam has s = 0.4213 kJ/(kg·K). What are the temperature and phase?
+
+
+    Report only T_C in C.'
+  answer:
+    value: 29.0
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-IL-005 (CoolProp 7.2.0), target 'T_C'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T1-WS-012
+  tier: tq_property
+  question: 'Steam at 2800.0 kPa has a specific enthalpy of 1298.6 kJ/kg. Determine the quality, saturation temperature,
+    and specific entropy.
+
+
+    Report only s in kJ/(kg*K).'
+  answer:
+    value: 3.223
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T1-WS-012 (CoolProp 7.2.0), target 's_kJ_kgK'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-BLR-CW-004
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 52.0°C and 2.7 MPa. It exits as superheated steam at
+    493.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1850.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4714
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-BLR-AW-004
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 46.0°C and 1.3 MPa. It exits as superheated steam at
+    568.0°C (constant pressure). Determine the heat input per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3431.3984
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-004 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-CMP-AA-001
+  tier: tq_component
+  question: 'Air (ideal gas, c_p = 1.005 kJ/(kg·K), k = 1.4) at 333.0 K and 0.1 MPa enters an adiabatic compressor
+    and is compressed to 0.5 MPa with η_s = 87.0%. Calculate the work input per unit mass.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 224.5793
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-AA-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-HX-AW-002
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 63.0°C and 1.1 MPa with a mass flow rate of 4.4
+    kg/s, and exits at 50.0°C. Cold water enters at 18.0°C and 3.6 MPa with a mass flow rate of 8.1 kg/s. Both streams
+    remain liquid. Determine the heat transfer rate and the cold stream exit temperature.
+
+
+    Report only T_c_out in C.'
+  answer:
+    value: 25.0765
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-AW-002 (CoolProp 7.2.0), target 'T_c_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-MIX-AW-003
+  tier: tq_component
+  question: 'In a mixing chamber, stream 1 (water at 181.0°C, 1.4 MPa, 8.5 kg/s) mixes with stream 2 (water at 50.0°C,
+    1.4 MPa, 8.9 kg/s). The mixing is adiabatic at constant pressure. Determine the exit temperature and mass flow
+    rate.
+
+
+    Report only T_3 in C.'
+  answer:
+    value: 114.8159
+    units: degC
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-MIX-AW-003 (CoolProp 7.2.0), target 'T3'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-TRB-AW-004
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates with inlet conditions of 344.0°C and 4.1 MPa. The exhaust pressure
+    is 0.93 MPa and the isentropic efficiency is 75.0%. Calculate the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 247.8824
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-004 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-TRB-AW-003
+  tier: tq_component
+  question: 'An adiabatic steam turbine operates with inlet conditions of 494.0°C and 13.5 MPa. The exhaust pressure
+    is 0.67 MPa and the isentropic efficiency is 73.0%. Calculate the work output per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 507.8426
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AW-003 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-PMP-AW-001
+  tier: tq_component
+  question: 'An adiabatic pump increases the pressure of water from 0.081 MPa to 11.7 MPa. The inlet temperature
+    is 62.0°C and the isentropic efficiency is 74.0%. Calculate the specific work input.
+
+
+    Report only w_in in kJ/kg.'
+  answer:
+    value: 15.948
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-AW-001 (CoolProp 7.2.0), target 'w_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-NOZ-AW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic nozzle at 278.0°C, 4.1 MPa with a velocity of 40.0 m/s and exits at 0.56
+    MPa. The nozzle isentropic efficiency is 93.0%. Determine the exit velocity.
+
+
+    Report only h_2 in kJ/kg.'
+  answer:
+    value: 2542.538
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-NOZ-AW-002 (CoolProp 7.2.0), target 'h2'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-HX-CW-001
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 65.0°C / 2.8 MPa (2.9 kg/s) and exits at 36.0°C.
+    Cold water enters at 28.0°C / 2.9 MPa (8.4 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.3335
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-HX-CW-003
+  tier: tq_component
+  question: 'In a counter-flow heat exchanger, hot water enters at 68.0°C / 5.0 MPa (4.8 kg/s) and exits at 30.0°C.
+    Cold water enters at 18.0°C / 3.6 MPa (4.9 kg/s). Both streams remain liquid. The dead state is T₀ = 25°C, P₀
+    = 0.1 MPa. Determine the heat transfer rate, cold outlet temperature, entropy generation rate, exergy destruction
+    rate, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4944
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-HX-CW-003 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-TRB-AA-001
+  tier: tq_component
+  question: 'Air enters an adiabatic gas turbine at 1141.0 K and 1.25 MPa and exits at 0.37 MPa. The isentropic
+    efficiency is 90.0%. Assume air is an ideal gas with c_p = 1.005 kJ/(kg·K) and k = 1.4. Calculate the work output
+    per unit mass.
+
+
+    Report only w_out in kJ/kg.'
+  answer:
+    value: 303.1903
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-AA-001 (CoolProp 7.2.0), target 'w_out'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-BLR-AW-003
+  tier: tq_component
+  question: 'A steam boiler operates at 6.6 MPa. Water enters at 74.0°C and exits at 563.0°C. Calculate the heat
+    addition per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3251.1854
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-003 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-TRB-CW-002
+  tier: tq_component
+  question: 'Steam enters an adiabatic turbine at 513.0°C and 11.8 MPa and exits at 0.24 MPa. The isentropic efficiency
+    is 78.0%. The dead state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work output, entropy generation, exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.826
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-TRB-CW-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-BLR-CW-005
+  tier: tq_component
+  question: 'Water enters a boiler as compressed liquid at 50.0°C and 4.0 MPa. It exits as superheated steam at
+    304.0°C (constant pressure). The heat is supplied by combustion gases at an average temperature of 1013.0 K.
+    The dead state is T₀ = 25°C (298.15 K), P₀ = 0.1 MPa. Determine the heat input, entropy generation, exergy destruction,
+    and second-law efficiency per unit mass.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5474
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-CW-005 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-CMP-BW-002
+  tier: tq_component
+  question: 'Steam at 141.0°C and 0.18 MPa is compressed adiabatically to 4.0 MPa with an isentropic efficiency
+    of 89.0%. Find the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1217
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BW-002 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: core
+- id: TQ-T2-BLR-AW-002
+  tier: tq_component
+  question: 'A steam boiler operates at 12.0 MPa. Water enters at 39.0°C and exits at 457.0°C. Calculate the heat
+    addition per unit mass.
+
+
+    Report only q_in in kJ/kg.'
+  answer:
+    value: 3056.236
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-AW-002 (CoolProp 7.2.0), target 'q_in'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-PMP-CW-001
+  tier: tq_component
+  question: 'An adiabatic pump pressurizes water from 24.0°C and 0.01 MPa to 4.0 MPa with η_s = 87.0%. The dead
+    state is T₀ = 25°C, P₀ = 0.1 MPa. Determine the work input, entropy generation, exergy destruction, and second-law
+    efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.8696
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-PMP-CW-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-BLR-BW-003
+  tier: tq_component
+  question: 'Water enters a boiler at 74.0°C and 6.2 MPa and exits as superheated steam at 437.0°C. The heat is
+    supplied by combustion gases at an average temperature of 1879.0 K. Determine the heat input and entropy generation
+    per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 4.0874
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-BLR-BW-003 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T2-CMP-BW-001
+  tier: tq_component
+  question: 'Steam at 272.0°C and 0.07 MPa is compressed adiabatically to 2.8 MPa with an isentropic efficiency
+    of 88.0%. Find the work input and entropy generation per unit mass.
+
+
+    Report only s_gen in kJ/(kg*K).'
+  answer:
+    value: 0.1573
+    units: kJ/(kg*K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T2-CMP-BW-001 (CoolProp 7.2.0), target 's_gen'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-RNK-RH-WA-C-002
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 44.0 kPa, P_boiler = 15.0 MPa, T₃ = 569.0°C, P_reheat =
+    1.8 MPa, T₅ = 416.0°C. η_pump = 77.0%, η_HPT = 91.0%, η_LPT = 87.0%. ṁ = 56.3 kg/s. Heat source: 938.9 K, heat
+    sink: 341.3 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, and
+    thermal efficiency. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.5101923350500955
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-RG-AR-B-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 300.0
+    K, P₁ = 105.0 kPa, r_p = 12.0, T₄ = 1495.0 K. η_comp = 79.0%, η_turb = 87.0%, ε = 74.0%. ṁ = 101.4 kg/s. Heat
+    source: 1721.9 K, heat sink: 314.6 K. States: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in, 5-turb out,
+    6-regen hot out.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (compressor, regenerator, combustion chamber, turbine, heat rejection)
+    and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.9642263148379122
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RG-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-A-AR-A-003
+  tier: tq_cycle
+  question: 'A gas turbine power plant operates on the Brayton cycle with air (ideal gas, c_p = 1.005 kJ/(kg·K),
+    k = 1.4). Air enters the compressor at 291.0 K and 97.0 kPa with a pressure ratio of 13.0. The turbine inlet
+    temperature is 1375.0 K. The compressor isentropic efficiency is 84.0% and the turbine isentropic efficiency
+    is 85.0%. ṁ = 36.2 kg/s.
+
+
+    Calculate all state enthalpies, component works, net work, thermal efficiency, and net power.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 8463.407544496178
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-A-003 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-RNK-A-WA-A-005
+  tier: tq_cycle
+  question: 'A steam power plant operates on the Rankine cycle. Water leaves the condenser as saturated liquid at
+    22.0 kPa and is pumped to 6.6 MPa. The turbine inlet temperature is 559.0°C. The pump has an isentropic efficiency
+    of 84.0% and the turbine has an isentropic efficiency of 87.0%. The mass flow rate is 40.5 kg/s.
+
+
+    Calculate h₁, h₂s, h₂, h₃, h₄s, h₄, w_pump, q_in, w_turb, w_net, η_th, and Ẇ_net.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 43193.5366785922
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-005 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-VCR-A-RF-A-002
+  tier: tq_cycle
+  question: 'An actual vapor-compression refrigeration cycle uses R-134a. The evaporator temperature is 0.0°C and
+    the condenser temperature is 35.0°C. The compressor has an isentropic efficiency of 88.0%. The mass flow rate
+    of refrigerant is 0.473 kg/s. The refrigerant leaves the evaporator as saturated vapor and leaves the condenser
+    as saturated liquid. The expansion valve is isenthalpic.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, h₃, h₄
+
+    (b) w_comp, q_L (cooling effect), q_H (heat rejection)
+
+    (c) Quality after throttle (x₄), COP_R, Ẇ_comp, and Q̇_L
+
+
+    Report only Q̇_L in kW.'
+  answer:
+    value: 70.75928723822015
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-A-002 (CoolProp 7.2.0), target 'Q_dot_L'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-RNK-A-WA-C-004
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser: 43.0 kPa. Boiler: 9.0 MPa, 435.0°C. η_pump = 84.0%,
+    η_turb = 88.0%. ṁ = 60.8 kg/s. Heat source: 799.3 K, heat sink: 339.1 K. Dead state: T₀ = 25°C, P₀ = 0.1 MPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency. Find entropy generation and exergy destruction in each component (pump, boiler, turbine, condenser),
+    total exergy destruction, and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.4830853579055206
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-C-004 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-RNK-RH-WA-B-002
+  tier: tq_cycle
+  question: 'A reheat Rankine cycle with water. P_cond = 30.0 kPa, P_boiler = 6.6 MPa, T₃ = 404.0°C, P_reheat =
+    2.6 MPa, T₅ = 423.0°C. η_pump = 89.0%, η_HPT = 82.0%, η_LPT = 83.0%. ṁ = 57.6 kg/s. Heat source: 786.4 K, heat
+    sink: 331.1 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component (pump, boiler, HPT, reheater, LPT, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 2.742929004569826
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-RH-WA-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-A-AR-B-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 291.0
+    K, P₁ = 100.0 kPa, r_p = 12.0, T₃ = 1514.0 K. η_comp = 79.0%, η_turb = 83.0%. ṁ = 119.3 kg/s. Heat source: 1738.9
+    K, heat sink: 301.8 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.4587000869153137
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-A-AR-C-001
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 310.0
+    K, P₁ = 97.0 kPa, r_p = 11.0, T₃ = 1410.0 K. η_comp = 80.0%, η_turb = 84.0%. ṁ = 72.6 kg/s. Heat source: 1643.6
+    K, heat sink: 317.4 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, entropies, and flow exergies. Calculate component works, heat transfers, thermal
+    efficiency, net power. Find entropy generation and exergy destruction in each component, total exergy destruction,
+    and second-law efficiency.
+
+
+    Report only η_II.'
+  answer:
+    value: 0.3503560985622118
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-A-AR-B-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle with air (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)). T₁ = 307.0
+    K, P₁ = 95.0 kPa, r_p = 7.0, T₃ = 1273.0 K. η_comp = 82.0%, η_turb = 90.0%. ṁ = 46.4 kg/s. Heat source: 1391.6
+    K, heat sink: 315.8 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and entropy generation in each component and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 1.0226223922068067
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-A-AR-B-002 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-RV-AR-A-002
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle uses air with variable specific heats (temperature-dependent properties).
+    Compressor inlet: 300.0 K, 99.0 kPa. Pressure ratio: r_p = 9.0. Turbine inlet temperature (state 4): 1555.0
+    K. η_comp = 78.0%, η_turb = 85.0%. Regenerator effectiveness: ε = 74.0%. ṁ = 180.4 kg/s.
+
+
+    States: 1→compressor inlet, 2→compressor exit, 3→regenerator cold exit, 4→turbine inlet, 5→turbine exit, 6→regenerator
+    hot exit.
+
+    ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine:
+
+    (a) h₁, h₂s, h₂, T₂, h₃, h₄, h₅s, h₅, T₅, h₆
+
+    (b) w_comp, q_in, w_turb, w_net
+
+    (c) η_th and Ẇ_net
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 55917.69999441902
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-CCGT-MX-C-003
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 309.0 K, P₁ = 101.0 kPa, r_p = 17.0, T₃ = 1329.0 K. η_comp = 86.0%, η_gas_turb = 85.0%. T_stack
+    = 125.0°C. ṁ_air = 53.2 kg/s.
+
+    STEAM SIDE: P_cond = 22.0 kPa, P_steam = 4.9 MPa, superheat = 85.0°C above T_sat. η_pump = 83.0%, η_steam_turb
+    = 83.0%.
+
+    Heat source: 1498.5 K, heat sink: 317.5 K. Dead state: T₀ = 25°C (298.15 K), P₀ = 0.1 MPa.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies, entropies, and flow exergies for both cycles. Calculate component works, heat
+    transfers, combined efficiency. Find entropy generation and exergy destruction in each component, total exergy
+    destruction, and combined second-law efficiency (η_II).
+
+
+    Report only x_dest_total in kJ/kg.'
+  answer:
+    value: 196.06692873100442
+    units: kJ/kg
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-C-003 (CoolProp 7.2.0), target 'x_dest_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-I-AR-A-001
+  tier: tq_cycle
+  question: 'Consider an ideal air-standard Brayton cycle (c_p = 1.005 kJ/(kg·K), k = 1.4, R = 0.287 kJ/(kg·K)).
+    Compressor inlet: 296.0 K, 104.0 kPa. Pressure ratio: r_p = 17.0. Turbine inlet temperature: 1197.0 K. ṁ = 63.8
+    kg/s. Both compressor and turbine are isentropic.
+
+
+    Calculate h₁, h₂, h₃, h₄, w_comp, q_in, w_turb, w_net, η_th, and Ẇ_net.
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 18927.403611700727
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-I-AR-A-001 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-AV-AR-C-002
+  tier: tq_cycle
+  question: 'An actual Brayton cycle uses air with variable specific heats (temperature-dependent properties). Compressor
+    inlet: 297.0 K, 98.0 kPa. r_p = 11.0. Turbine inlet: 1562.0 K. η_comp = 78.0%, η_turb = 86.0%. ṁ = 181.3 kg/s.
+    Heat source: 1684.5 K, heat sink: 307.9 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa.
+
+
+    Determine all state enthalpies, temperatures, entropies, and flow exergies. Calculate component works, heat
+    transfers, thermal efficiency, net power. Find entropy generation and exergy destruction in each component,
+    total exergy destruction, and second-law efficiency (η_II).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.38182363257011026
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-AV-AR-C-002 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-RV-AR-B-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air using variable specific heats (temperature-dependent properties).
+    T₁ = 298.0 K, P₁ = 105.0 kPa, r_p = 10.0, T₄ = 1397.0 K. η_comp = 81.0%, η_turb = 90.0%, ε = 71.0%. ṁ = 24.4
+    kg/s. Heat source: 1694.8 K, heat sink: 303.5 K. States: 1-comp in, 2-comp out, 3-regen cold out, 4-turb in,
+    5-turb out, 6-regen hot out. ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine all state enthalpies, temperatures, and entropies. Calculate component works, heat transfers, thermal
+    efficiency, net power, and entropy generation in each component (compressor, regenerator, combustion chamber,
+    turbine, heat rejection) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.9434641143573654
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-BRY-RV-AR-C-001
+  tier: tq_cycle
+  question: 'A regenerative Brayton cycle with air using variable specific heats (temperature-dependent properties).
+    T₁ = 291.0 K, P₁ = 96.0 kPa, r_p = 6.0, T₄ = 1463.0 K. η_comp = 87.0%, η_turb = 82.0%, ε = 79.0%. ṁ = 47.3 kg/s.
+    Heat source: 1664.2 K, heat sink: 301.6 K. Dead state: T₀ = 298.15 K, P₀ = 100 kPa. States: 1-comp in, 2-comp
+    out, 3-regen cold out, 4-turb in, 5-turb out, 6-regen hot out. ε = (T₃ - T₂) / (T₅ - T₂).
+
+
+    Determine all state enthalpies, temperatures, entropies, and flow exergies. Calculate component works, heat
+    transfers, thermal efficiency, net power. Find entropy generation and exergy destruction in each component,
+    total exergy destruction, and second-law efficiency (η_II).
+
+
+    Report only η_II.'
+  answer:
+    value: 0.536893105578404
+    units: dimensionless
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-BRY-RV-AR-C-001 (CoolProp 7.2.0), target 'eta_II'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: core
+- id: TQ-T3-RNK-A-WA-B-005
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water. Condenser pressure: 6.0 kPa. Boiler pressure: 7.3 MPa. Turbine
+    inlet: 542.0°C. η_pump = 76.0%, η_turb = 82.0%. ṁ = 25.6 kg/s. Heat source at 902.1 K, heat sink at 296.4 K.
+
+
+    Determine all state enthalpies and entropies, component works, heat transfers, thermal efficiency, net power,
+    and the entropy generation in each component (pump, boiler, turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 3.790656440080009
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-B-005 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-CCGT-MX-B-003
+  tier: tq_cycle
+  question: 'A CCGT power plant with a gas turbine topping cycle (air, variable specific heats) and a steam turbine
+    bottoming cycle (water), coupled through an HRSG.
+
+
+    GAS SIDE: T₁ = 297.0 K, P₁ = 105.0 kPa, r_p = 12.0, T₃ = 1392.0 K. η_comp = 82.0%, η_gas_turb = 90.0%. T_stack
+    = 110.0°C. ṁ_air = 153.1 kg/s.
+
+    STEAM SIDE: P_cond = 26.0 kPa, P_steam = 7.1 MPa, superheat = 97.0°C above T_sat. η_pump = 90.0%, η_steam_turb
+    = 82.0%.
+
+    Heat source: 1559.7 K, heat sink: 302.7 K.
+
+    States: 1-5 (gas), 6-9 (steam). HRSG balance: ṁ_air(h₄-h₅) = ṁ_steam(h₈-h₇).
+
+
+    Determine all state enthalpies and entropies for both cycles. Calculate component works, heat transfers, combined
+    efficiency. Find entropy generation in each component (compressor, combustion chamber, gas turbine, HRSG, pump,
+    steam turbine, condenser) and total.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.7969017064679886
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-CCGT-MX-B-003 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-VCR-A-RF-B-001
+  tier: tq_cycle
+  question: 'An actual VCR cycle with R-134a. T_evap = -14.0°C, T_cond = 38.0°C. η_comp = 78.0%. ṁ = 0.073 kg/s.
+    Sat. vapor at evaporator exit, sat. liquid at condenser exit. Isenthalpic throttle. Environment (condenser heat
+    sink) at 301.1 K, cooled space at 267.0 K.
+
+
+    Use the IIR reference state for R-134a properties: h = 200.0 kJ/kg and s = 1.0000 kJ/(kg·K) for saturated liquid
+    at 0°C.
+
+
+    Determine all state enthalpies, entropies, compressor work, cooling effect, heat rejection, x₄, COP_R, power
+    and capacity. Also find entropy generation in each component (compressor, condenser, throttle valve, evaporator)
+    and total entropy generation per unit mass.
+
+
+    Report only s_gen,total in kJ/(kg·K).'
+  answer:
+    value: 0.09540908997860065
+    units: kJ/(kg·K)
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-VCR-A-RF-B-001 (CoolProp 7.2.0), target 's_gen_total'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended
+- id: TQ-T3-RNK-A-WA-A-002
+  tier: tq_cycle
+  question: 'An actual Rankine cycle uses water as the working fluid. The condenser pressure is 11.0 kPa and the
+    boiler operates at 11.9 MPa. Steam enters the turbine at 576.0°C. The pump isentropic efficiency is 81.0% and
+    the turbine isentropic efficiency is 80.0%. The mass flow rate is 97.5 kg/s.
+
+
+    Note: η_pump = w_pump,s / w_pump,actual and η_turb = w_turb,actual / w_turb,s.
+
+
+    Determine:
+
+    (a) The specific enthalpy at each state point (h₁, h₂s, h₂, h₃, h₄s, h₄)
+
+    (b) The pump work, heat input, turbine work, and net work per unit mass
+
+    (c) The thermal efficiency and net power output
+
+
+    Report only Ẇ_net in kW.'
+  answer:
+    value: 108016.49211370035
+    units: kW
+  mcp_overlap: true
+  verified: false
+  truth_source: ThermoQA T3-RNK-A-WA-A-002 (CoolProp 7.2.0), target 'W_dot_net'; olivenet/thermoqa, CC-BY-4.0
+  verification: external benchmark; CoolProp-computed, not checked against a primary source
+  tol_rel: 0.02
+  source_set: thermoqa_v1
+  split: extended

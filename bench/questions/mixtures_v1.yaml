@@ -1,0 +1,1925 @@
+version: 1
+generated_by: bench/questions/build_mixtures_v1.py
+source: NIST TRC ThermoML archive (trc.nist.gov/ThermoML); each truth_source cites the paper
+questions:
+- id: MX-001
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 330
+    K and 5.938 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 39.431
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.107 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 330, ''P_kPa'':
+    5938}'
+- id: MX-002
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 300
+    K and 20.567 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 172.942
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.411 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 300, ''P_kPa'':
+    20567}'
+- id: MX-003
+  question: What is the density of a gas mixture of 95.04 mol% methane, 3.96 mol% ethane and 1 mol% propane at 400
+    K and 139.961 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 337.257
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Tibaduiza et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00137, via NIST
+    TRC ThermoML; expanded uncertainty 0.343 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.95039, ''x2_vap'': 0.03961, ''T'': 400, ''P_kPa'':
+    139961}'
+- id: MX-004
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 261 K and 0.4366
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 3.5148
+    units: kg/m^3
+  tol_rel: 0.0201
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.0705 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.8977, ''T'': 261, ''P_kPa'': 436.6}'
+- id: MX-005
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 170.591 K and
+    0.7612 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 10.0103
+    units: kg/m^3
+  tol_rel: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.2004 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.8977, ''T'': 170.591, ''P_kPa'': 761.2}'
+- id: MX-006
+  question: What is the density of a gas mixture of 89.77 mol% methane and 10.23 mol% nitrogen at 170.586 K and
+    1.2878 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 18.0625
+    units: kg/m^3
+  tol_rel: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Li et al., J. Chem. Thermodyn. 59 (2013), doi:10.1016/j.jct.2012.12.018, via NIST TRC
+    ThermoML; expanded uncertainty 0.3614 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.8977, ''T'': 170.586, ''P_kPa'': 1287.8}'
+- id: MX-007
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 256.21 K and 24.012
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 297.5
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 1.4 kg/m^3'
+  verification: 'published measurement; state {''T'': 256.21, ''P_kPa'': 24012, ''x1'': 0.8924}'
+- id: MX-008
+  question: What is the density of a mixture of 89.24 mol% methane and 10.76 mol% propane at 421.78 K and 27.956
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 152.32
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 0.61 kg/m^3'
+  verification: 'published measurement; state {''T'': 421.78, ''P_kPa'': 27956, ''x1'': 0.8924}'
+- id: MX-009
+  question: What is the density of a mixture of 94.72 mol% methane and 5.28 mol% propane at 366.39 K and 34.564
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 195.79
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Karimi et al., J. Chem. Eng. Data 61 (2016), doi:10.1021/acs.jced.6b00131, via NIST TRC
+    ThermoML; expanded uncertainty 0.75 kg/m^3'
+  verification: 'published measurement; state {''T'': 366.39, ''P_kPa'': 34564, ''x1'': 0.9472}'
+- id: MX-010
+  question: What is the density of a gas mixture of 90 mol% methane and 10 mol% hydrogen at 349.949 K and 3.999
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 20.614
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.037 kg/m^3'
+  verification: 'published measurement; state {''T'': 349.949, ''P_kPa'': 3999, ''x1_vap'': 0.90003}'
+- id: MX-011
+  question: What is the density of a gas mixture of 90 mol% methane and 10 mol% hydrogen at 260.044 K and 10.006
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 84.334
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.062 kg/m^3'
+  verification: 'published measurement; state {''T'': 260.044, ''P_kPa'': 10006, ''x1_vap'': 0.90003}'
+- id: MX-012
+  question: What is the density of a gas mixture of 94.99 mol% methane and 5.01 mol% hydrogen at 324.966 K and 17.001
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 107.464
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hernandez-Gomez et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.7b01125, via
+    NIST TRC ThermoML; expanded uncertainty 0.049 kg/m^3'
+  verification: 'published measurement; state {''T'': 324.966, ''P_kPa'': 17001, ''x1_vap'': 0.94991}'
+- id: MX-013
+  question: What is the density of a gas mixture of 96.05 mol% carbon dioxide and 3.95 mol% argon at 293.15 K and
+    1.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 20.4
+    units: kg/m^3
+  tol_rel: 0.0098
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.9605, ''T'': 293.15, ''P_kPa'': 1001}'
+- id: MX-014
+  question: What is the density of a gas mixture of 96.05 mol% carbon dioxide and 3.95 mol% argon at 283.15 K and
+    3.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 69.6
+    units: kg/m^3
+  tol_rel: 0.0057
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.4 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.9605, ''T'': 283.15, ''P_kPa'': 3001}'
+- id: MX-015
+  question: What is the density of a gas mixture of 96.05 mol% carbon dioxide and 3.95 mol% argon at 293.15 K and
+    5.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 132.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.6 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.9605, ''T'': 293.15, ''P_kPa'': 5001}'
+- id: MX-016
+  question: What is the density of a liquid mixture of 96.05 mol% carbon dioxide and 3.95 mol% argon at 283.15 K
+    and 8.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 859.1
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 3.7 kg/m^3'
+  verification: 'published measurement; state {''x1'': 0.9605, ''T'': 283.15, ''P_kPa'': 8001}'
+- id: MX-017
+  question: What is the density of a liquid mixture of 96.05 mol% carbon dioxide and 3.95 mol% argon at 293.15 K
+    and 13 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 853.5
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 3.6 kg/m^3'
+  verification: 'published measurement; state {''x1'': 0.9605, ''T'': 293.15, ''P_kPa'': 13000}'
+- id: MX-018
+  question: What is the density of a liquid mixture of 92.76 mol% carbon dioxide and 7.24 mol% argon at 273.15 K
+    and 18.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 971.2
+    units: kg/m^3
+  tol_rel: 0.0073
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 7.1 kg/m^3'
+  verification: 'published measurement; state {''x1'': 0.9276, ''T'': 273.15, ''P_kPa'': 18001}'
+- id: MX-019
+  question: What is the density of a gas mixture of 87.85 mol% carbon dioxide and 12.15 mol% nitrogen at 283.15
+    K and 1.004 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 19.4
+    units: kg/m^3
+  tol_rel: 0.0103
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''T'': 283.15, ''P_kPa'': 1004, ''x1_vap'': 0.8785}'
+- id: MX-020
+  question: What is the density of a gas mixture of 98.73 mol% carbon dioxide and 1.27 mol% nitrogen at 273.15 K
+    and 3.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 76.9
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''T'': 273.15, ''P_kPa'': 3001, ''x1_vap'': 0.9873}'
+- id: MX-021
+  question: What is the density of a gas mixture of 87.85 mol% carbon dioxide and 12.15 mol% nitrogen at 283.15
+    K and 5.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 131.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.3 kg/m^3'
+  verification: 'published measurement; state {''T'': 283.15, ''P_kPa'': 5001, ''x1_vap'': 0.8785}'
+- id: MX-022
+  question: What is the density of a liquid mixture of 98.73 mol% carbon dioxide and 1.27 mol% nitrogen at 273.15
+    K and 9 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 952.8
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement; state {''T'': 273.15, ''P_kPa'': 9000, ''x1'': 0.9873}'
+- id: MX-023
+  question: What is the density of a liquid mixture of 98.73 mol% carbon dioxide and 1.27 mol% nitrogen at 273.15
+    K and 13.002 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 976.3
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement; state {''T'': 273.15, ''P_kPa'': 13002, ''x1'': 0.9873}'
+- id: MX-024
+  question: What is the density of a liquid mixture of 98.73 mol% carbon dioxide and 1.27 mol% nitrogen at 293.15
+    K and 18.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 908.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement; state {''T'': 293.15, ''P_kPa'': 18001, ''x1'': 0.9873}'
+- id: MX-025
+  question: What is the density of a mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 293.15 K and
+    9.801 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 460.3
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement; state {''x1'': 0.8512, ''T'': 293.15, ''P_kPa'': 9801}'
+- id: MX-026
+  question: What is the density of a mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 293.15 K and
+    10.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 481.5
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1 kg/m^3'
+  verification: 'published measurement; state {''x1'': 0.8512, ''T'': 293.15, ''P_kPa'': 10001}'
+- id: MX-027
+  question: What is the density of a gas mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 283.15 K
+    and 1.002 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 19.2
+    units: kg/m^3
+  tol_rel: 0.0104
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''T'': 283.15, ''P_kPa'': 1002, ''x1_vap'': 0.8512}'
+- id: MX-028
+  question: What is the density of a gas mixture of 95.58 mol% carbon dioxide and 4.42 mol% oxygen at 293.15 K and
+    3.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 66.2
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.2 kg/m^3'
+  verification: 'published measurement; state {''T'': 293.15, ''P_kPa'': 3001, ''x1_vap'': 0.9558}'
+- id: MX-029
+  question: What is the density of a gas mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 283.15 K
+    and 6.001 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 175.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.4 kg/m^3'
+  verification: 'published measurement; state {''T'': 283.15, ''P_kPa'': 6001, ''x1_vap'': 0.8512}'
+- id: MX-030
+  question: What is the density of a liquid mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 273.15
+    K and 9.013 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 798.3
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1.4 kg/m^3'
+  verification: 'published measurement; state {''T'': 273.15, ''P_kPa'': 9013, ''x1'': 0.8512}'
+- id: MX-031
+  question: What is the density of a liquid mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 293.15
+    K and 13.002 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 657.7
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 1.6 kg/m^3'
+  verification: 'published measurement; state {''T'': 293.15, ''P_kPa'': 13002, ''x1'': 0.8512}'
+- id: MX-032
+  question: What is the density of a liquid mixture of 85.12 mol% carbon dioxide and 14.88 mol% oxygen at 273.15
+    K and 17.003 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 885.4
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mazzoccoli et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je300590v, via NIST TRC
+    ThermoML; expanded uncertainty 0.9 kg/m^3'
+  verification: 'published measurement; state {''T'': 273.15, ''P_kPa'': 17003, ''x1'': 0.8512}'
+- id: MX-033
+  question: What is the density of a gas mixture of 5.36 mol% hydrogen and 94.64 mol% carbon dioxide at 293.15 K
+    and 1.0146 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 18.2895
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souissi et al., J. Chem. Eng. Data 62 (2017), doi:10.1021/acs.jced.7b00213, via NIST
+    TRC ThermoML; expanded uncertainty 0.014 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.05362, ''P_kPa'': 1014.6, ''T'': 293.15}'
+- id: MX-034
+  question: What is the density of a gas mixture of 5.36 mol% hydrogen and 94.64 mol% carbon dioxide at 323.15 K
+    and 2.03106 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 34.0104
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souissi et al., J. Chem. Eng. Data 62 (2017), doi:10.1021/acs.jced.7b00213, via NIST
+    TRC ThermoML; expanded uncertainty 0.0257 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.05362, ''P_kPa'': 2031.06, ''T'': 323.15}'
+- id: MX-035
+  question: What is the density of a gas mixture of 5.36 mol% hydrogen and 94.64 mol% carbon dioxide at 293.15 K
+    and 4.05114 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 89.7154
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souissi et al., J. Chem. Eng. Data 62 (2017), doi:10.1021/acs.jced.7b00213, via NIST
+    TRC ThermoML; expanded uncertainty 0.0681 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.05362, ''P_kPa'': 4051.14, ''T'': 293.15}'
+- id: MX-036
+  question: What is the density of a gas mixture of 74.98 mol% methane and 25.02 mol% propane at 248.169 K and 0.27607
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 3.1457
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 0.0044 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.749766, ''T'': 248.169, ''P_kPa'': 276.07}'
+- id: MX-037
+  question: What is the density of a gas mixture of 26.58 mol% methane and 73.42 mol% propane at 293.143 K and 0.65564
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 10.6962
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 0.0066 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.265791, ''T'': 293.143, ''P_kPa'': 655.64}'
+- id: MX-038
+  question: What is the density of a gas mixture of 26.58 mol% methane and 73.42 mol% propane at 294.365 K and 1.22563
+    MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 21.747
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 0.0175 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.265791, ''T'': 294.365, ''P_kPa'': 1225.63}'
+- id: MX-039
+  question: What is the dew-point pressure of a gas mixture of 74.98 mol% methane and 25.02 mol% propane at 248.161
+    K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 886.1
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 4.6 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.74977, ''T'': 248.161}'
+- id: MX-040
+  question: What is the dew-point pressure of a gas mixture of 50.69 mol% methane and 49.31 mol% propane at 273.149
+    K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1044.5
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 3 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.50688, ''T'': 273.149}'
+- id: MX-041
+  question: What is the dew-point pressure of a gas mixture of 26.58 mol% methane and 73.42 mol% propane at 293.146
+    K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1204.9
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: McLinden et al., J. Chem. Thermodyn. 99 (2016), doi:10.1016/j.jct.2016.03.035, via NIST
+    TRC ThermoML; expanded uncertainty 4.1 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.26579, ''T'': 293.146}'
+- id: MX-042
+  question: A liquid mixture of 80.83 mol% carbon dioxide and 19.17 mol% methane is at its bubble point at 218.172
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.7963
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.0041 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.1917, ''T'': 218.172}'
+- id: MX-043
+  question: A liquid mixture of 70.78 mol% carbon dioxide and 29.22 mol% methane is at its bubble point at 258.152
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.5203
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.2922, ''T'': 258.152}'
+- id: MX-044
+  question: A liquid mixture of 87.3 mol% carbon dioxide and 12.7 mol% methane is at its bubble point at 288.157
+    K. What is the mole fraction of methane in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.1944
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 0.0038 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.127, ''T'': 288.157}'
+- id: MX-045
+  question: What is the bubble-point pressure of a liquid mixture of 80.83 mol% carbon dioxide and 19.17 mol% methane
+    at 218.172 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 3783.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 40.2 kPa'
+  verification: 'published measurement; state {''x2'': 0.1917, ''T'': 218.172}'
+- id: MX-046
+  question: What is the bubble-point pressure of a liquid mixture of 70.78 mol% carbon dioxide and 29.22 mol% methane
+    at 258.152 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 7549.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 56.7 kPa'
+  verification: 'published measurement; state {''x2'': 0.2922, ''T'': 258.152}'
+- id: MX-047
+  question: What is the bubble-point pressure of a liquid mixture of 87.3 mol% carbon dioxide and 12.7 mol% methane
+    at 288.157 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 7832.5
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Souza et al., Fluid Phase Equilib. 522 (2020), doi:10.1016/j.fluid.2020.112762, via NIST
+    TRC ThermoML; expanded uncertainty 42.8 kPa'
+  verification: 'published measurement; state {''x2'': 0.127, ''T'': 288.157}'
+- id: MX-048
+  question: What is the bubble-point pressure of a liquid mixture of 12.93 mol% difluoromethane (R-32) and 87.06
+    mol% pentafluoroethane (R-125) at 308.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1870.0
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 9.1 kPa'
+  verification: 'published measurement; state {''T'': 308.15, ''x3'': 0.12935}'
+- id: MX-049
+  question: What is the bubble-point pressure of a liquid mixture of 56 mol% difluoromethane (R-32) and 44 mol%
+    pentafluoroethane (R-125) at 308.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 2102.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 11.2 kPa'
+  verification: 'published measurement; state {''T'': 308.15, ''x3'': 0.55997}'
+- id: MX-050
+  question: What is the bubble-point pressure of a liquid mixture of 95.26 mol% difluoromethane (R-32) and 4.74
+    mol% pentafluoroethane (R-125) at 308.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 2193.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 12.8 kPa'
+  verification: 'published measurement; state {''T'': 308.15, ''x3'': 0.95262}'
+- id: MX-051
+  question: What is the bubble-point pressure of a liquid mixture of 7.42 mol% methyloxirane and 92.58 mol% 2-methylpentane
+    at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 93.98
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 0.42 kPa'
+  verification: 'published measurement; state {''T'': 323.15, ''x1'': 0.07416}'
+- id: MX-052
+  question: What is the bubble-point pressure of a liquid mixture of 64.96 mol% methyloxirane and 35.04 mol% 2-methylpentane
+    at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 166.58
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 0.73 kPa'
+  verification: 'published measurement; state {''T'': 323.15, ''x1'': 0.64957}'
+- id: MX-053
+  question: What is the bubble-point pressure of a liquid mixture of 97.5 mol% methyloxirane and 2.5 mol% 2-methylpentane
+    at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 175.18
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Horstmann et al., J. Chem. Eng. Data 49 (2004), doi:10.1021/je034253u, via NIST TRC ThermoML;
+    expanded uncertainty 0.77 kPa'
+  verification: 'published measurement; state {''T'': 323.15, ''x1'': 0.97499}'
+- id: MX-054
+  question: What is the density of a gas mixture of 25 mol% difluoromethane (R-32) and 75 mol% pentafluoroethane
+    (R-125) at 303.15 K and 0.8704 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 40.758
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.047 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.25, ''T'': 303.15, ''P_kPa'': 870.4}'
+- id: MX-055
+  question: What is the density of a gas mixture of 75 mol% difluoromethane (R-32) and 25 mol% pentafluoroethane
+    (R-125) at 313.15 K and 1.2887 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 40.307
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.066 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.75, ''T'': 313.15, ''P_kPa'': 1288.7}'
+- id: MX-056
+  question: What is the density of a gas mixture of 25 mol% difluoromethane (R-32) and 75 mol% pentafluoroethane
+    (R-125) at 313.15 K and 1.7996 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 96.837
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mukoubayashi et al., J. Chem. Eng. Data 52 (2007), doi:10.1021/je7002379, via NIST TRC
+    ThermoML; expanded uncertainty 0.077 kg/m^3'
+  verification: 'published measurement; state {''x1_vap'': 0.25, ''T'': 313.15, ''P_kPa'': 1799.6}'
+- id: MX-057
+  question: A liquid mixture of 70.56 mol% difluoromethane (R-32) and 29.44 mol% R-1234yf is at its bubble point
+    at 283.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.817
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0116 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.7056, ''T'': 283.15}'
+- id: MX-058
+  question: A liquid mixture of 43.2 mol% difluoromethane (R-32) and 56.8 mol% R-1234yf is at its bubble point at
+    303.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.6176
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0136 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.432, ''T'': 303.15}'
+- id: MX-059
+  question: A liquid mixture of 16.81 mol% difluoromethane (R-32) and 83.19 mol% R-1234yf is at its bubble point
+    at 323.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.3004
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0174 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.1681, ''T'': 323.15}'
+- id: MX-060
+  question: What is the bubble-point pressure of a liquid mixture of 70.56 mol% difluoromethane (R-32) and 29.44
+    mol% R-1234yf at 283.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 983.2
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 5.9 kPa'
+  verification: 'published measurement; state {''x1'': 0.7056, ''T'': 283.15}'
+- id: MX-061
+  question: What is the bubble-point pressure of a liquid mixture of 43.2 mol% difluoromethane (R-32) and 56.8 mol%
+    R-1234yf at 303.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1406.6
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 13.3 kPa'
+  verification: 'published measurement; state {''x1'': 0.432, ''T'': 303.15}'
+- id: MX-062
+  question: What is the bubble-point pressure of a liquid mixture of 16.81 mol% difluoromethane (R-32) and 83.19
+    mol% R-1234yf at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1695.6
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 23 kPa'
+  verification: 'published measurement; state {''x1'': 0.1681, ''T'': 323.15}'
+- id: MX-063
+  question: A liquid mixture of 73.24 mol% difluoromethane (R-32) and 26.76 mol% R-1234ze(E) is at its bubble point
+    at 283.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.8798
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0116 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.7324, ''T'': 283.15}'
+- id: MX-064
+  question: A liquid mixture of 42.36 mol% difluoromethane (R-32) and 57.64 mol% R-1234ze(E) is at its bubble point
+    at 303.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.6644
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0136 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.4236, ''T'': 303.15}'
+- id: MX-065
+  question: A liquid mixture of 15.25 mol% difluoromethane (R-32) and 84.75 mol% R-1234ze(E) is at its bubble point
+    at 323.15 K. What is the mole fraction of difluoromethane (R-32) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.315
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0156 dimensionless'
+  verification: 'published measurement; state {''x1'': 0.1525, ''T'': 323.15}'
+- id: MX-066
+  question: What is the bubble-point pressure of a liquid mixture of 73.24 mol% difluoromethane (R-32) and 26.76
+    mol% R-1234ze(E) at 283.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 906.2
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 8.1 kPa'
+  verification: 'published measurement; state {''x1'': 0.7324, ''T'': 283.15}'
+- id: MX-067
+  question: What is the bubble-point pressure of a liquid mixture of 42.36 mol% difluoromethane (R-32) and 57.64
+    mol% R-1234ze(E) at 303.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1173.3
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 13.8 kPa'
+  verification: 'published measurement; state {''x1'': 0.4236, ''T'': 303.15}'
+- id: MX-068
+  question: What is the bubble-point pressure of a liquid mixture of 15.25 mol% difluoromethane (R-32) and 84.75
+    mol% R-1234ze(E) at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1329.8
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 21.6 kPa'
+  verification: 'published measurement; state {''x1'': 0.1525, ''T'': 323.15}'
+- id: MX-069
+  question: A liquid mixture of 85.48 mol% fluoroethane (R-161) and 14.52 mol% R-1234yf is at its bubble point at
+    283.15 K. What is the mole fraction of fluoroethane (R-161) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.8796
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.013 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.8548, ''T'': 283.15}'
+- id: MX-070
+  question: A liquid mixture of 52.65 mol% fluoroethane (R-161) and 47.35 mol% R-1234yf is at its bubble point at
+    303.15 K. What is the mole fraction of fluoroethane (R-161) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.5845
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.0141 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.5265, ''T'': 303.15}'
+- id: MX-071
+  question: A liquid mixture of 22.69 mol% fluoroethane (R-161) and 77.31 mol% R-1234yf is at its bubble point at
+    323.15 K. What is the mole fraction of fluoroethane (R-161) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.2692
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 0.015 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.2269, ''T'': 323.15}'
+- id: MX-072
+  question: What is the bubble-point pressure of a liquid mixture of 85.48 mol% fluoroethane (R-161) and 14.52 mol%
+    R-1234yf at 283.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 584.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 2.4 kPa'
+  verification: 'published measurement; state {''x2'': 0.8548, ''T'': 283.15}'
+- id: MX-073
+  question: What is the bubble-point pressure of a liquid mixture of 52.65 mol% fluoroethane (R-161) and 47.35 mol%
+    R-1234yf at 303.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 946.6
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 3.9 kPa'
+  verification: 'published measurement; state {''x2'': 0.5265, ''T'': 303.15}'
+- id: MX-074
+  question: What is the bubble-point pressure of a liquid mixture of 22.69 mol% fluoroethane (R-161) and 77.31 mol%
+    R-1234yf at 323.15 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1416.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Hu et al., Fluid Phase Equilib. 438 (2017), doi:10.1016/j.fluid.2017.01.024, via NIST
+    TRC ThermoML; expanded uncertainty 6.6 kPa'
+  verification: 'published measurement; state {''x2'': 0.2269, ''T'': 323.15}'
+- id: MX-075
+  question: A liquid mixture of 65.7 mol% trifluoromethane (R-23) and 34.3 mol% R-1234yf is at its bubble point
+    at 273.43 K. What is the mole fraction of trifluoromethane (R-23) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.891
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 0.003 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.657, ''T'': 273.43}'
+- id: MX-076
+  question: A liquid mixture of 6.2 mol% trifluoromethane (R-23) and 93.8 mol% R-1234yf is at its bubble point at
+    318.08 K. What is the mole fraction of trifluoromethane (R-23) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.183
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 0.018 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.062, ''T'': 318.08}'
+- id: MX-077
+  question: A liquid mixture of 9.5 mol% trifluoromethane (R-23) and 90.5 mol% R-1234yf is at its bubble point at
+    348.4 K. What is the mole fraction of trifluoromethane (R-23) in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.17
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 0.012 dimensionless'
+  verification: 'published measurement; state {''x2'': 0.095, ''T'': 348.4}'
+- id: MX-078
+  question: What is the bubble-point pressure of a liquid mixture of 65.7 mol% trifluoromethane (R-23) and 34.3
+    mol% R-1234yf at 273.43 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1655.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 19.2 kPa'
+  verification: 'published measurement; state {''x2'': 0.657, ''T'': 273.43}'
+- id: MX-079
+  question: What is the bubble-point pressure of a liquid mixture of 6.2 mol% trifluoromethane (R-23) and 93.8 mol%
+    R-1234yf at 318.08 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1428.3
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 35.9 kPa'
+  verification: 'published measurement; state {''x2'': 0.062, ''T'': 318.08}'
+- id: MX-080
+  question: What is the bubble-point pressure of a liquid mixture of 9.5 mol% trifluoromethane (R-23) and 90.5 mol%
+    R-1234yf at 348.4 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 2884.7
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Madani et al., Fluid Phase Equilib. 415 (2016), doi:10.1016/j.fluid.2016.02.005, via
+    NIST TRC ThermoML; expanded uncertainty 53.5 kPa'
+  verification: 'published measurement; state {''x2'': 0.095, ''T'': 348.4}'
+- id: MX-081
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 255.9 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 1554.0
+    units: kPa
+  tol_rel: 0.03
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mu et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.8b00706, via NIST TRC ThermoML;
+    expanded uncertainty 21 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 255.9}'
+- id: MX-082
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 266.1 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 7051.0
+    units: kPa
+  tol_rel: 0.0669
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mu et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.8b00706, via NIST TRC ThermoML;
+    expanded uncertainty 472 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 266.1}'
+- id: MX-083
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 268 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 4513.0
+    units: kPa
+  tol_rel: 0.0324
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Mu et al., J. Chem. Eng. Data 63 (2018), doi:10.1021/acs.jced.8b00706, via NIST TRC ThermoML;
+    expanded uncertainty 146 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 268}'
+- id: MX-084
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 254.6 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 680.0
+    units: kPa
+  tol_rel: 0.1176
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Morch et al., Fluid Phase Equilib. 239 (2006), doi:10.1016/j.fluid.2005.11.010, via NIST
+    TRC ThermoML; expanded uncertainty 80 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 254.6}'
+- id: MX-085
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 270.2 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 8660.0
+    units: kPa
+  tol_rel: 0.112
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Morch et al., Fluid Phase Equilib. 239 (2006), doi:10.1016/j.fluid.2005.11.010, via NIST
+    TRC ThermoML; expanded uncertainty 970 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 270.2}'
+- id: MX-086
+  question: What is the dew-point pressure of a gas mixture of 94.08 mol% methane, 4.47 mol% ethane and 1.45 mol%
+    pentane at 276.1 K?
+  tier: mixture
+  kind: pressure
+  answer:
+    value: 6120.0
+    units: kPa
+  tol_rel: 0.1111
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Morch et al., Fluid Phase Equilib. 239 (2006), doi:10.1016/j.fluid.2005.11.010, via NIST
+    TRC ThermoML; expanded uncertainty 680 kPa'
+  verification: 'published measurement; state {''x1_vap'': 0.94085, ''x2_vap'': 0.04468, ''T'': 276.1}'
+- id: MX-087
+  question: What is the bubble-point temperature of a liquid mixture of 87.2 mol% ethylene glycol and 12.8 mol%
+    water at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 433.6
+    units: K
+  tol_abs: 2.65
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 2.65 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.128}'
+- id: MX-088
+  question: What is the bubble-point temperature of a liquid mixture of 65.4 mol% ethylene glycol and 34.6 mol%
+    water at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 405.33
+    units: K
+  tol_abs: 1.19
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 1.19 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.346}'
+- id: MX-089
+  question: What is the bubble-point temperature of a liquid mixture of 25.3 mol% ethylene glycol and 74.7 mol%
+    water at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 381.51
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.58 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.747}'
+- id: MX-090
+  question: A liquid mixture of 87.2 mol% ethylene glycol and 12.8 mol% water is at its bubble point at 101.3 kPa.
+    What is the mole fraction of water in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.742
+    units: dimensionless
+  tol_abs: 0.032
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.032 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.128}'
+- id: MX-091
+  question: A liquid mixture of 65.4 mol% ethylene glycol and 34.6 mol% water is at its bubble point at 101.3 kPa.
+    What is the mole fraction of water in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.939
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.015 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.346}'
+- id: MX-092
+  question: A liquid mixture of 25.3 mol% ethylene glycol and 74.7 mol% water is at its bubble point at 101.3 kPa.
+    What is the mole fraction of water in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.993
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.007 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x3'': 0.747}'
+- id: MX-093
+  question: What is the bubble-point temperature of a liquid mixture of 29.3 mol% ethanol and 70.7 mol% ethylene
+    glycol at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 377.16
+    units: K
+  tol_abs: 1.2
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 1.2 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.293}'
+- id: MX-094
+  question: What is the bubble-point temperature of a liquid mixture of 45.1 mol% ethanol and 54.9 mol% ethylene
+    glycol at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 368.05
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.67 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.451}'
+- id: MX-095
+  question: What is the bubble-point temperature of a liquid mixture of 73.4 mol% ethanol and 26.6 mol% ethylene
+    glycol at 101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 358.41
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.39 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.734}'
+- id: MX-096
+  question: A liquid mixture of 29.3 mol% ethanol and 70.7 mol% ethylene glycol is at its bubble point at 101.3
+    kPa. What is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.982
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.014 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.293}'
+- id: MX-097
+  question: A liquid mixture of 45.1 mol% ethanol and 54.9 mol% ethylene glycol is at its bubble point at 101.3
+    kPa. What is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.991
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.009 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.451}'
+- id: MX-098
+  question: A liquid mixture of 73.4 mol% ethanol and 26.6 mol% ethylene glycol is at its bubble point at 101.3
+    kPa. What is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.997
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.003 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.734}'
+- id: MX-099
+  question: What is the bubble-point temperature of a liquid mixture of 14.7 mol% ethanol and 85.3 mol% water at
+    101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 357.27
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.39 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.147}'
+- id: MX-100
+  question: What is the bubble-point temperature of a liquid mixture of 61.6 mol% ethanol and 38.4 mol% water at
+    101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 352.11
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.12 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.616}'
+- id: MX-101
+  question: What is the bubble-point temperature of a liquid mixture of 91.4 mol% ethanol and 8.6 mol% water at
+    101.3 kPa?
+  tier: mixture
+  kind: temperature
+  answer:
+    value: 351.26
+    units: K
+  tol_abs: 1.0
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.09 K'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.914}'
+- id: MX-102
+  question: A liquid mixture of 14.7 mol% ethanol and 85.3 mol% water is at its bubble point at 101.3 kPa. What
+    is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.51
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.018 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.147}'
+- id: MX-103
+  question: A liquid mixture of 61.6 mol% ethanol and 38.4 mol% water is at its bubble point at 101.3 kPa. What
+    is the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.713
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.016 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.616}'
+- id: MX-104
+  question: A liquid mixture of 91.4 mol% ethanol and 8.6 mol% water is at its bubble point at 101.3 kPa. What is
+    the mole fraction of ethanol in the equilibrium vapor?
+  tier: mixture
+  kind: fraction
+  answer:
+    value: 0.912
+    units: dimensionless
+  tol_abs: 0.02
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Kamihama et al., J. Chem. Eng. Data 57 (2012), doi:10.1021/je2008704, via NIST TRC ThermoML;
+    expanded uncertainty 0.019 dimensionless'
+  verification: 'published measurement; state {''P_kPa'': 101.3, ''x1'': 0.914}'
+- id: MX-105
+  question: What is the density of a liquid mixture of 6.76 mol% ethylene glycol and 93.24 mol% water at 303.15
+    K and 0.101 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1018.4
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 4.2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.0676, ''T'': 303.15}'
+- id: MX-106
+  question: What is the density of a liquid mixture of 22.48 mol% ethylene glycol and 77.52 mol% water at 323.15
+    K and 0.101 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1038.6
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 5 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.2248, ''T'': 323.15}'
+- id: MX-107
+  question: What is the density of a liquid mixture of 53.7 mol% ethylene glycol and 46.3 mol% water at 343.15 K
+    and 0.101 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1050.1
+    units: kg/m^3
+  tol_rel: 0.0055
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 5.8 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.537, ''T'': 343.15}'
+- id: MX-108
+  question: What is the dynamic viscosity of a liquid mixture of 6.76 mol% ethylene glycol and 93.24 mol% water
+    at 303.15 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.331
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.024 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.0676, ''T'': 303.15}'
+- id: MX-109
+  question: What is the dynamic viscosity of a liquid mixture of 22.48 mol% ethylene glycol and 77.52 mol% water
+    at 323.15 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.657
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.029 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.2248, ''T'': 323.15}'
+- id: MX-110
+  question: What is the dynamic viscosity of a liquid mixture of 53.7 mol% ethylene glycol and 46.3 mol% water at
+    343.15 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 2.136
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Yang et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je020140j, via NIST TRC ThermoML;
+    expanded uncertainty 0.037 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 101, ''x1'': 0.537, ''T'': 343.15}'
+- id: MX-111
+  question: What is the density of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at 313.05 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1083.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.5, ''T'': 313.05}'
+- id: MX-112
+  question: What is the density of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at 376.05 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1035.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.5, ''T'': 376.05}'
+- id: MX-113
+  question: What is the density of a liquid mixture of 75 mol% ethylene glycol and 25 mol% water at 418.35 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1012.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.75, ''T'': 418.35}'
+- id: MX-114
+  question: What is the thermal conductivity of a liquid mixture of 25 mol% ethylene glycol and 75 mol% water at
+    323.6 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.4
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.008 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.25, ''T'': 323.6}'
+- id: MX-115
+  question: What is the thermal conductivity of a liquid mixture of 75 mol% ethylene glycol and 25 mol% water at
+    371.9 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.281
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.006 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.75, ''T'': 371.9}'
+- id: MX-116
+  question: What is the thermal conductivity of a liquid mixture of 75 mol% ethylene glycol and 25 mol% water at
+    419.9 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.279
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.006 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.75, ''T'': 419.9}'
+- id: MX-117
+  question: What is the dynamic viscosity of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at 313.05
+    K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 4.49
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.13 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.5, ''T'': 313.05}'
+- id: MX-118
+  question: What is the dynamic viscosity of a liquid mixture of 50 mol% ethylene glycol and 50 mol% water at 380.05
+    K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.07
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.03 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.5, ''T'': 380.05}'
+- id: MX-119
+  question: What is the dynamic viscosity of a liquid mixture of 75 mol% ethylene glycol and 25 mol% water at 422.35
+    K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 0.806
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.025 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x1'': 0.75, ''T'': 422.35}'
+- id: MX-120
+  question: What is the density of a liquid mixture of 25 mol% diethylene glycol and 75 mol% water at 313.05 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1081.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.25, ''T'': 313.05}'
+- id: MX-121
+  question: What is the density of a liquid mixture of 25 mol% diethylene glycol and 75 mol% water at 381.45 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1027.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.25, ''T'': 381.45}'
+- id: MX-122
+  question: What is the density of a liquid mixture of 75 mol% diethylene glycol and 25 mol% water at 424.65 K and
+    0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1014.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.75, ''T'': 424.65}'
+- id: MX-123
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% diethylene glycol and 50 mol% water
+    at 322.1 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.244
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.005 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.5, ''T'': 322.1}'
+- id: MX-124
+  question: What is the thermal conductivity of a liquid mixture of 25 mol% diethylene glycol and 75 mol% water
+    at 373 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.322
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.007 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.25, ''T'': 373}'
+- id: MX-125
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% diethylene glycol and 50 mol% water
+    at 422 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.256
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.005 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.5, ''T'': 422}'
+- id: MX-126
+  question: What is the dynamic viscosity of a liquid mixture of 25 mol% diethylene glycol and 75 mol% water at
+    313.05 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 4.88
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.14 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.25, ''T'': 313.05}'
+- id: MX-127
+  question: What is the dynamic viscosity of a liquid mixture of 25 mol% diethylene glycol and 75 mol% water at
+    384.95 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.03
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.03 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.25, ''T'': 384.95}'
+- id: MX-128
+  question: What is the dynamic viscosity of a liquid mixture of 75 mol% diethylene glycol and 25 mol% water at
+    428.65 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.05
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.03 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x2'': 0.75, ''T'': 428.65}'
+- id: MX-129
+  question: What is the density of a liquid mixture of 50 mol% triethylene glycol and 50 mol% water at 313.05 K
+    and 0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1105.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.5, ''T'': 313.05}'
+- id: MX-130
+  question: What is the density of a liquid mixture of 50 mol% triethylene glycol and 50 mol% water at 384.25 K
+    and 0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1046.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.5, ''T'': 384.25}'
+- id: MX-131
+  question: What is the density of a liquid mixture of 75 mol% triethylene glycol and 25 mol% water at 425.35 K
+    and 0.1 MPa?
+  tier: mixture
+  kind: density
+  answer:
+    value: 1016.0
+    units: kg/m^3
+  tol_rel: 0.005
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 2 kg/m^3'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.75, ''T'': 425.35}'
+- id: MX-132
+  question: What is the thermal conductivity of a liquid mixture of 25 mol% triethylene glycol and 75 mol% water
+    at 323.8 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.268
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.005 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.25, ''T'': 323.8}'
+- id: MX-133
+  question: What is the thermal conductivity of a liquid mixture of 50 mol% triethylene glycol and 50 mol% water
+    at 373.6 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.22
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.005 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.5, ''T'': 373.6}'
+- id: MX-134
+  question: What is the thermal conductivity of a liquid mixture of 75 mol% triethylene glycol and 25 mol% water
+    at 422.5 K and about 0.1 MPa?
+  tier: mixture
+  kind: conductivity
+  answer:
+    value: 0.198
+    units: W/(m*K)
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.004 W/(m*K)'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.75, ''T'': 422.5}'
+- id: MX-135
+  question: What is the dynamic viscosity of a liquid mixture of 50 mol% triethylene glycol and 50 mol% water at
+    313.05 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 15.2
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.4 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.5, ''T'': 313.05}'
+- id: MX-136
+  question: What is the dynamic viscosity of a liquid mixture of 50 mol% triethylene glycol and 50 mol% water at
+    386.75 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 2.09
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.06 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.5, ''T'': 386.75}'
+- id: MX-137
+  question: What is the dynamic viscosity of a liquid mixture of 75 mol% triethylene glycol and 25 mol% water at
+    429.35 K and about 0.1 MPa?
+  tier: mixture
+  kind: viscosity
+  answer:
+    value: 1.3
+    units: mPa*s
+  tol_rel: 0.05
+  mcp_overlap: false
+  verified: true
+  truth_source: 'measured: Sun et al., J. Chem. Eng. Data 48 (2003), doi:10.1021/je025610o, via NIST TRC ThermoML;
+    expanded uncertainty 0.04 mPa*s'
+  verification: 'published measurement; state {''P_kPa'': 100, ''x3'': 0.75, ''T'': 429.35}'
