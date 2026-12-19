@@ -20,9 +20,7 @@ and the open benchmark will interest readers of the Journal of Chemical Informat
 
 The code, questions, raw run records and analysis scripts are available at
 https://github.com/akvaithi/chemdata-mcp. The manuscript has not been published or submitted
-elsewhere. A preprint has been posted on ChemRxiv [DOI to add once moderation finishes].
-
-Suggested reviewers: [names and emails, optional]
+elsewhere. A preprint is under moderation at ChemRxiv.
 
 Sincerely,
 Arun Vaithianathan
